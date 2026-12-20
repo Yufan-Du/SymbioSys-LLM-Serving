@@ -19,6 +19,7 @@ import examiner as EX
 import serving_state as PT
 V2 = f"{ROOT}/symbiosys/stage1"
 RUNS = os.environ.get("SYMBIOSYS_S2_RUNS", f"{WORK}/runs/stage2")
+TIER_AB_DIR = os.environ.get("SYMBIOSYS_TIER_AB_DIR", f"{WORK}/runs/stage1_tier_ab")
 CONC = int(os.environ.get("SYMBIOSYS_S2_CONC", "6"))
 MAX_ROUNDS = int(os.environ.get("SYMBIOSYS_S2_MAX_ROUNDS", "20")); PER_COND = int(os.environ.get("SYMBIOSYS_S2_PER_COND", "3"))
 DRY = bool(os.environ.get("SYMBIOSYS_S2_DRY"))
@@ -363,10 +364,16 @@ def learn():
     freeze(tree); save()
 
 
+def tier_ab_file(app, ext):
+    """idle per-step tier A/B table of an application (scripts/measure_stage1.sh); falls back to the shipped experience/<app>/tier_ab.*"""
+    f = f"{TIER_AB_DIR}/{app}/tier_ab.{ext}"
+    return f if os.path.exists(f) else f"{ROOT}/experience/{app}/tier_ab.{ext}"
+
+
 def run_examiner(tree, tag, cond, cur, data, base, ctrl, up, meta, save):
     """examiner -> new state s<n> (a failed/unsafe examiner output leaves the state unchanged; the round still counts)"""
     st_path = tree["states"][cur]["path"]; state = json.load(open(st_path))
-    abp = [f"{WORK}/runs/stage1_tier_ab/{b}/tier_ab.md" for b in C.BENCHES]
+    abp = [tier_ab_file(b, "md") for b in C.BENCHES]
     PHASE[0] = f"examiner {tag}"
     try:
         edits, counts, hits = EX.examine(state, data, base, {**meta, "bg_measured": (meta.get("bg_measured") or {}).get("mean"), "ab_paths": abp}, RUNS, tag, dry=DRY, controls=ctrl, uptake_obj=up)

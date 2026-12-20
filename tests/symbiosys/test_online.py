@@ -41,3 +41,16 @@ def test_experience_files_consistent():
         assert hashlib.md5(open(p, "rb").read()).hexdigest() == s2["stage1_states"][app]["md5"]
     spec = s2["artefacts"]["price_table_spec"]
     assert hashlib.md5(spec["text"].encode()).hexdigest() == spec["md5"]
+
+
+def test_shipped_tier_ab_matches_capability_table():
+    """the idle A/B column of the shipped capability table is exactly the shipped per-step tier A/B tables"""
+    cap = json.load(open(os.path.join(ROOT, "experience/stage2/capability_table.json")))["ab"]
+    ab = {}
+    for b in APPS:
+        j = json.load(open(os.path.join(ROOT, "experience", b, "tier_ab.json")))
+        assert os.path.exists(os.path.join(ROOT, "experience", b, "tier_ab.md"))
+        for c in j["cells"].values():
+            if not str(c["step"]).startswith("FORM"):
+                ab[f"{b}|{c['step']}|{c['tier']}"] = {"d_pass": c["d_pass"], "flips": c["flips"], "len": c.get("step_len_finish"), "base": j["baseline"]["pass"]}
+    assert ab == cap

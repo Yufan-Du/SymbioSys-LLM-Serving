@@ -118,6 +118,7 @@ export ANTHROPIC_API_KEY=...           # teacher LLM
 scripts/learn_stage1.sh hotpotqa       # bcp | hotpotqa | foqa | humaneval_pro | bcb | tp
 
 # 2. Stage II: adaptation learning (all applications)
+scripts/measure_stage1.sh all          # idle per-step tier A/B of the Stage I states (shipped copies used if skipped)
 scripts/learn_stage2.sh learn
 
 # 3. online serving at a load level
@@ -143,7 +144,7 @@ experience/    learned experience for the six applications (ready to serve)
 serving/       model pool: vLLM replicas, gateway with live serving state, autoscaler, load generator
 harness/       runs a request trace against the system and scores it
 bench/         benchmark preparation, task-id splits and scorers
-scripts/       entry points: serve, learn_stage1, learn_stage2, run_online
+scripts/       entry points: serve, learn_stage1, measure_stage1, learn_stage2, run_online
 tests/         unit tests
 ```
 

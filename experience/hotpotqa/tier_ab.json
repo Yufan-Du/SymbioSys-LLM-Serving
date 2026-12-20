@@ -1,0 +1,93 @@
+{
+ "bench": "hotpotqa",
+ "start_state": "experience/hotpotqa/stage1.json",
+ "pf_k": 69.6,
+ "baseline": {
+  "pass": 17,
+  "score": 18.467,
+  "pjct_per_item": 13.373,
+  "tier_calls": {
+   "S": 0,
+   "M": 0,
+   "L": 40
+  },
+  "steps": [
+   "decompose",
+   "answer"
+  ]
+ },
+ "cells": {
+  "decompose:S": {
+   "step": "decompose",
+   "tier": "S",
+   "base_tier": "L",
+   "pass": 15,
+   "score": 17.267,
+   "d_pass": -2,
+   "d_score": -1.2,
+   "pjct_per_item": 7.113,
+   "d_pjct": -6.26,
+   "flips": 2,
+   "step_calls": 20,
+   "step_out_mean": 88.7,
+   "step_in_mean": 1472.7,
+   "step_len_finish": 0,
+   "cap": 1024,
+   "mean_wall_idle": 1.98
+  },
+  "decompose:M": {
+   "step": "decompose",
+   "tier": "M",
+   "base_tier": "L",
+   "pass": 17,
+   "score": 18.2,
+   "d_pass": 0,
+   "d_score": -0.267,
+   "pjct_per_item": 8.243,
+   "d_pjct": -5.13,
+   "flips": 2,
+   "step_calls": 20,
+   "step_out_mean": 110.2,
+   "step_in_mean": 1472.7,
+   "step_len_finish": 0,
+   "cap": null,
+   "mean_wall_idle": 1.89
+  },
+  "answer:S": {
+   "step": "answer",
+   "tier": "S",
+   "base_tier": "L",
+   "pass": 17,
+   "score": 18.467,
+   "d_pass": 0,
+   "d_score": 0.0,
+   "pjct_per_item": 7.79,
+   "d_pjct": -5.58,
+   "flips": 0,
+   "step_calls": 20,
+   "step_out_mean": 5.4,
+   "step_in_mean": 1644.3,
+   "step_len_finish": 0,
+   "cap": 8192,
+   "mean_wall_idle": 2.37
+  },
+  "answer:M": {
+   "step": "answer",
+   "tier": "M",
+   "base_tier": "L",
+   "pass": 17,
+   "score": 18.467,
+   "d_pass": 0,
+   "d_score": 0.0,
+   "pjct_per_item": 8.562,
+   "d_pjct": -4.81,
+   "flips": 0,
+   "step_calls": 20,
+   "step_out_mean": 5.4,
+   "step_in_mean": 1647.1,
+   "step_len_finish": 0,
+   "cap": null,
+   "mean_wall_idle": 3.07
+  }
+ }
+}

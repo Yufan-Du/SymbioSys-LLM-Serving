@@ -135,6 +135,6 @@ def state_md5(path):
 
 if __name__ == "__main__":
     if sys.argv[1] == "seed":
-        st = seed_state(sys.argv[2], sys.argv[3]); print(json.dumps({"tag": st["tag"], "artefacts": {k: (v["md5"] if isinstance(v, dict) and "md5" in v else "...") for k, v in st["artefacts"].items()}, "v2b": {b: (v["md5"] or "MISSING")[:8] for b, v in st["stage1_states"].items()}}))
+        st = seed_state(sys.argv[2], sys.argv[3]); print(json.dumps({"tag": st["tag"], "artefacts": {k: (v["md5"] if isinstance(v, dict) and "md5" in v else "...") for k, v in st["artefacts"].items()}, "stage1": {b: (v["md5"] or "MISSING")[:8] for b, v in st["stage1_states"].items()}}))
     elif sys.argv[1] == "show":
         st = json.load(open(sys.argv[2])); print(json.dumps({k: v for k, v in st.items() if k != "artefacts"}, indent=1)); print(st["artefacts"]["interpretation_guide"]["text"])

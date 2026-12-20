@@ -1,0 +1,116 @@
+{
+ "bench": "foqa",
+ "start_state": "experience/foqa/stage1.json",
+ "pf_k": 69.6,
+ "baseline": {
+  "pass": 8,
+  "score": 13.848,
+  "pjct_per_item": 13.531,
+  "tier_calls": {
+   "S": 0,
+   "M": 0,
+   "L": 40
+  },
+  "steps": [
+   "gather",
+   "answer"
+  ]
+ },
+ "cells": {
+  "gather:S": {
+   "step": "gather",
+   "tier": "S",
+   "base_tier": "L",
+   "pass": 7,
+   "score": 13.698,
+   "d_pass": -1,
+   "d_score": -0.15,
+   "pjct_per_item": 8.99,
+   "d_pjct": -4.54,
+   "flips": 3,
+   "step_calls": 20,
+   "step_out_mean": 98.1,
+   "step_in_mean": 738.2,
+   "step_len_finish": 1,
+   "cap": 1024,
+   "mean_wall_idle": 15.79
+  },
+  "gather:M": {
+   "step": "gather",
+   "tier": "M",
+   "base_tier": "L",
+   "pass": 7,
+   "score": 13.398,
+   "d_pass": -1,
+   "d_score": -0.45,
+   "pjct_per_item": 8.178,
+   "d_pjct": -5.35,
+   "flips": 1,
+   "step_calls": 20,
+   "step_out_mean": 16.3,
+   "step_in_mean": 738.2,
+   "step_len_finish": 0,
+   "cap": null,
+   "mean_wall_idle": 8.63
+  },
+  "answer:S": {
+   "step": "answer",
+   "tier": "S",
+   "base_tier": "L",
+   "pass": 4,
+   "score": 11.404,
+   "d_pass": -4,
+   "d_score": -2.444,
+   "pjct_per_item": 7.171,
+   "d_pjct": -6.36,
+   "flips": 6,
+   "step_calls": 20,
+   "step_out_mean": 82.5,
+   "step_in_mean": 4068.2,
+   "step_len_finish": 0,
+   "cap": 8192,
+   "mean_wall_idle": 7.63
+  },
+  "answer:M": {
+   "step": "answer",
+   "tier": "M",
+   "base_tier": "L",
+   "pass": 2,
+   "score": 11.735,
+   "d_pass": -6,
+   "d_score": -2.113,
+   "pjct_per_item": 12.13,
+   "d_pjct": -1.4,
+   "flips": 6,
+   "step_calls": 20,
+   "step_out_mean": 318.4,
+   "step_in_mean": 4436.0,
+   "step_len_finish": 0,
+   "cap": null,
+   "mean_wall_idle": 7.42
+  },
+  "form:L_digest_once": {
+   "step": "FORM L_digest_once",
+   "tier": "{\"digest\": \"L\"}",
+   "base_tier": "-",
+   "pass": 8,
+   "score": 13.512,
+   "d_pass": 0,
+   "d_score": -0.336,
+   "pjct_per_item": 32.711,
+   "d_pjct": 19.18,
+   "flips": 4,
+   "step_calls": 60,
+   "step_out_mean": 401.9,
+   "step_in_mean": 2012.2,
+   "step_len_finish": 0,
+   "cap": "-",
+   "mean_wall_idle": 15.44,
+   "tier_calls": {
+    "S": 0,
+    "M": 0,
+    "L": 60
+   }
+  }
+ }
+}

@@ -58,6 +58,26 @@ was re-run end to end after the change; the checks that were run are CPU-only (s
   builds them locally (`scripts/learn_stage1.sh` does this if a list is missing).
 - Data paths in the learners point at `bench/<app>/data` (filled by `bench/<app>/prepare.sh`) and `$SYMBIOSYS_WORK`.
 
+## Idle per-step tier A/B measurement (Stage I -> Stage II)
+
+- `symbiosys/stage1/measure.py` (+ `scripts/measure_stage1.sh`) is the per-step tier A/B measurement that produced the
+  tables Stage II read, ported from the Stage I learner's A/B command and its helpers (output-cap floors, compensated-form
+  cells with two human-written digest seed prompts, predicted-JCT model `symbiosys/stage1/jct_model.py`). Only names,
+  paths and comments changed, with one difference: the paper priced the predicted JCT of a cell against a shared load
+  specification built from the same Stage I states' static runs; the port prices it against the r0 runs of the
+  applications measured so far (`measure_stage1.sh all` measures all six r0 first). This affects only the predicted-JCT
+  column (shown to the Stage II examiner), not pass/score, flips or the capability table.
+- Check: replaying the port on the paper's own A/B case outputs (CPU only, no model calls) reproduces every pass, score,
+  delta, flip count and token mean of the original tables; the S caps match when the floors are taken from r0 as in a
+  fresh run; predicted JCT differs by at most 20 s/task (BrowseComp-Plus and TravelPlanner cells; pricing set).
+  **The port was not run end to end on GPUs.**
+- `experience/<app>/tier_ab.{json,md}` are the paper's tables. The only change: `start_state` now names the shipped state
+  (`experience/<app>/stage1.json`, byte-identical to the state measured). `stage2/build_capability_table.py` run on the
+  paper's Stage II runs with these files reproduces `experience/stage2/capability_table.json` byte for byte.
+- `scripts/learn_stage2.sh` uses `$SYMBIOSYS_WORK/runs/stage1_tier_ab/<app>/` when present and the shipped tables
+  otherwise, points the learner at the shipped idle references (`experience/stage2/idle_refs.json`, the paper's calibration)
+  unless `$SYMBIOSYS_WORK/idle_refs.json` exists, and builds the capability table after learning.
+
 ## What was checked (CPU only)
 
 `py_compile` of every module, import of the modules that do not need the AFlow runtime, template validation of every

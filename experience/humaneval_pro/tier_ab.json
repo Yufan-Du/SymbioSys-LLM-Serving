@@ -1,0 +1,139 @@
+{
+ "bench": "humaneval_pro",
+ "start_state": "experience/humaneval_pro/stage1.json",
+ "pf_k": 69.6,
+ "baseline": {
+  "pass": 17,
+  "score": 17.0,
+  "pjct_per_item": 12.274,
+  "tier_calls": {
+   "S": 0,
+   "M": 0,
+   "L": 23
+  },
+  "steps": [
+   "generate",
+   "test"
+  ]
+ },
+ "cells": {
+  "generate:S": {
+   "step": "generate",
+   "tier": "S",
+   "base_tier": "L",
+   "pass": 17,
+   "score": 17.0,
+   "d_pass": 0,
+   "d_score": 0.0,
+   "pjct_per_item": 5.848,
+   "d_pjct": -6.43,
+   "flips": 0,
+   "step_calls": 20,
+   "step_out_mean": 353.1,
+   "step_in_mean": 444.6,
+   "step_len_finish": 0,
+   "cap": 8192,
+   "mean_wall_idle": 6.1
+  },
+  "generate:M": {
+   "step": "generate",
+   "tier": "M",
+   "base_tier": "L",
+   "pass": 16,
+   "score": 16.0,
+   "d_pass": -1,
+   "d_score": -1.0,
+   "pjct_per_item": 7.007,
+   "d_pjct": -5.27,
+   "flips": 1,
+   "step_calls": 20,
+   "step_out_mean": 406.5,
+   "step_in_mean": 444.6,
+   "step_len_finish": 0,
+   "cap": null,
+   "mean_wall_idle": 4.3
+  },
+  "test:S": {
+   "step": "test",
+   "tier": "S",
+   "base_tier": "L",
+   "pass": 17,
+   "score": 17.0,
+   "d_pass": 0,
+   "d_score": 0.0,
+   "pjct_per_item": 11.533,
+   "d_pjct": -0.74,
+   "flips": 0,
+   "step_calls": 4,
+   "step_out_mean": 1331.2,
+   "step_in_mean": 971.2,
+   "step_len_finish": 0,
+   "cap": 8192,
+   "mean_wall_idle": 5.03
+  },
+  "test:M": {
+   "step": "test",
+   "tier": "M",
+   "base_tier": "L",
+   "pass": 16,
+   "score": 16.0,
+   "d_pass": -1,
+   "d_score": -1.0,
+   "pjct_per_item": 11.387,
+   "d_pjct": -0.89,
+   "flips": 1,
+   "step_calls": 4,
+   "step_out_mean": 547.5,
+   "step_in_mean": 879.8,
+   "step_len_finish": 0,
+   "cap": null,
+   "mean_wall_idle": 4.45
+  },
+  "form:M_generate": {
+   "step": "FORM M_generate",
+   "tier": "{\"generate\": \"M\"}",
+   "base_tier": "-",
+   "pass": 16,
+   "score": 16.0,
+   "d_pass": -1,
+   "d_score": -1.0,
+   "pjct_per_item": 6.929,
+   "d_pjct": -5.34,
+   "flips": 1,
+   "step_calls": 24,
+   "step_out_mean": 511.2,
+   "step_in_mean": 523.0,
+   "step_len_finish": 0,
+   "cap": "-",
+   "mean_wall_idle": 3.47,
+   "tier_calls": {
+    "S": 0,
+    "M": 20,
+    "L": 4
+   }
+  },
+  "form:S_generate": {
+   "step": "FORM S_generate",
+   "tier": "{\"generate\": \"S\"}",
+   "base_tier": "-",
+   "pass": 17,
+   "score": 17.0,
+   "d_pass": 0,
+   "d_score": 0.0,
+   "pjct_per_item": 5.542,
+   "d_pjct": -6.73,
+   "flips": 0,
+   "step_calls": 25,
+   "step_out_mean": 471.8,
+   "step_in_mean": 531.0,
+   "step_len_finish": 0,
+   "cap": "-",
+   "mean_wall_idle": 4.65,
+   "tier_calls": {
+    "S": 20,
+    "M": 0,
+    "L": 5
+   }
+  }
+ }
+}

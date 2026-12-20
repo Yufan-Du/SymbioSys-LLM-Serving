@@ -2,9 +2,11 @@
 """Build capability_table.json (per application, step role and served model pool) from learning-time data only: idle
 per-step A/B runs on the offline items, and every learning-time task in which a role ran on S or M under a background-load
 scenario, compared item by item with the all-L baseline of the same scenario. Uses no evaluation task and no task text.
-usage: build_capability_table.py <stage2_runs_dir> <idle_ab_dir> <out_json>  (directory layout as written by stage2/learn.py)"""
+usage: build_capability_table.py <stage2_runs_dir> <idle_ab_dir> <out_json>  (directory layout as written by stage2/learn.py;
+       idle_ab_dir as written by scripts/measure_stage1.sh; an application missing there falls back to experience/<app>/tier_ab.json)"""
 import collections, glob, json, os, sys
 R, IDLE_AB, OUT = sys.argv[1], sys.argv[2], sys.argv[3]
+ROOT = os.environ.get("SYMBIOSYS_ROOT") or os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 B = ("bcp", "tp", "bcb", "foqa", "hotpotqa", "humaneval_pro")
 
 
@@ -48,6 +50,7 @@ for cond, label, d in runs:
 ab = {}
 for b in B:
     f = f"{IDLE_AB}/{b}/tier_ab.json"
+    if not os.path.exists(f): f = f"{ROOT}/experience/{b}/tier_ab.json"
     if os.path.exists(f):
         j = json.load(open(f))
         for k, c in j["cells"].items():

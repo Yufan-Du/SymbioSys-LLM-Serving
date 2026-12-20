@@ -1,0 +1,116 @@
+{
+ "bench": "bcp",
+ "start_state": "experience/bcp/stage1.json",
+ "pf_k": 69.6,
+ "baseline": {
+  "pass": 8,
+  "score": 8.0,
+  "pjct_per_item": 55.924,
+  "tier_calls": {
+   "S": 0,
+   "M": 0,
+   "L": 80
+  },
+  "steps": [
+   "gather",
+   "answer"
+  ]
+ },
+ "cells": {
+  "gather:S": {
+   "step": "gather",
+   "tier": "S",
+   "base_tier": "L",
+   "pass": 6,
+   "score": 6.0,
+   "d_pass": -2,
+   "d_score": -2.0,
+   "pjct_per_item": 17.103,
+   "d_pjct": -38.82,
+   "flips": 2,
+   "step_calls": 60,
+   "step_out_mean": 72.1,
+   "step_in_mean": 8780.1,
+   "step_len_finish": 0,
+   "cap": 1024,
+   "mean_wall_idle": 8.62
+  },
+  "gather:M": {
+   "step": "gather",
+   "tier": "M",
+   "base_tier": "L",
+   "pass": 6,
+   "score": 6.0,
+   "d_pass": -2,
+   "d_score": -2.0,
+   "pjct_per_item": 157.431,
+   "d_pjct": 101.51,
+   "flips": 4,
+   "step_calls": 60,
+   "step_out_mean": 74.3,
+   "step_in_mean": 8969.8,
+   "step_len_finish": 0,
+   "cap": null,
+   "mean_wall_idle": 57.27
+  },
+  "answer:S": {
+   "step": "answer",
+   "tier": "S",
+   "base_tier": "L",
+   "pass": 8,
+   "score": 8.0,
+   "d_pass": 0,
+   "d_score": 0.0,
+   "pjct_per_item": 168.604,
+   "d_pjct": 112.68,
+   "flips": 2,
+   "step_calls": 20,
+   "step_out_mean": 6975.6,
+   "step_in_mean": 26896.8,
+   "step_len_finish": 4,
+   "cap": 65536,
+   "mean_wall_idle": 42.71
+  },
+  "answer:M": {
+   "step": "answer",
+   "tier": "M",
+   "base_tier": "L",
+   "pass": 8,
+   "score": 8.0,
+   "d_pass": 0,
+   "d_score": 0.0,
+   "pjct_per_item": 94.662,
+   "d_pjct": 38.74,
+   "flips": 2,
+   "step_calls": 20,
+   "step_out_mean": 1302.3,
+   "step_in_mean": 26522.2,
+   "step_len_finish": 0,
+   "cap": null,
+   "mean_wall_idle": 14.57
+  },
+  "form:L_digest_once": {
+   "step": "FORM L_digest_once",
+   "tier": "{\"digest\": \"L\"}",
+   "base_tier": "-",
+   "pass": 8,
+   "score": 8.0,
+   "d_pass": 0,
+   "d_score": 0.0,
+   "pjct_per_item": 61.95,
+   "d_pjct": 6.03,
+   "flips": 0,
+   "step_calls": 100,
+   "step_out_mean": 464.1,
+   "step_in_mean": 11125.1,
+   "step_len_finish": 0,
+   "cap": "-",
+   "mean_wall_idle": 16.89,
+   "tier_calls": {
+    "S": 0,
+    "M": 0,
+    "L": 100
+   }
+  }
+ }
+}

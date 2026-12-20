@@ -1,0 +1,56 @@
+{
+ "bench": "bcb",
+ "start_state": "experience/bcb/stage1.json",
+ "pf_k": 69.6,
+ "baseline": {
+  "pass": 11,
+  "score": 11.0,
+  "pjct_per_item": 10.458,
+  "tier_calls": {
+   "S": 0,
+   "M": 0,
+   "L": 20
+  },
+  "steps": [
+   "generate"
+  ]
+ },
+ "cells": {
+  "generate:S": {
+   "step": "generate",
+   "tier": "S",
+   "base_tier": "L",
+   "pass": 11,
+   "score": 11.0,
+   "d_pass": 0,
+   "d_score": 0.0,
+   "pjct_per_item": 2.24,
+   "d_pjct": -8.22,
+   "flips": 0,
+   "step_calls": 20,
+   "step_out_mean": 338.5,
+   "step_in_mean": 391.1,
+   "step_len_finish": 0,
+   "cap": 8192,
+   "mean_wall_idle": 2.14
+  },
+  "generate:M": {
+   "step": "generate",
+   "tier": "M",
+   "base_tier": "L",
+   "pass": 12,
+   "score": 12.0,
+   "d_pass": 1,
+   "d_score": 1.0,
+   "pjct_per_item": 2.692,
+   "d_pjct": -7.77,
+   "flips": 1,
+   "step_calls": 20,
+   "step_out_mean": 242.3,
+   "step_in_mean": 391.1,
+   "step_len_finish": 0,
+   "cap": null,
+   "mean_wall_idle": 1.29
+  }
+ }
+}
