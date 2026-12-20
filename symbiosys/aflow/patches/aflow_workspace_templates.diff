@@ -1,0 +1,36 @@
+diff -ruN a/workspace/HumanEval/workflows/template/operator.py b/workspace/HumanEval/workflows/template/operator.py
+--- a/workspace/HumanEval/workflows/template/operator.py
++++ b/workspace/HumanEval/workflows/template/operator.py
+@@ -80,7 +80,13 @@
+         for test_case in test_cases:
+             test_code = test_case_2_test_function(solution, test_case, entry_point)
+             try:
+-                exec(test_code, globals())
++                import signal  # uniform 30 s code-execution timeout per test run (official exec has none)
++                def _to(*_a): raise TimeoutError("Execution timed out (30 s)")
++                signal.signal(signal.SIGALRM, _to); signal.alarm(30)
++                try:
++                    exec(test_code, globals())
++                finally:
++                    signal.alarm(0)
+             except AssertionError as e:
+                 exc_type, exc_value, exc_traceback = sys.exc_info()
+                 tb_str = traceback.format_exception(exc_type, exc_value, exc_traceback)
+diff -ruN a/workspace/MBPP/workflows/template/operator.py b/workspace/MBPP/workflows/template/operator.py
+--- a/workspace/MBPP/workflows/template/operator.py
++++ b/workspace/MBPP/workflows/template/operator.py
+@@ -80,7 +80,13 @@
+         for test_case in test_cases:
+             test_code = test_case_2_test_function(solution, test_case, entry_point)
+             try:
+-                exec(test_code, globals())
++                import signal  # uniform 30 s code-execution timeout per test run (official exec has none)
++                def _to(*_a): raise TimeoutError("Execution timed out (30 s)")
++                signal.signal(signal.SIGALRM, _to); signal.alarm(30)
++                try:
++                    exec(test_code, globals())
++                finally:
++                    signal.alarm(0)
+             except AssertionError as e:
+                 exc_type, exc_value, exc_traceback = sys.exc_info()
+                 tb_str = traceback.format_exception(exc_type, exc_value, exc_traceback)

@@ -1,0 +1,56 @@
+{
+ "version": 1,
+ "tag": "stage2_final",
+ "stage1_states": {
+  "bcp": {
+   "path": "experience/bcp/stage1.json",
+   "md5": "a122f7d91cf032270ebea04a5e09dfc7"
+  },
+  "tp": {
+   "path": "experience/tp/stage1.json",
+   "md5": "1ffc7daa8e2204bea6fb86a27968f3c8"
+  },
+  "bcb": {
+   "path": "experience/bcb/stage1.json",
+   "md5": "fc143de6024a2de89e5b6668b5ca9acd"
+  },
+  "foqa": {
+   "path": "experience/foqa/stage1.json",
+   "md5": "08f1eaf914a5c62bcd45d53509de3044"
+  },
+  "hotpotqa": {
+   "path": "experience/hotpotqa/stage1.json",
+   "md5": "b2a4ce00de39b8013488773c10967d8a"
+  },
+  "humaneval_pro": {
+   "path": "experience/humaneval_pro/stage1.json",
+   "md5": "ffeb9fac296ec6d849e968dc91291064"
+  }
+ },
+ "composer_tier": "M",
+ "composer_max_tokens": 1024,
+ "artefacts": {
+  "price_table_spec": {
+   "text": "# Price table spec \u2014 v2 (learned artefact, edited by the examiner)\n\nWhat the composer sees before every task, in this order: the guide, then one row per pool, then one hint line per active step.\n- Pools:\n  - S = small MoE, 1 GPU, prefill ~50k tok/s.\n  - M = medium dense 27B, 1 GPU, ~2k tok/s.\n  - L = large, 2 GPUs, ~25k tok/s.\n\nPool row fields:\n- in_flight, waiting.\n- slowdown_x = current median per-output-token latency / calibrated idle (1.0 = idle). Outputs shorter than 256 tokens are ignored; with no samples it falls back to the in-flight model.\n- band.\n- ttft_est_s.\n- prefill_x = recent prompt-token throughput / pool prefill capacity.\n- long_prompts_60s = requests with >= 8k prompt tokens in the window.\n\nStep hint line (presentation step_hints):\n- Format: `<step> | template tier | prompt class (short <4k / mid 4-16k / long >16k, from the step type) | hint`.\n- The hint is derived ONLY from the band of the step's template pool: `keep` (normal), `consider moving` (consider), `move if a rule allows` (offload more).\n- It does NOT evaluate the bench rules. The bench rule decides.\n- Keeping a step that a rule names as 'stays on L' is correct, not a violation.\n\nHow computed:\n- Gateway /status (60 s median) first.\n- Then the request-log tail when there are < 3 samples.\n- Then the in-flight model.\n- Never any task information.\n\n```json\n{\"fields\": [\"pool\", \"in_flight\", \"waiting\", \"slowdown_x\", \"band\", \"ttft_est_s\", \"prefill_x\", \"long_prompts_60s\"],\n \"format\": \"table\", \"slowdown_source\": [\"gateway_lat_ratio\", \"request_log\", \"inflight_model\"], \"window_s\": 60, \"decimals\": 1,\n \"inflight_slope\": {\"S\": 0.031, \"M\": 0.15, \"L\": 0.037},\n \"bands\": [[0.0, 1.5, \"normal\"], [1.5, 2.0, \"consider offloading\"], [2.0, 1e9, \"offload more\"]],\n \"presentation\": \"step_hints\", \"verbosity\": \"terse\", \"idle_column\": false, \"order\": \"guide_first\",\n \"note\": \"slowdown_x = current per-output-token latency / idle of the same pool (1.0 = idle). Step hints reflect only the template pool's band; the numbered bench rule decides the tier, and a rule that says 'stay on L' overrides a 'move' hint. For S and M, in_flight is the clean load signal: treat S/M as normal when in_flight <= 2 even if slowdown_x reads up to 2.0. prefill_x matters only for the pool that RECEIVES a long prompt (M saturates first).\"}\n```\n\nPresentation choice:\n- Step hints raised U3 from 0.21 to 0.41 and cut U4 from 75/85 to 24/60. U1 excess is 0.27, above its gate. Kept.\n- The description is corrected to band-only, so hint and rule no longer appear to conflict.\n- Re-select on U0-U3 plus the quality bar.",
+   "md5": "c116c37e81ef0b9ef0e0b9973b945bbc",
+   "chars": 2574
+  },
+  "rules": {
+   "bcp": "",
+   "tp": "",
+   "bcb": "",
+   "foqa": "",
+   "hotpotqa": "",
+   "humaneval_pro": ""
+  },
+  "prompt_variants": {
+   "bcp": {},
+   "tp": {},
+   "bcb": {},
+   "foqa": {},
+   "hotpotqa": {},
+   "humaneval_pro": {}
+  }
+ },
+ "note": "The interpretation guide used online is experience/stage2/guide.md (SYMBIOSYS_GUIDE); per-application rules and prompt variants are empty in the deployed state."
+}

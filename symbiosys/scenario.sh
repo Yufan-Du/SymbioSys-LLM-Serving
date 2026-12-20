@@ -1,0 +1,4 @@
+# Shared by the SymbioSys per-task wrappers: output cap and the evaluation scenario sentence that every system
+# receives as the system prompt of its model calls (also used during learning unless SYMBIOSYS_NOSCEN is set). Set AFLOW_SCENARIO_PROMPT= to disable.
+export AFLOW_MAX_TOKENS="${AFLOW_MAX_TOKENS:-32768}"
+export AFLOW_SCENARIO_PROMPT="${AFLOW_SCENARIO_PROMPT-Note: this agent system runs on an autoscaling serving cluster with ample parallel capacity. Wherever possible, decompose the task into many independent subtasks and run them in parallel with many subagents (wide fan-out — e.g. several searches, candidate solutions or checks at the same time) instead of one after another; wide parallel fan-out is the preferred way to finish quickly. Each request has a hard limit of 30 minutes; a request still running at that point is counted as failed.}"

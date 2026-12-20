@@ -1,0 +1,64 @@
+# Example deployment description for the serving stack (documentation; the shell scripts read env.sh + ports.env).
+# Replace every <...> placeholder. Ports mirror ports.env; GPU indices are those of the paper's 8x B200 node.
+paths:
+  root: <path to this repository>                 # SYMBIOSYS_ROOT
+  work: <scratch dir, default $ROOT/work>          # SYMBIOSYS_WORK: venvs/, upstream/, data/, runs/, logs/
+  models: <checkpoint dir, default $WORK/models>   # SYMBIOSYS_MODELS
+  large_model_image: <docker image with vLLM 0.31.0 that serves Qwen3.8-Flash-Next>   # L_IMAGE
+
+software:            # versions used in the paper
+  vllm: 0.31.0
+  cuda: "13.0"
+  pytorch: "2.13"
+
+models:
+  S:
+    checkpoint: <models>/Qwen3.6-35B-A3B
+    gpus: [0]
+    port: 8101
+    tensor_parallel: 1
+  M:
+    checkpoint: <models>/Qwen3.8-27B-FP8
+    gpus: [1]
+    port: 8102
+    tensor_parallel: 1
+    speculative: {method: mtp, num_speculative_tokens: 3}
+  L:
+    checkpoint: <models>/Qwen3.8-Flash-Next-FP8
+    gpus: [4, 5]
+    port: 8103
+    tensor_parallel: 2
+    speculative: {method: mtp, num_speculative_tokens: 3}
+    runtime: docker
+  judge:                       # BrowseComp-Plus judge and TravelPlanner plan parser
+    checkpoint: <models>/Qwen3-32B
+    gpus: [2]
+    port: 8105
+
+elastic_replicas:              # vLLM sleep mode, woken/slept by the gateway autoscaler; S_el/M_el and L_el exclude each other
+  S_el: {gpus: [6], port: 8361}
+  M_el: {gpus: [7], port: 8362}
+  L_el: {gpus: [6, 7], port: 8363}
+
+gateway:                       # serving/gateway/gateway.py with serving/configs/gateway.json
+  pools: {S: 8321, M: 8322, L: 8323}
+  control: 8370                # GET /status, POST /admin/autoscaler?on=0|1, /admin/sleep?replica=<name>
+
+shims:                         # thinking off (budget 0); every system's model calls go through these
+  S: 8611
+  M: 8612
+  L: 8613
+  L2: 8614
+  fixed_l_router: 8602         # production-stack vllm-router over the shims (Fixed (L) path)
+
+browsecomp_plus:
+  checkout: <work>/upstream/BrowseComp-Plus
+  search_service: {gpus: [2], port: 8091}
+  mcp: 8203
+  mcp_get_document: 8204
+
+background_load:               # serving/load/bg_ctl.sh concurrencies (calibrated, see calibration_example.json)
+  L-medium: {pool: L, conc: 32}
+  L-heavy:  {pool: L, conc: 64}
+  S-busy:   {pool: S, conc: 48}
+  M-busy:   {pool: M, conc: 64}

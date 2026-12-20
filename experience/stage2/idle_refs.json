@@ -1,0 +1,119 @@
+{
+ "S": {
+  "s_per_tok": 0.003009,
+  "ttft_s": 0.035,
+  "n": 6,
+  "lengths": [
+   128,
+   512,
+   1024
+  ],
+  "reps": 2,
+  "points": [
+   [
+    0.421,
+    128
+   ],
+   [
+    0.419,
+    128
+   ],
+   [
+    1.575,
+    512
+   ],
+   [
+    1.576,
+    512
+   ],
+   [
+    3.116,
+    1024
+   ],
+   [
+    3.116,
+    1024
+   ]
+  ],
+  "resid_max_s": 0.001,
+  "source": "calib-idle 2026-10-15T16:25:28Z (first-request-is-idle; gw in-flight 0 on all pools; fit lat = a + b*out over (128, 512, 1024) x 2 via gateway ports)"
+ },
+ "M": {
+  "s_per_tok": 0.003984,
+  "ttft_s": 0.169,
+  "n": 6,
+  "lengths": [
+   128,
+   512,
+   1024
+  ],
+  "reps": 2,
+  "points": [
+   [
+    0.656,
+    128
+   ],
+   [
+    0.646,
+    128
+   ],
+   [
+    2.257,
+    512
+   ],
+   [
+    2.26,
+    512
+   ],
+   [
+    4.229,
+    1024
+   ],
+   [
+    4.226,
+    1024
+   ]
+  ],
+  "resid_max_s": 0.051,
+  "source": "calib-idle 2026-10-15T16:25:43Z (first-request-is-idle; gw in-flight 0 on all pools; fit lat = a + b*out over (128, 512, 1024) x 2 via gateway ports)"
+ },
+ "L": {
+  "s_per_tok": 0.003094,
+  "ttft_s": 0.287,
+  "n": 6,
+  "lengths": [
+   128,
+   512,
+   1024
+  ],
+  "reps": 2,
+  "points": [
+   [
+    0.607,
+    128
+   ],
+   [
+    0.6,
+    128
+   ],
+   [
+    2.007,
+    512
+   ],
+   [
+    2.011,
+    512
+   ],
+   [
+    3.396,
+    1024
+   ],
+   [
+    3.395,
+    1024
+   ]
+  ],
+  "resid_max_s": 0.141,
+  "source": "calib-idle 2026-10-15T16:25:55Z (first-request-is-idle; gw in-flight 0 on all pools; fit lat = a + b*out over (128, 512, 1024) x 2 via gateway ports)"
+ }
+}

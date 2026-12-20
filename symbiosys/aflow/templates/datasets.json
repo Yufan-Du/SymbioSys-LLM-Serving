@@ -1,0 +1,56 @@
+{
+ "bcb": {
+  "dataset": "T0BCB",
+  "files_md5": {
+   "op_prompt.py": "193a39ea6446551bdfd8f95ae96a0fa7",
+   "operator.json": "d51d1586aeee6c43023fcaf4df93cf2a",
+   "operator.py": "b65d0ed4ab3723d24b7962b9c22a1b18",
+   "operator_an.py": "e396202c1cd4a6476ac33306ee5418c1"
+  }
+ },
+ "bcp": {
+  "dataset": "NBBCP",
+  "files_md5": {
+   "op_prompt.py": "dd2937932c7806b1a5a39b0c6d0d0ebf",
+   "operator.json": "3231426b9ad3f27360378d856668b7b6",
+   "operator.py": "9bde033171adbf4b982d37a291afd630",
+   "operator_an.py": "b99feaeca607019445b3fd0fb6338a1e"
+  }
+ },
+ "foqa": {
+  "dataset": "NBFanOutQA",
+  "files_md5": {
+   "op_prompt.py": "dd2937932c7806b1a5a39b0c6d0d0ebf",
+   "operator.json": "af3ed2f036a2e190eb07d2843d037786",
+   "operator.py": "e1e80d5061c5345f604bbd5308419913",
+   "operator_an.py": "b99feaeca607019445b3fd0fb6338a1e"
+  }
+ },
+ "hotpotqa": {
+  "dataset": "T0HotpotQA",
+  "files_md5": {
+   "op_prompt.py": "dd2937932c7806b1a5a39b0c6d0d0ebf",
+   "operator.json": "25135d1f880b127c325d5ffbd5c93540",
+   "operator.py": "495e13b28c681644881d6e7867918b21",
+   "operator_an.py": "b99feaeca607019445b3fd0fb6338a1e"
+  }
+ },
+ "humaneval_pro": {
+  "dataset": "T0HEPro",
+  "files_md5": {
+   "op_prompt.py": "193a39ea6446551bdfd8f95ae96a0fa7",
+   "operator.json": "d51d1586aeee6c43023fcaf4df93cf2a",
+   "operator.py": "75f7d43cabe3b49b25e8e04be85afff5",
+   "operator_an.py": "e396202c1cd4a6476ac33306ee5418c1"
+  }
+ },
+ "tp": {
+  "dataset": "NBTravelPlanner",
+  "files_md5": {
+   "op_prompt.py": "dd2937932c7806b1a5a39b0c6d0d0ebf",
+   "operator.json": "cf422ee784873e2285f9d39dbf717f7a",
+   "operator.py": "04c47698af5d946bfa47e5e5e4a00233",
+   "operator_an.py": "b99feaeca607019445b3fd0fb6338a1e"
+  }
+ }
+}

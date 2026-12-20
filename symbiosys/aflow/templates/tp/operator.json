@@ -1,0 +1,18 @@
+{
+    "Custom": {
+        "description": "Generates anything based on customized input and instruction.",
+        "interface": "custom(input: str, instruction: str) -> dict with key 'response' of type str"
+    },
+    "ScEnsemble": {
+        "description": "Uses self-consistency to select the solution that appears most frequently in the solution list, improve the selection to enhance the choice of the best solution.",
+        "interface": "sc_ensemble(solutions: List[str]) -> dict with key 'response' of type str"
+    },
+    "AnswerGenerate": {
+        "description": "Generate step by step based on the input. The step by step thought process is in the field of 'thought', and the final answer is in the field of 'answer'.",
+        "interface": "answer_generate(input: str) -> dict with key 'thought' of type str, 'answer' of type str"
+    },
+    "TravelTools": {
+        "description": "Executes travel-database tool actions (no LLM call) and returns their results as text. Actions use the format FlightSearch[Departure City, Destination City, YYYY-MM-DD] (flights on a date), GoogleDistanceMatrix[Origin, Destination, Mode] with Mode self-driving or taxi (distance, time, cost), AccommodationSearch[City], RestaurantSearch[City], AttractionSearch[City], CitySearch[State] (cities of a state). Pass one or more actions, one per line; all of them are executed and each result is returned after its action. Plans must only use information returned by these tools.",
+        "interface": "travel_tools(actions: str) -> dict with key 'response' of type str"
+    }
+}

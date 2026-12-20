@@ -1,0 +1,6335 @@
+{
+ "level": "heavy",
+ "split": "eval",
+ "lambda": 3.0,
+ "window": 300.0,
+ "seed": 9,
+ "n_total": 900,
+ "per_bench": {
+  "humaneval_pro": 150,
+  "bcp": 150,
+  "hotpotqa": 150,
+  "bcb": 150,
+  "tp": 150,
+  "foqa": 150
+ },
+ "benches": [
+  "bcb",
+  "bcp",
+  "foqa",
+  "hotpotqa",
+  "humaneval_pro",
+  "tp"
+ ],
+ "sha1": "5a7ce5be51f7126aff65f5f1bf4d2e10670716a4",
+ "derivation": {
+  "from": "arrivals_medium_600.json",
+  "source_content_sha1": "209bf0a8b7a7f96e70db09b7ff316899626a4056",
+  "kind": "repeat_prefix",
+  "k": 50,
+  "repeats": 300,
+  "unique_items": 600
+ },
+ "arrivals": [
+  {
+   "t": 0.711,
+   "bench": "humaneval_pro",
+   "case_id": "49",
+   "idx": 0,
+   "repeat": 0
+  },
+  {
+   "t": 0.962,
+   "bench": "bcp",
+   "case_id": "715",
+   "idx": 1,
+   "repeat": 0
+  },
+  {
+   "t": 1.229,
+   "bench": "hotpotqa",
+   "case_id": "5adf21bc5542993344016bf4",
+   "idx": 2,
+   "repeat": 0
+  },
+  {
+   "t": 1.603,
+   "bench": "bcb",
+   "case_id": "BigCodeBench/973",
+   "idx": 3,
+   "repeat": 0
+  },
+  {
+   "t": 1.735,
+   "bench": "bcp",
+   "case_id": "1083",
+   "idx": 4,
+   "repeat": 0
+  },
+  {
+   "t": 2.281,
+   "bench": "tp",
+   "case_id": "171",
+   "idx": 5,
+   "repeat": 0
+  },
+  {
+   "t": 2.383,
+   "bench": "bcp",
+   "case_id": "320",
+   "idx": 6,
+   "repeat": 0
+  },
+  {
+   "t": 2.534,
+   "bench": "foqa",
+   "case_id": "146e74771fcf6a30",
+   "idx": 7,
+   "repeat": 0
+  },
+  {
+   "t": 2.702,
+   "bench": "bcb",
+   "case_id": "BigCodeBench/905",
+   "idx": 8,
+   "repeat": 1
+  },
+  {
+   "t": 2.861,
+   "bench": "bcb",
+   "case_id": "BigCodeBench/839",
+   "idx": 9,
+   "repeat": 0
+  },
+  {
+   "t": 2.955,
+   "bench": "hotpotqa",
+   "case_id": "5a7337715542991f9a20c690",
+   "idx": 10,
+   "repeat": 0
+  },
+  {
+   "t": 3.089,
+   "bench": "humaneval_pro",
+   "case_id": "13",
+   "idx": 11,
+   "repeat": 0
+  },
+  {
+   "t": 3.386,
+   "bench": "tp",
+   "case_id": "130",
+   "idx": 12,
+   "repeat": 1
+  },
+  {
+   "t": 4.73,
+   "bench": "bcb",
+   "case_id": "BigCodeBench/872",
+   "idx": 13,
+   "repeat": 0
+  },
+  {
+   "t": 5.375,
+   "bench": "hotpotqa",
+   "case_id": "5ac5101455429924173fb592",
+   "idx": 14,
+   "repeat": 1
+  },
+  {
+   "t": 5.745,
+   "bench": "tp",
+   "case_id": "158",
+   "idx": 15,
+   "repeat": 1
+  },
+  {
+   "t": 5.968,
+   "bench": "bcp",
+   "case_id": "909",
+   "idx": 16,
+   "repeat": 1
+  },
+  {
+   "t": 6.212,
+   "bench": "bcb",
+   "case_id": "BigCodeBench/533",
+   "idx": 17,
+   "repeat": 1
+  },
+  {
+   "t": 6.283,
+   "bench": "bcb",
+   "case_id": "BigCodeBench/409",
+   "idx": 18,
+   "repeat": 0
+  },
+  {
+   "t": 6.781,
+   "bench": "tp",
+   "case_id": "48",
+   "idx": 19,
+   "repeat": 0
+  },
+  {
+   "t": 7.361,
+   "bench": "hotpotqa",
+   "case_id": "5add48465542992200553a80",
+   "idx": 20,
+   "repeat": 0
+  },
+  {
+   "t": 7.749,
+   "bench": "hotpotqa",
+   "case_id": "5a8e0cb85542995085b373b2",
+   "idx": 21,
+   "repeat": 0
+  },
+  {
+   "t": 8.25,
+   "bench": "bcp",
+   "case_id": "907",
+   "idx": 22,
+   "repeat": 0
+  },
+  {
+   "t": 8.431,
+   "bench": "humaneval_pro",
+   "case_id": "54",
+   "idx": 23,
+   "repeat": 0
+  },
+  {
+   "t": 8.94,
+   "bench": "bcb",
+   "case_id": "BigCodeBench/876",
+   "idx": 24,
+   "repeat": 0
+  },
+  {
+   "t": 8.945,
+   "bench": "bcb",
+   "case_id": "BigCodeBench/1030",
+   "idx": 25,
+   "repeat": 0
+  },
+  {
+   "t": 9.13,
+   "bench": "foqa",
+   "case_id": "6892ea25e6eb5793",
+   "idx": 26,
+   "repeat": 0
+  },
+  {
+   "t": 9.595,
+   "bench": "hotpotqa",
+   "case_id": "5a80541d5542996402f6a4d2",
+   "idx": 27,
+   "repeat": 1
+  },
+  {
+   "t": 9.621,
+   "bench": "foqa",
+   "case_id": "8c658fbd12f23a02",
+   "idx": 28,
+   "repeat": 0
+  },
+  {
+   "t": 9.71,
+   "bench": "bcb",
+   "case_id": "BigCodeBench/958",
+   "idx": 29,
+   "repeat": 0
+  },
+  {
+   "t": 10.06,
+   "bench": "tp",
+   "case_id": "86",
+   "idx": 30,
+   "repeat": 0
+  },
+  {
+   "t": 10.359,
+   "bench": "foqa",
+   "case_id": "d001e4f3d27fac66",
+   "idx": 31,
+   "repeat": 1
+  },
+  {
+   "t": 10.575,
+   "bench": "bcp",
+   "case_id": "206",
+   "idx": 32,
+   "repeat": 0
+  },
+  {
+   "t": 11.165,
+   "bench": "foqa",
+   "case_id": "3cde441dc7f18bf4",
+   "idx": 33,
+   "repeat": 1
+  },
+  {
+   "t": 11.228,
+   "bench": "bcb",
+   "case_id": "BigCodeBench/1002",
+   "idx": 34,
+   "repeat": 1
+  },
+  {
+   "t": 11.247,
+   "bench": "bcb",
+   "case_id": "BigCodeBench/766",
+   "idx": 35,
+   "repeat": 1
+  },
+  {
+   "t": 11.542,
+   "bench": "bcp",
+   "case_id": "450",
+   "idx": 36,
+   "repeat": 0
+  },
+  {
+   "t": 11.852,
+   "bench": "humaneval_pro",
+   "case_id": "63",
+   "idx": 37,
+   "repeat": 1
+  },
+  {
+   "t": 12.347,
+   "bench": "bcp",
+   "case_id": "436",
+   "idx": 38,
+   "repeat": 0
+  },
+  {
+   "t": 12.577,
+   "bench": "tp",
+   "case_id": "4",
+   "idx": 39,
+   "repeat": 1
+  },
+  {
+   "t": 13.519,
+   "bench": "tp",
+   "case_id": "29",
+   "idx": 40,
+   "repeat": 0
+  },
+  {
+   "t": 13.701,
+   "bench": "foqa",
+   "case_id": "a5f1f57ef5909b83",
+   "idx": 41,
+   "repeat": 0
+  },
+  {
+   "t": 14.907,
+   "bench": "tp",
+   "case_id": "128",
+   "idx": 42,
+   "repeat": 0
+  },
+  {
+   "t": 15.252,
+   "bench": "hotpotqa",
+   "case_id": "5ae14def55429901ffe4ae4a",
+   "idx": 43,
+   "repeat": 1
+  },
+  {
+   "t": 15.423,
+   "bench": "bcb",
+   "case_id": "BigCodeBench/225",
+   "idx": 44,
+   "repeat": 0
+  },
+  {
+   "t": 15.49,
+   "bench": "tp",
+   "case_id": "167",
+   "idx": 45,
+   "repeat": 0
+  },
+  {
+   "t": 15.673,
+   "bench": "hotpotqa",
+   "case_id": "5ac2a41e55429967731025d0",
+   "idx": 46,
+   "repeat": 0
+  },
+  {
+   "t": 16.204,
+   "bench": "foqa",
+   "case_id": "9fbd3a09aab4c8a1",
+   "idx": 47,
+   "repeat": 0
+  },
+  {
+   "t": 16.339,
+   "bench": "tp",
+   "case_id": "111",
+   "idx": 48,
+   "repeat": 0
+  },
+  {
+   "t": 16.342,
+   "bench": "foqa",
+   "case_id": "ebe557cd696ab6ea",
+   "idx": 49,
+   "repeat": 1
+  },
+  {
+   "t": 17.117,
+   "bench": "humaneval_pro",
+   "case_id": "63",
+   "idx": 50,
+   "repeat": 0
+  },
+  {
+   "t": 17.246,
+   "bench": "foqa",
+   "case_id": "70da494f6dbf575c",
+   "idx": 51,
+   "repeat": 0
+  },
+  {
+   "t": 17.289,
+   "bench": "bcp",
+   "case_id": "1148",
+   "idx": 52,
+   "repeat": 0
+  },
+  {
+   "t": 17.484,
+   "bench": "bcp",
+   "case_id": "864",
+   "idx": 53,
+   "repeat": 0
+  },
+  {
+   "t": 18.111,
+   "bench": "bcp",
+   "case_id": "176",
+   "idx": 54,
+   "repeat": 0
+  },
+  {
+   "t": 18.165,
+   "bench": "tp",
+   "case_id": "130",
+   "idx": 55,
+   "repeat": 0
+  },
+  {
+   "t": 18.186,
+   "bench": "bcp",
+   "case_id": "720",
+   "idx": 56,
+   "repeat": 1
+  },
+  {
+   "t": 18.21,
+   "bench": "foqa",
+   "case_id": "3d5d3d43bae31b4b",
+   "idx": 57,
+   "repeat": 0
+  },
+  {
+   "t": 18.328,
+   "bench": "humaneval_pro",
+   "case_id": "25",
+   "idx": 58,
+   "repeat": 0
+  },
+  {
+   "t": 18.357,
+   "bench": "bcb",
+   "case_id": "BigCodeBench/1115",
+   "idx": 59,
+   "repeat": 0
+  },
+  {
+   "t": 18.681,
+   "bench": "foqa",
+   "case_id": "291b1c294b1a69a7",
+   "idx": 60,
+   "repeat": 0
+  },
+  {
+   "t": 18.798,
+   "bench": "humaneval_pro",
+   "case_id": "80",
+   "idx": 61,
+   "repeat": 1
+  },
+  {
+   "t": 18.913,
+   "bench": "humaneval_pro",
+   "case_id": "50",
+   "idx": 62,
+   "repeat": 0
+  },
+  {
+   "t": 19.645,
+   "bench": "bcb",
+   "case_id": "BigCodeBench/355",
+   "idx": 63,
+   "repeat": 1
+  },
+  {
+   "t": 19.745,
+   "bench": "hotpotqa",
+   "case_id": "5ae785685542994a481bbd47",
+   "idx": 64,
+   "repeat": 0
+  },
+  {
+   "t": 20.018,
+   "bench": "humaneval_pro",
+   "case_id": "11",
+   "idx": 65,
+   "repeat": 0
+  },
+  {
+   "t": 22.339,
+   "bench": "bcp",
+   "case_id": "268",
+   "idx": 66,
+   "repeat": 1
+  },
+  {
+   "t": 22.852,
+   "bench": "humaneval_pro",
+   "case_id": "107",
+   "idx": 67,
+   "repeat": 0
+  },
+  {
+   "t": 22.991,
+   "bench": "bcp",
+   "case_id": "428",
+   "idx": 68,
+   "repeat": 1
+  },
+  {
+   "t": 23.287,
+   "bench": "bcb",
+   "case_id": "BigCodeBench/597",
+   "idx": 69,
+   "repeat": 0
+  },
+  {
+   "t": 23.569,
+   "bench": "foqa",
+   "case_id": "08e133f569491938",
+   "idx": 70,
+   "repeat": 0
+  },
+  {
+   "t": 23.614,
+   "bench": "bcb",
+   "case_id": "BigCodeBench/230",
+   "idx": 71,
+   "repeat": 0
+  },
+  {
+   "t": 23.774,
+   "bench": "hotpotqa",
+   "case_id": "5a7499eb55429929fddd8470",
+   "idx": 72,
+   "repeat": 1
+  },
+  {
+   "t": 23.815,
+   "bench": "bcb",
+   "case_id": "BigCodeBench/34",
+   "idx": 73,
+   "repeat": 1
+  },
+  {
+   "t": 24.397,
+   "bench": "foqa",
+   "case_id": "27087ec0fb7299bc",
+   "idx": 74,
+   "repeat": 0
+  },
+  {
+   "t": 24.429,
+   "bench": "tp",
+   "case_id": "175",
+   "idx": 75,
+   "repeat": 0
+  },
+  {
+   "t": 24.646,
+   "bench": "humaneval_pro",
+   "case_id": "91",
+   "idx": 76,
+   "repeat": 0
+  },
+  {
+   "t": 24.702,
+   "bench": "hotpotqa",
+   "case_id": "5ade949b5542997c77adee63",
+   "idx": 77,
+   "repeat": 0
+  },
+  {
+   "t": 25.52,
+   "bench": "bcp",
+   "case_id": "636",
+   "idx": 78,
+   "repeat": 0
+  },
+  {
+   "t": 25.751,
+   "bench": "foqa",
+   "case_id": "f895057b6c83748e",
+   "idx": 79,
+   "repeat": 1
+  },
+  {
+   "t": 25.915,
+   "bench": "bcp",
+   "case_id": "770",
+   "idx": 80,
+   "repeat": 0
+  },
+  {
+   "t": 26.163,
+   "bench": "bcb",
+   "case_id": "BigCodeBench/217",
+   "idx": 81,
+   "repeat": 1
+  },
+  {
+   "t": 26.176,
+   "bench": "bcb",
+   "case_id": "BigCodeBench/802",
+   "idx": 82,
+   "repeat": 1
+  },
+  {
+   "t": 26.231,
+   "bench": "humaneval_pro",
+   "case_id": "71",
+   "idx": 83,
+   "repeat": 0
+  },
+  {
+   "t": 26.361,
+   "bench": "humaneval_pro",
+   "case_id": "133",
+   "idx": 84,
+   "repeat": 0
+  },
+  {
+   "t": 26.737,
+   "bench": "humaneval_pro",
+   "case_id": "89",
+   "idx": 85,
+   "repeat": 0
+  },
+  {
+   "t": 26.752,
+   "bench": "bcb",
+   "case_id": "BigCodeBench/802",
+   "idx": 86,
+   "repeat": 0
+  },
+  {
+   "t": 26.776,
+   "bench": "bcb",
+   "case_id": "BigCodeBench/764",
+   "idx": 87,
+   "repeat": 0
+  },
+  {
+   "t": 26.899,
+   "bench": "foqa",
+   "case_id": "8cc68563679b85fa",
+   "idx": 88,
+   "repeat": 0
+  },
+  {
+   "t": 27.522,
+   "bench": "humaneval_pro",
+   "case_id": "114",
+   "idx": 89,
+   "repeat": 0
+  },
+  {
+   "t": 27.531,
+   "bench": "hotpotqa",
+   "case_id": "5adf5c175542995ec70e8fd0",
+   "idx": 90,
+   "repeat": 0
+  },
+  {
+   "t": 27.903,
+   "bench": "humaneval_pro",
+   "case_id": "28",
+   "idx": 91,
+   "repeat": 1
+  },
+  {
+   "t": 27.993,
+   "bench": "humaneval_pro",
+   "case_id": "22",
+   "idx": 92,
+   "repeat": 0
+  },
+  {
+   "t": 28.233,
+   "bench": "foqa",
+   "case_id": "d001e4f3d27fac66",
+   "idx": 93,
+   "repeat": 0
+  },
+  {
+   "t": 28.474,
+   "bench": "foqa",
+   "case_id": "182b4a71e4ada225",
+   "idx": 94,
+   "repeat": 1
+  },
+  {
+   "t": 29.144,
+   "bench": "tp",
+   "case_id": "103",
+   "idx": 95,
+   "repeat": 0
+  },
+  {
+   "t": 29.525,
+   "bench": "tp",
+   "case_id": "177",
+   "idx": 96,
+   "repeat": 1
+  },
+  {
+   "t": 29.885,
+   "bench": "foqa",
+   "case_id": "588652099ffb39c9",
+   "idx": 97,
+   "repeat": 0
+  },
+  {
+   "t": 30.392,
+   "bench": "bcb",
+   "case_id": "BigCodeBench/494",
+   "idx": 98,
+   "repeat": 0
+  },
+  {
+   "t": 30.44,
+   "bench": "bcb",
+   "case_id": "BigCodeBench/762",
+   "idx": 99,
+   "repeat": 0
+  },
+  {
+   "t": 31.34,
+   "bench": "humaneval_pro",
+   "case_id": "65",
+   "idx": 100,
+   "repeat": 0
+  },
+  {
+   "t": 31.389,
+   "bench": "tp",
+   "case_id": "83",
+   "idx": 101,
+   "repeat": 1
+  },
+  {
+   "t": 31.911,
+   "bench": "foqa",
+   "case_id": "a3efebf047c6d6ec",
+   "idx": 102,
+   "repeat": 0
+  },
+  {
+   "t": 31.976,
+   "bench": "foqa",
+   "case_id": "d65057f597c21114",
+   "idx": 103,
+   "repeat": 1
+  },
+  {
+   "t": 31.998,
+   "bench": "tp",
+   "case_id": "158",
+   "idx": 104,
+   "repeat": 0
+  },
+  {
+   "t": 32.8,
+   "bench": "foqa",
+   "case_id": "c0f42143f3dd3be1",
+   "idx": 105,
+   "repeat": 1
+  },
+  {
+   "t": 33.621,
+   "bench": "tp",
+   "case_id": "154",
+   "idx": 106,
+   "repeat": 1
+  },
+  {
+   "t": 34.226,
+   "bench": "bcb",
+   "case_id": "BigCodeBench/420",
+   "idx": 107,
+   "repeat": 0
+  },
+  {
+   "t": 34.364,
+   "bench": "foqa",
+   "case_id": "2209fedf425b575d",
+   "idx": 108,
+   "repeat": 0
+  },
+  {
+   "t": 34.629,
+   "bench": "foqa",
+   "case_id": "dd7d06982ab27248",
+   "idx": 109,
+   "repeat": 0
+  },
+  {
+   "t": 34.657,
+   "bench": "bcb",
+   "case_id": "BigCodeBench/473",
+   "idx": 110,
+   "repeat": 0
+  },
+  {
+   "t": 35.549,
+   "bench": "tp",
+   "case_id": "147",
+   "idx": 111,
+   "repeat": 0
+  },
+  {
+   "t": 35.837,
+   "bench": "foqa",
+   "case_id": "71f9599c4a3f383e",
+   "idx": 112,
+   "repeat": 0
+  },
+  {
+   "t": 35.879,
+   "bench": "bcb",
+   "case_id": "BigCodeBench/168",
+   "idx": 113,
+   "repeat": 0
+  },
+  {
+   "t": 36.533,
+   "bench": "humaneval_pro",
+   "case_id": "47",
+   "idx": 114,
+   "repeat": 1
+  },
+  {
+   "t": 37.165,
+   "bench": "bcp",
+   "case_id": "628",
+   "idx": 115,
+   "repeat": 1
+  },
+  {
+   "t": 37.58,
+   "bench": "bcp",
+   "case_id": "234",
+   "idx": 116,
+   "repeat": 0
+  },
+  {
+   "t": 37.922,
+   "bench": "bcp",
+   "case_id": "413",
+   "idx": 117,
+   "repeat": 1
+  },
+  {
+   "t": 38.892,
+   "bench": "bcb",
+   "case_id": "BigCodeBench/948",
+   "idx": 118,
+   "repeat": 0
+  },
+  {
+   "t": 38.893,
+   "bench": "hotpotqa",
+   "case_id": "5adcfdc555429947343537f4",
+   "idx": 119,
+   "repeat": 0
+  },
+  {
+   "t": 38.943,
+   "bench": "humaneval_pro",
+   "case_id": "106",
+   "idx": 120,
+   "repeat": 0
+  },
+  {
+   "t": 39.216,
+   "bench": "tp",
+   "case_id": "37",
+   "idx": 121,
+   "repeat": 0
+  },
+  {
+   "t": 39.354,
+   "bench": "foqa",
+   "case_id": "f969fab677498cf9",
+   "idx": 122,
+   "repeat": 0
+  },
+  {
+   "t": 39.465,
+   "bench": "bcp",
+   "case_id": "773",
+   "idx": 123,
+   "repeat": 0
+  },
+  {
+   "t": 39.505,
+   "bench": "bcp",
+   "case_id": "865",
+   "idx": 124,
+   "repeat": 0
+  },
+  {
+   "t": 39.609,
+   "bench": "hotpotqa",
+   "case_id": "5adbfffb5542994650320c39",
+   "idx": 125,
+   "repeat": 1
+  },
+  {
+   "t": 39.73,
+   "bench": "bcb",
+   "case_id": "BigCodeBench/872",
+   "idx": 126,
+   "repeat": 1
+  },
+  {
+   "t": 40.767,
+   "bench": "bcp",
+   "case_id": "1192",
+   "idx": 127,
+   "repeat": 1
+  },
+  {
+   "t": 41.238,
+   "bench": "foqa",
+   "case_id": "7d96e121dc56676d",
+   "idx": 128,
+   "repeat": 0
+  },
+  {
+   "t": 41.315,
+   "bench": "bcb",
+   "case_id": "BigCodeBench/224",
+   "idx": 129,
+   "repeat": 1
+  },
+  {
+   "t": 41.889,
+   "bench": "hotpotqa",
+   "case_id": "5a8a09ff5542992d82986e6b",
+   "idx": 130,
+   "repeat": 0
+  },
+  {
+   "t": 41.928,
+   "bench": "bcb",
+   "case_id": "BigCodeBench/705",
+   "idx": 131,
+   "repeat": 0
+  },
+  {
+   "t": 42.537,
+   "bench": "bcp",
+   "case_id": "268",
+   "idx": 132,
+   "repeat": 0
+  },
+  {
+   "t": 43.145,
+   "bench": "tp",
+   "case_id": "154",
+   "idx": 133,
+   "repeat": 0
+  },
+  {
+   "t": 43.282,
+   "bench": "hotpotqa",
+   "case_id": "5adf5c175542995ec70e8fd0",
+   "idx": 134,
+   "repeat": 1
+  },
+  {
+   "t": 43.86,
+   "bench": "bcb",
+   "case_id": "BigCodeBench/1103",
+   "idx": 135,
+   "repeat": 1
+  },
+  {
+   "t": 43.927,
+   "bench": "humaneval_pro",
+   "case_id": "108",
+   "idx": 136,
+   "repeat": 0
+  },
+  {
+   "t": 44.617,
+   "bench": "humaneval_pro",
+   "case_id": "88",
+   "idx": 137,
+   "repeat": 0
+  },
+  {
+   "t": 45.249,
+   "bench": "bcp",
+   "case_id": "405",
+   "idx": 138,
+   "repeat": 0
+  },
+  {
+   "t": 45.475,
+   "bench": "tp",
+   "case_id": "138",
+   "idx": 139,
+   "repeat": 0
+  },
+  {
+   "t": 45.851,
+   "bench": "humaneval_pro",
+   "case_id": "42",
+   "idx": 140,
+   "repeat": 0
+  },
+  {
+   "t": 45.855,
+   "bench": "foqa",
+   "case_id": "2b19d0853e149804",
+   "idx": 141,
+   "repeat": 0
+  },
+  {
+   "t": 45.909,
+   "bench": "foqa",
+   "case_id": "440957e02d1c61da",
+   "idx": 142,
+   "repeat": 1
+  },
+  {
+   "t": 46.115,
+   "bench": "tp",
+   "case_id": "4",
+   "idx": 143,
+   "repeat": 0
+  },
+  {
+   "t": 46.381,
+   "bench": "hotpotqa",
+   "case_id": "5a8f077b554299458435d526",
+   "idx": 144,
+   "repeat": 0
+  },
+  {
+   "t": 46.887,
+   "bench": "foqa",
+   "case_id": "27087ec0fb7299bc",
+   "idx": 145,
+   "repeat": 1
+  },
+  {
+   "t": 48.105,
+   "bench": "humaneval_pro",
+   "case_id": "108",
+   "idx": 146,
+   "repeat": 1
+  },
+  {
+   "t": 49.976,
+   "bench": "bcp",
+   "case_id": "562",
+   "idx": 147,
+   "repeat": 0
+  },
+  {
+   "t": 50.045,
+   "bench": "humaneval_pro",
+   "case_id": "88",
+   "idx": 148,
+   "repeat": 1
+  },
+  {
+   "t": 50.309,
+   "bench": "bcp",
+   "case_id": "1240",
+   "idx": 149,
+   "repeat": 1
+  },
+  {
+   "t": 50.886,
+   "bench": "humaneval_pro",
+   "case_id": "7",
+   "idx": 150,
+   "repeat": 0
+  },
+  {
+   "t": 50.913,
+   "bench": "foqa",
+   "case_id": "f2295d27820f8ac2",
+   "idx": 151,
+   "repeat": 0
+  },
+  {
+   "t": 51.012,
+   "bench": "humaneval_pro",
+   "case_id": "37",
+   "idx": 152,
+   "repeat": 1
+  },
+  {
+   "t": 51.279,
+   "bench": "humaneval_pro",
+   "case_id": "124",
+   "idx": 153,
+   "repeat": 0
+  },
+  {
+   "t": 51.917,
+   "bench": "foqa",
+   "case_id": "3cf6c1c1972eda92",
+   "idx": 154,
+   "repeat": 1
+  },
+  {
+   "t": 52.236,
+   "bench": "bcb",
+   "case_id": "BigCodeBench/690",
+   "idx": 155,
+   "repeat": 1
+  },
+  {
+   "t": 52.438,
+   "bench": "tp",
+   "case_id": "131",
+   "idx": 156,
+   "repeat": 0
+  },
+  {
+   "t": 53.622,
+   "bench": "hotpotqa",
+   "case_id": "5a8bc29a5542995d1e6f1446",
+   "idx": 157,
+   "repeat": 1
+  },
+  {
+   "t": 53.631,
+   "bench": "bcb",
+   "case_id": "BigCodeBench/981",
+   "idx": 158,
+   "repeat": 0
+  },
+  {
+   "t": 53.638,
+   "bench": "hotpotqa",
+   "case_id": "5ac31bbd554299741d48a1f9",
+   "idx": 159,
+   "repeat": 0
+  },
+  {
+   "t": 54.627,
+   "bench": "humaneval_pro",
+   "case_id": "143",
+   "idx": 160,
+   "repeat": 0
+  },
+  {
+   "t": 55.145,
+   "bench": "humaneval_pro",
+   "case_id": "82",
+   "idx": 161,
+   "repeat": 1
+  },
+  {
+   "t": 55.895,
+   "bench": "bcp",
+   "case_id": "951",
+   "idx": 162,
+   "repeat": 0
+  },
+  {
+   "t": 56.129,
+   "bench": "bcb",
+   "case_id": "BigCodeBench/757",
+   "idx": 163,
+   "repeat": 0
+  },
+  {
+   "t": 56.377,
+   "bench": "bcb",
+   "case_id": "BigCodeBench/230",
+   "idx": 164,
+   "repeat": 1
+  },
+  {
+   "t": 56.401,
+   "bench": "hotpotqa",
+   "case_id": "5a778b1e55429949eeb29ee3",
+   "idx": 165,
+   "repeat": 0
+  },
+  {
+   "t": 56.792,
+   "bench": "tp",
+   "case_id": "78",
+   "idx": 166,
+   "repeat": 1
+  },
+  {
+   "t": 56.952,
+   "bench": "humaneval_pro",
+   "case_id": "79",
+   "idx": 167,
+   "repeat": 0
+  },
+  {
+   "t": 57.071,
+   "bench": "hotpotqa",
+   "case_id": "5a89432b554299669944a519",
+   "idx": 168,
+   "repeat": 0
+  },
+  {
+   "t": 57.502,
+   "bench": "bcp",
+   "case_id": "1126",
+   "idx": 169,
+   "repeat": 0
+  },
+  {
+   "t": 58.158,
+   "bench": "bcb",
+   "case_id": "BigCodeBench/776",
+   "idx": 170,
+   "repeat": 0
+  },
+  {
+   "t": 58.708,
+   "bench": "hotpotqa",
+   "case_id": "5add23e45542992ae4cec4a1",
+   "idx": 171,
+   "repeat": 1
+  },
+  {
+   "t": 60.475,
+   "bench": "tp",
+   "case_id": "75",
+   "idx": 172,
+   "repeat": 0
+  },
+  {
+   "t": 61.835,
+   "bench": "tp",
+   "case_id": "140",
+   "idx": 173,
+   "repeat": 1
+  },
+  {
+   "t": 62.178,
+   "bench": "bcb",
+   "case_id": "BigCodeBench/1103",
+   "idx": 174,
+   "repeat": 0
+  },
+  {
+   "t": 63.714,
+   "bench": "foqa",
+   "case_id": "182b4a71e4ada225",
+   "idx": 175,
+   "repeat": 0
+  },
+  {
+   "t": 63.904,
+   "bench": "bcp",
+   "case_id": "1117",
+   "idx": 176,
+   "repeat": 1
+  },
+  {
+   "t": 64.752,
+   "bench": "humaneval_pro",
+   "case_id": "65",
+   "idx": 177,
+   "repeat": 1
+  },
+  {
+   "t": 64.782,
+   "bench": "humaneval_pro",
+   "case_id": "125",
+   "idx": 178,
+   "repeat": 1
+  },
+  {
+   "t": 65.126,
+   "bench": "hotpotqa",
+   "case_id": "5ae0b68e55429906c02daafb",
+   "idx": 179,
+   "repeat": 1
+  },
+  {
+   "t": 65.447,
+   "bench": "bcb",
+   "case_id": "BigCodeBench/1003",
+   "idx": 180,
+   "repeat": 0
+  },
+  {
+   "t": 65.669,
+   "bench": "tp",
+   "case_id": "124",
+   "idx": 181,
+   "repeat": 0
+  },
+  {
+   "t": 66.526,
+   "bench": "bcp",
+   "case_id": "1099",
+   "idx": 182,
+   "repeat": 0
+  },
+  {
+   "t": 66.605,
+   "bench": "humaneval_pro",
+   "case_id": "93",
+   "idx": 183,
+   "repeat": 1
+  },
+  {
+   "t": 67.443,
+   "bench": "foqa",
+   "case_id": "a6545687ea8228bc",
+   "idx": 184,
+   "repeat": 0
+  },
+  {
+   "t": 67.891,
+   "bench": "bcp",
+   "case_id": "695",
+   "idx": 185,
+   "repeat": 1
+  },
+  {
+   "t": 68.338,
+   "bench": "bcb",
+   "case_id": "BigCodeBench/361",
+   "idx": 186,
+   "repeat": 0
+  },
+  {
+   "t": 68.361,
+   "bench": "tp",
+   "case_id": "92",
+   "idx": 187,
+   "repeat": 0
+  },
+  {
+   "t": 68.46,
+   "bench": "bcb",
+   "case_id": "BigCodeBench/104",
+   "idx": 188,
+   "repeat": 1
+  },
+  {
+   "t": 68.57,
+   "bench": "tp",
+   "case_id": "170",
+   "idx": 189,
+   "repeat": 0
+  },
+  {
+   "t": 68.743,
+   "bench": "bcp",
+   "case_id": "1007",
+   "idx": 190,
+   "repeat": 0
+  },
+  {
+   "t": 69.073,
+   "bench": "bcp",
+   "case_id": "1213",
+   "idx": 191,
+   "repeat": 1
+  },
+  {
+   "t": 69.222,
+   "bench": "bcp",
+   "case_id": "772",
+   "idx": 192,
+   "repeat": 1
+  },
+  {
+   "t": 69.369,
+   "bench": "hotpotqa",
+   "case_id": "5a80be9655429938b61421b5",
+   "idx": 193,
+   "repeat": 0
+  },
+  {
+   "t": 69.888,
+   "bench": "bcp",
+   "case_id": "1042",
+   "idx": 194,
+   "repeat": 0
+  },
+  {
+   "t": 69.904,
+   "bench": "bcp",
+   "case_id": "56",
+   "idx": 195,
+   "repeat": 1
+  },
+  {
+   "t": 70.195,
+   "bench": "foqa",
+   "case_id": "ebe557cd696ab6ea",
+   "idx": 196,
+   "repeat": 0
+  },
+  {
+   "t": 70.454,
+   "bench": "hotpotqa",
+   "case_id": "5ae356045542990afbd1e10d",
+   "idx": 197,
+   "repeat": 0
+  },
+  {
+   "t": 70.824,
+   "bench": "foqa",
+   "case_id": "729601e3ddbac94a",
+   "idx": 198,
+   "repeat": 1
+  },
+  {
+   "t": 70.987,
+   "bench": "foqa",
+   "case_id": "f895057b6c83748e",
+   "idx": 199,
+   "repeat": 0
+  },
+  {
+   "t": 71.053,
+   "bench": "foqa",
+   "case_id": "8c33168addde69db",
+   "idx": 200,
+   "repeat": 0
+  },
+  {
+   "t": 71.17,
+   "bench": "foqa",
+   "case_id": "06d8809127b9e72d",
+   "idx": 201,
+   "repeat": 0
+  },
+  {
+   "t": 71.345,
+   "bench": "humaneval_pro",
+   "case_id": "127",
+   "idx": 202,
+   "repeat": 0
+  },
+  {
+   "t": 71.516,
+   "bench": "bcp",
+   "case_id": "624",
+   "idx": 203,
+   "repeat": 0
+  },
+  {
+   "t": 71.758,
+   "bench": "bcb",
+   "case_id": "BigCodeBench/328",
+   "idx": 204,
+   "repeat": 0
+  },
+  {
+   "t": 72.109,
+   "bench": "bcb",
+   "case_id": "BigCodeBench/824",
+   "idx": 205,
+   "repeat": 1
+  },
+  {
+   "t": 72.475,
+   "bench": "bcb",
+   "case_id": "BigCodeBench/766",
+   "idx": 206,
+   "repeat": 0
+  },
+  {
+   "t": 73.265,
+   "bench": "hotpotqa",
+   "case_id": "5a7499eb55429929fddd8470",
+   "idx": 207,
+   "repeat": 0
+  },
+  {
+   "t": 73.744,
+   "bench": "hotpotqa",
+   "case_id": "5ab28b395542993be8fa9941",
+   "idx": 208,
+   "repeat": 0
+  },
+  {
+   "t": 73.855,
+   "bench": "foqa",
+   "case_id": "43c8c96b55ba2d48",
+   "idx": 209,
+   "repeat": 1
+  },
+  {
+   "t": 73.929,
+   "bench": "foqa",
+   "case_id": "0d8d39017fbbd9b9",
+   "idx": 210,
+   "repeat": 0
+  },
+  {
+   "t": 74.63,
+   "bench": "humaneval_pro",
+   "case_id": "59",
+   "idx": 211,
+   "repeat": 0
+  },
+  {
+   "t": 74.795,
+   "bench": "humaneval_pro",
+   "case_id": "41",
+   "idx": 212,
+   "repeat": 0
+  },
+  {
+   "t": 76.032,
+   "bench": "bcb",
+   "case_id": "BigCodeBench/75",
+   "idx": 213,
+   "repeat": 0
+  },
+  {
+   "t": 76.463,
+   "bench": "bcp",
+   "case_id": "854",
+   "idx": 214,
+   "repeat": 0
+  },
+  {
+   "t": 76.995,
+   "bench": "bcb",
+   "case_id": "BigCodeBench/393",
+   "idx": 215,
+   "repeat": 0
+  },
+  {
+   "t": 77.328,
+   "bench": "humaneval_pro",
+   "case_id": "77",
+   "idx": 216,
+   "repeat": 0
+  },
+  {
+   "t": 77.528,
+   "bench": "hotpotqa",
+   "case_id": "5a762d53554299109176e6a7",
+   "idx": 217,
+   "repeat": 0
+  },
+  {
+   "t": 77.76,
+   "bench": "humaneval_pro",
+   "case_id": "46",
+   "idx": 218,
+   "repeat": 0
+  },
+  {
+   "t": 77.994,
+   "bench": "hotpotqa",
+   "case_id": "5a7651825542992d0ec060a3",
+   "idx": 219,
+   "repeat": 0
+  },
+  {
+   "t": 78.064,
+   "bench": "bcp",
+   "case_id": "288",
+   "idx": 220,
+   "repeat": 1
+  },
+  {
+   "t": 79.064,
+   "bench": "hotpotqa",
+   "case_id": "5ac17c865542994ab5c67d6a",
+   "idx": 221,
+   "repeat": 1
+  },
+  {
+   "t": 79.091,
+   "bench": "hotpotqa",
+   "case_id": "5ae71d2d554299572ea546f7",
+   "idx": 222,
+   "repeat": 0
+  },
+  {
+   "t": 79.497,
+   "bench": "tp",
+   "case_id": "69",
+   "idx": 223,
+   "repeat": 1
+  },
+  {
+   "t": 80.182,
+   "bench": "humaneval_pro",
+   "case_id": "3",
+   "idx": 224,
+   "repeat": 1
+  },
+  {
+   "t": 81.221,
+   "bench": "foqa",
+   "case_id": "10d1eb8605bd9b69",
+   "idx": 225,
+   "repeat": 1
+  },
+  {
+   "t": 81.704,
+   "bench": "foqa",
+   "case_id": "ccf5ad3c45eabe40",
+   "idx": 226,
+   "repeat": 1
+  },
+  {
+   "t": 81.732,
+   "bench": "tp",
+   "case_id": "49",
+   "idx": 227,
+   "repeat": 1
+  },
+  {
+   "t": 82.292,
+   "bench": "hotpotqa",
+   "case_id": "5a7a01b15542996c55b2dcd1",
+   "idx": 228,
+   "repeat": 0
+  },
+  {
+   "t": 82.433,
+   "bench": "foqa",
+   "case_id": "08e133f569491938",
+   "idx": 229,
+   "repeat": 1
+  },
+  {
+   "t": 82.811,
+   "bench": "hotpotqa",
+   "case_id": "5ac42f42554299076e296d88",
+   "idx": 230,
+   "repeat": 0
+  },
+  {
+   "t": 84.476,
+   "bench": "foqa",
+   "case_id": "d37ba10545924859",
+   "idx": 231,
+   "repeat": 0
+  },
+  {
+   "t": 85.743,
+   "bench": "tp",
+   "case_id": "82",
+   "idx": 232,
+   "repeat": 0
+  },
+  {
+   "t": 86.485,
+   "bench": "bcp",
+   "case_id": "414",
+   "idx": 233,
+   "repeat": 1
+  },
+  {
+   "t": 86.556,
+   "bench": "bcp",
+   "case_id": "893",
+   "idx": 234,
+   "repeat": 0
+  },
+  {
+   "t": 88.128,
+   "bench": "hotpotqa",
+   "case_id": "5ac3a47f554299391541386d",
+   "idx": 235,
+   "repeat": 1
+  },
+  {
+   "t": 88.204,
+   "bench": "hotpotqa",
+   "case_id": "23",
+   "idx": 236,
+   "repeat": 1
+  },
+  {
+   "t": 88.793,
+   "bench": "tp",
+   "case_id": "79",
+   "idx": 237,
+   "repeat": 0
+  },
+  {
+   "t": 88.969,
+   "bench": "bcp",
+   "case_id": "36",
+   "idx": 238,
+   "repeat": 0
+  },
+  {
+   "t": 89.064,
+   "bench": "hotpotqa",
+   "case_id": "5a728f505542992359bc30f5",
+   "idx": 239,
+   "repeat": 0
+  },
+  {
+   "t": 89.076,
+   "bench": "hotpotqa",
+   "case_id": "48",
+   "idx": 240,
+   "repeat": 1
+  },
+  {
+   "t": 89.546,
+   "bench": "hotpotqa",
+   "case_id": "5a8bb7f95542996e8ac889ff",
+   "idx": 241,
+   "repeat": 0
+  },
+  {
+   "t": 89.656,
+   "bench": "humaneval_pro",
+   "case_id": "40",
+   "idx": 242,
+   "repeat": 0
+  },
+  {
+   "t": 90.405,
+   "bench": "tp",
+   "case_id": "145",
+   "idx": 243,
+   "repeat": 1
+  },
+  {
+   "t": 90.509,
+   "bench": "bcb",
+   "case_id": "BigCodeBench/104",
+   "idx": 244,
+   "repeat": 0
+  },
+  {
+   "t": 90.545,
+   "bench": "hotpotqa",
+   "case_id": "5ae71d2d554299572ea546f7",
+   "idx": 245,
+   "repeat": 1
+  },
+  {
+   "t": 90.545,
+   "bench": "humaneval_pro",
+   "case_id": "130",
+   "idx": 246,
+   "repeat": 0
+  },
+  {
+   "t": 91.182,
+   "bench": "bcb",
+   "case_id": "BigCodeBench/577",
+   "idx": 247,
+   "repeat": 0
+  },
+  {
+   "t": 91.851,
+   "bench": "bcp",
+   "case_id": "483",
+   "idx": 248,
+   "repeat": 0
+  },
+  {
+   "t": 91.969,
+   "bench": "foqa",
+   "case_id": "1437140f452ab707",
+   "idx": 249,
+   "repeat": 0
+  },
+  {
+   "t": 92.018,
+   "bench": "hotpotqa",
+   "case_id": "5a86edcc55429960ec39b6da",
+   "idx": 250,
+   "repeat": 1
+  },
+  {
+   "t": 92.181,
+   "bench": "foqa",
+   "case_id": "43c8c96b55ba2d48",
+   "idx": 251,
+   "repeat": 0
+  },
+  {
+   "t": 92.47,
+   "bench": "bcb",
+   "case_id": "BigCodeBench/722",
+   "idx": 252,
+   "repeat": 1
+  },
+  {
+   "t": 92.795,
+   "bench": "foqa",
+   "case_id": "8dd202edb48d9e6d",
+   "idx": 253,
+   "repeat": 0
+  },
+  {
+   "t": 93.158,
+   "bench": "bcp",
+   "case_id": "288",
+   "idx": 254,
+   "repeat": 0
+  },
+  {
+   "t": 93.36,
+   "bench": "bcp",
+   "case_id": "724",
+   "idx": 255,
+   "repeat": 0
+  },
+  {
+   "t": 93.571,
+   "bench": "hotpotqa",
+   "case_id": "5a75c02f5542992db94736b4",
+   "idx": 256,
+   "repeat": 1
+  },
+  {
+   "t": 93.859,
+   "bench": "bcb",
+   "case_id": "BigCodeBench/536",
+   "idx": 257,
+   "repeat": 0
+  },
+  {
+   "t": 94.356,
+   "bench": "humaneval_pro",
+   "case_id": "72",
+   "idx": 258,
+   "repeat": 1
+  },
+  {
+   "t": 96.016,
+   "bench": "bcb",
+   "case_id": "BigCodeBench/992",
+   "idx": 259,
+   "repeat": 0
+  },
+  {
+   "t": 96.092,
+   "bench": "tp",
+   "case_id": "13",
+   "idx": 260,
+   "repeat": 0
+  },
+  {
+   "t": 96.145,
+   "bench": "hotpotqa",
+   "case_id": "5adcf2b55542992c1e3a24cd",
+   "idx": 261,
+   "repeat": 0
+  },
+  {
+   "t": 97.056,
+   "bench": "bcb",
+   "case_id": "BigCodeBench/973",
+   "idx": 262,
+   "repeat": 1
+  },
+  {
+   "t": 97.406,
+   "bench": "bcb",
+   "case_id": "BigCodeBench/34",
+   "idx": 263,
+   "repeat": 0
+  },
+  {
+   "t": 97.494,
+   "bench": "foqa",
+   "case_id": "28c4715bc3cf75aa",
+   "idx": 264,
+   "repeat": 0
+  },
+  {
+   "t": 97.67,
+   "bench": "foqa",
+   "case_id": "a6e1ce35a1434766",
+   "idx": 265,
+   "repeat": 0
+  },
+  {
+   "t": 97.844,
+   "bench": "humaneval_pro",
+   "case_id": "33",
+   "idx": 266,
+   "repeat": 1
+  },
+  {
+   "t": 97.927,
+   "bench": "bcb",
+   "case_id": "BigCodeBench/71",
+   "idx": 267,
+   "repeat": 1
+  },
+  {
+   "t": 98.697,
+   "bench": "tp",
+   "case_id": "161",
+   "idx": 268,
+   "repeat": 0
+  },
+  {
+   "t": 98.799,
+   "bench": "tp",
+   "case_id": "105",
+   "idx": 269,
+   "repeat": 0
+  },
+  {
+   "t": 99.711,
+   "bench": "bcb",
+   "case_id": "BigCodeBench/99",
+   "idx": 270,
+   "repeat": 0
+  },
+  {
+   "t": 99.941,
+   "bench": "bcp",
+   "case_id": "116",
+   "idx": 271,
+   "repeat": 0
+  },
+  {
+   "t": 100.062,
+   "bench": "foqa",
+   "case_id": "c0ca99cbbb908c7d",
+   "idx": 272,
+   "repeat": 0
+  },
+  {
+   "t": 100.116,
+   "bench": "bcb",
+   "case_id": "BigCodeBench/304",
+   "idx": 273,
+   "repeat": 1
+  },
+  {
+   "t": 100.331,
+   "bench": "bcb",
+   "case_id": "BigCodeBench/279",
+   "idx": 274,
+   "repeat": 1
+  },
+  {
+   "t": 100.849,
+   "bench": "hotpotqa",
+   "case_id": "5addf6135542990dbb2f7f23",
+   "idx": 275,
+   "repeat": 0
+  },
+  {
+   "t": 101.435,
+   "bench": "tp",
+   "case_id": "44",
+   "idx": 276,
+   "repeat": 1
+  },
+  {
+   "t": 102.153,
+   "bench": "hotpotqa",
+   "case_id": "5ae0b68e55429906c02daafb",
+   "idx": 277,
+   "repeat": 0
+  },
+  {
+   "t": 102.371,
+   "bench": "foqa",
+   "case_id": "3d5d3d43bae31b4b",
+   "idx": 278,
+   "repeat": 1
+  },
+  {
+   "t": 102.425,
+   "bench": "tp",
+   "case_id": "80",
+   "idx": 279,
+   "repeat": 0
+  },
+  {
+   "t": 102.635,
+   "bench": "tp",
+   "case_id": "104",
+   "idx": 280,
+   "repeat": 0
+  },
+  {
+   "t": 102.651,
+   "bench": "foqa",
+   "case_id": "7c8a0bc721d88c48",
+   "idx": 281,
+   "repeat": 0
+  },
+  {
+   "t": 103.164,
+   "bench": "foqa",
+   "case_id": "bcf7502e3c4716b8",
+   "idx": 282,
+   "repeat": 0
+  },
+  {
+   "t": 103.538,
+   "bench": "humaneval_pro",
+   "case_id": "17",
+   "idx": 283,
+   "repeat": 1
+  },
+  {
+   "t": 103.659,
+   "bench": "hotpotqa",
+   "case_id": "5a8986fd55429938390d4046",
+   "idx": 284,
+   "repeat": 1
+  },
+  {
+   "t": 103.884,
+   "bench": "bcb",
+   "case_id": "BigCodeBench/968",
+   "idx": 285,
+   "repeat": 0
+  },
+  {
+   "t": 103.963,
+   "bench": "tp",
+   "case_id": "118",
+   "idx": 286,
+   "repeat": 0
+  },
+  {
+   "t": 103.974,
+   "bench": "bcp",
+   "case_id": "1253",
+   "idx": 287,
+   "repeat": 0
+  },
+  {
+   "t": 104.003,
+   "bench": "bcp",
+   "case_id": "787",
+   "idx": 288,
+   "repeat": 1
+  },
+  {
+   "t": 104.084,
+   "bench": "hotpotqa",
+   "case_id": "5a82edae55429966c78a6a9f",
+   "idx": 289,
+   "repeat": 0
+  },
+  {
+   "t": 104.388,
+   "bench": "foqa",
+   "case_id": "1686afcc411d5bd7",
+   "idx": 290,
+   "repeat": 0
+  },
+  {
+   "t": 104.714,
+   "bench": "foqa",
+   "case_id": "b81092db71078ade",
+   "idx": 291,
+   "repeat": 0
+  },
+  {
+   "t": 104.836,
+   "bench": "humaneval_pro",
+   "case_id": "136",
+   "idx": 292,
+   "repeat": 0
+  },
+  {
+   "t": 105.085,
+   "bench": "bcb",
+   "case_id": "BigCodeBench/170",
+   "idx": 293,
+   "repeat": 0
+  },
+  {
+   "t": 105.554,
+   "bench": "hotpotqa",
+   "case_id": "5aba549f554299232ef4a290",
+   "idx": 294,
+   "repeat": 1
+  },
+  {
+   "t": 105.809,
+   "bench": "hotpotqa",
+   "case_id": "5a7cff5755429907fabef09d",
+   "idx": 295,
+   "repeat": 0
+  },
+  {
+   "t": 106.034,
+   "bench": "bcp",
+   "case_id": "1174",
+   "idx": 296,
+   "repeat": 0
+  },
+  {
+   "t": 106.034,
+   "bench": "hotpotqa",
+   "case_id": "5ab6e865554299710c8d1fad",
+   "idx": 297,
+   "repeat": 0
+  },
+  {
+   "t": 106.502,
+   "bench": "hotpotqa",
+   "case_id": "5ab6ba9d5542995eadef0083",
+   "idx": 298,
+   "repeat": 0
+  },
+  {
+   "t": 106.509,
+   "bench": "bcp",
+   "case_id": "1071",
+   "idx": 299,
+   "repeat": 1
+  },
+  {
+   "t": 106.524,
+   "bench": "bcp",
+   "case_id": "785",
+   "idx": 300,
+   "repeat": 0
+  },
+  {
+   "t": 106.709,
+   "bench": "bcp",
+   "case_id": "771",
+   "idx": 301,
+   "repeat": 1
+  },
+  {
+   "t": 107.08,
+   "bench": "hotpotqa",
+   "case_id": "5ae785685542994a481bbd47",
+   "idx": 302,
+   "repeat": 1
+  },
+  {
+   "t": 107.777,
+   "bench": "humaneval_pro",
+   "case_id": "100",
+   "idx": 303,
+   "repeat": 0
+  },
+  {
+   "t": 107.795,
+   "bench": "bcp",
+   "case_id": "1042",
+   "idx": 304,
+   "repeat": 1
+  },
+  {
+   "t": 108.075,
+   "bench": "humaneval_pro",
+   "case_id": "84",
+   "idx": 305,
+   "repeat": 1
+  },
+  {
+   "t": 108.099,
+   "bench": "bcp",
+   "case_id": "231",
+   "idx": 306,
+   "repeat": 1
+  },
+  {
+   "t": 108.468,
+   "bench": "bcp",
+   "case_id": "674",
+   "idx": 307,
+   "repeat": 0
+  },
+  {
+   "t": 109.404,
+   "bench": "humaneval_pro",
+   "case_id": "73",
+   "idx": 308,
+   "repeat": 0
+  },
+  {
+   "t": 109.715,
+   "bench": "bcb",
+   "case_id": "BigCodeBench/33",
+   "idx": 309,
+   "repeat": 0
+  },
+  {
+   "t": 110.241,
+   "bench": "bcp",
+   "case_id": "948",
+   "idx": 310,
+   "repeat": 1
+  },
+  {
+   "t": 112.103,
+   "bench": "bcp",
+   "case_id": "54",
+   "idx": 311,
+   "repeat": 0
+  },
+  {
+   "t": 112.403,
+   "bench": "humaneval_pro",
+   "case_id": "82",
+   "idx": 312,
+   "repeat": 0
+  },
+  {
+   "t": 112.545,
+   "bench": "hotpotqa",
+   "case_id": "5a7a59d15542996c55b2dd67",
+   "idx": 313,
+   "repeat": 0
+  },
+  {
+   "t": 112.768,
+   "bench": "bcp",
+   "case_id": "724",
+   "idx": 314,
+   "repeat": 1
+  },
+  {
+   "t": 113.054,
+   "bench": "bcb",
+   "case_id": "BigCodeBench/257",
+   "idx": 315,
+   "repeat": 0
+  },
+  {
+   "t": 113.116,
+   "bench": "tp",
+   "case_id": "23",
+   "idx": 316,
+   "repeat": 0
+  },
+  {
+   "t": 113.13,
+   "bench": "foqa",
+   "case_id": "5e660d80b1608a8a",
+   "idx": 317,
+   "repeat": 0
+  },
+  {
+   "t": 113.598,
+   "bench": "tp",
+   "case_id": "177",
+   "idx": 318,
+   "repeat": 0
+  },
+  {
+   "t": 113.627,
+   "bench": "hotpotqa",
+   "case_id": "5adcfdc555429947343537f4",
+   "idx": 319,
+   "repeat": 1
+  },
+  {
+   "t": 113.687,
+   "bench": "foqa",
+   "case_id": "a4fce4467c556229",
+   "idx": 320,
+   "repeat": 0
+  },
+  {
+   "t": 114.21,
+   "bench": "humaneval_pro",
+   "case_id": "90",
+   "idx": 321,
+   "repeat": 0
+  },
+  {
+   "t": 114.363,
+   "bench": "bcp",
+   "case_id": "442",
+   "idx": 322,
+   "repeat": 0
+  },
+  {
+   "t": 114.89,
+   "bench": "bcb",
+   "case_id": "BigCodeBench/318",
+   "idx": 323,
+   "repeat": 0
+  },
+  {
+   "t": 114.928,
+   "bench": "hotpotqa",
+   "case_id": "5ab28b395542993be8fa9941",
+   "idx": 324,
+   "repeat": 1
+  },
+  {
+   "t": 114.934,
+   "bench": "humaneval_pro",
+   "case_id": "39",
+   "idx": 325,
+   "repeat": 1
+  },
+  {
+   "t": 115.339,
+   "bench": "bcp",
+   "case_id": "581",
+   "idx": 326,
+   "repeat": 0
+  },
+  {
+   "t": 115.39,
+   "bench": "humaneval_pro",
+   "case_id": "27",
+   "idx": 327,
+   "repeat": 0
+  },
+  {
+   "t": 115.634,
+   "bench": "tp",
+   "case_id": "137",
+   "idx": 328,
+   "repeat": 0
+  },
+  {
+   "t": 116.325,
+   "bench": "foqa",
+   "case_id": "3cde441dc7f18bf4",
+   "idx": 329,
+   "repeat": 0
+  },
+  {
+   "t": 116.453,
+   "bench": "bcb",
+   "case_id": "BigCodeBench/57",
+   "idx": 330,
+   "repeat": 0
+  },
+  {
+   "t": 116.652,
+   "bench": "tp",
+   "case_id": "78",
+   "idx": 331,
+   "repeat": 0
+  },
+  {
+   "t": 117.049,
+   "bench": "bcb",
+   "case_id": "BigCodeBench/984",
+   "idx": 332,
+   "repeat": 0
+  },
+  {
+   "t": 117.142,
+   "bench": "bcp",
+   "case_id": "1060",
+   "idx": 333,
+   "repeat": 1
+  },
+  {
+   "t": 117.148,
+   "bench": "tp",
+   "case_id": "164",
+   "idx": 334,
+   "repeat": 1
+  },
+  {
+   "t": 117.168,
+   "bench": "bcb",
+   "case_id": "BigCodeBench/521",
+   "idx": 335,
+   "repeat": 0
+  },
+  {
+   "t": 117.169,
+   "bench": "hotpotqa",
+   "case_id": "5a90a9a45542990a9849367e",
+   "idx": 336,
+   "repeat": 1
+  },
+  {
+   "t": 117.631,
+   "bench": "humaneval_pro",
+   "case_id": "86",
+   "idx": 337,
+   "repeat": 0
+  },
+  {
+   "t": 118.603,
+   "bench": "hotpotqa",
+   "case_id": "5a739323554299623ed4abff",
+   "idx": 338,
+   "repeat": 1
+  },
+  {
+   "t": 118.617,
+   "bench": "humaneval_pro",
+   "case_id": "17",
+   "idx": 339,
+   "repeat": 0
+  },
+  {
+   "t": 118.691,
+   "bench": "tp",
+   "case_id": "20",
+   "idx": 340,
+   "repeat": 0
+  },
+  {
+   "t": 119.124,
+   "bench": "hotpotqa",
+   "case_id": "50",
+   "idx": 341,
+   "repeat": 0
+  },
+  {
+   "t": 120.648,
+   "bench": "humaneval_pro",
+   "case_id": "43",
+   "idx": 342,
+   "repeat": 0
+  },
+  {
+   "t": 120.66,
+   "bench": "hotpotqa",
+   "case_id": "5a89e47f5542992e4fca8457",
+   "idx": 343,
+   "repeat": 0
+  },
+  {
+   "t": 120.738,
+   "bench": "tp",
+   "case_id": "164",
+   "idx": 344,
+   "repeat": 0
+  },
+  {
+   "t": 121.166,
+   "bench": "humaneval_pro",
+   "case_id": "26",
+   "idx": 345,
+   "repeat": 0
+  },
+  {
+   "t": 121.758,
+   "bench": "bcp",
+   "case_id": "760",
+   "idx": 346,
+   "repeat": 0
+  },
+  {
+   "t": 121.86,
+   "bench": "humaneval_pro",
+   "case_id": "109",
+   "idx": 347,
+   "repeat": 0
+  },
+  {
+   "t": 122.044,
+   "bench": "foqa",
+   "case_id": "d69d3c78f0e57713",
+   "idx": 348,
+   "repeat": 0
+  },
+  {
+   "t": 122.104,
+   "bench": "foqa",
+   "case_id": "7af8d2c46234eac4",
+   "idx": 349,
+   "repeat": 1
+  },
+  {
+   "t": 122.249,
+   "bench": "tp",
+   "case_id": "114",
+   "idx": 350,
+   "repeat": 0
+  },
+  {
+   "t": 123.259,
+   "bench": "hotpotqa",
+   "case_id": "5a8727dd5542991e771816f8",
+   "idx": 351,
+   "repeat": 0
+  },
+  {
+   "t": 123.418,
+   "bench": "tp",
+   "case_id": "29",
+   "idx": 352,
+   "repeat": 1
+  },
+  {
+   "t": 123.511,
+   "bench": "foqa",
+   "case_id": "66d9d79aea844c0d",
+   "idx": 353,
+   "repeat": 0
+  },
+  {
+   "t": 123.575,
+   "bench": "foqa",
+   "case_id": "aedaf67f40b712c7",
+   "idx": 354,
+   "repeat": 0
+  },
+  {
+   "t": 124.221,
+   "bench": "bcb",
+   "case_id": "BigCodeBench/281",
+   "idx": 355,
+   "repeat": 0
+  },
+  {
+   "t": 124.808,
+   "bench": "bcb",
+   "case_id": "BigCodeBench/64",
+   "idx": 356,
+   "repeat": 0
+  },
+  {
+   "t": 125.004,
+   "bench": "humaneval_pro",
+   "case_id": "137",
+   "idx": 357,
+   "repeat": 0
+  },
+  {
+   "t": 125.202,
+   "bench": "foqa",
+   "case_id": "832e7529292aa805",
+   "idx": 358,
+   "repeat": 1
+  },
+  {
+   "t": 125.233,
+   "bench": "humaneval_pro",
+   "case_id": "62",
+   "idx": 359,
+   "repeat": 0
+  },
+  {
+   "t": 125.336,
+   "bench": "hotpotqa",
+   "case_id": "5addc2b75542997dc7907017",
+   "idx": 360,
+   "repeat": 1
+  },
+  {
+   "t": 125.745,
+   "bench": "foqa",
+   "case_id": "b2399e36ae65506b",
+   "idx": 361,
+   "repeat": 0
+  },
+  {
+   "t": 125.753,
+   "bench": "hotpotqa",
+   "case_id": "23",
+   "idx": 362,
+   "repeat": 0
+  },
+  {
+   "t": 126.093,
+   "bench": "bcp",
+   "case_id": "1217",
+   "idx": 363,
+   "repeat": 0
+  },
+  {
+   "t": 126.219,
+   "bench": "bcb",
+   "case_id": "BigCodeBench/885",
+   "idx": 364,
+   "repeat": 0
+  },
+  {
+   "t": 126.25,
+   "bench": "tp",
+   "case_id": "60",
+   "idx": 365,
+   "repeat": 0
+  },
+  {
+   "t": 126.269,
+   "bench": "humaneval_pro",
+   "case_id": "111",
+   "idx": 366,
+   "repeat": 0
+  },
+  {
+   "t": 126.344,
+   "bench": "hotpotqa",
+   "case_id": "5adbdc8a55429944faac238e",
+   "idx": 367,
+   "repeat": 0
+  },
+  {
+   "t": 126.397,
+   "bench": "foqa",
+   "case_id": "723f3438d520f693",
+   "idx": 368,
+   "repeat": 0
+  },
+  {
+   "t": 126.42,
+   "bench": "humaneval_pro",
+   "case_id": "99",
+   "idx": 369,
+   "repeat": 0
+  },
+  {
+   "t": 126.445,
+   "bench": "humaneval_pro",
+   "case_id": "43",
+   "idx": 370,
+   "repeat": 1
+  },
+  {
+   "t": 126.731,
+   "bench": "foqa",
+   "case_id": "d37ba10545924859",
+   "idx": 371,
+   "repeat": 1
+  },
+  {
+   "t": 126.958,
+   "bench": "bcb",
+   "case_id": "BigCodeBench/839",
+   "idx": 372,
+   "repeat": 1
+  },
+  {
+   "t": 127.336,
+   "bench": "tp",
+   "case_id": "163",
+   "idx": 373,
+   "repeat": 1
+  },
+  {
+   "t": 127.465,
+   "bench": "humaneval_pro",
+   "case_id": "138",
+   "idx": 374,
+   "repeat": 0
+  },
+  {
+   "t": 127.6,
+   "bench": "bcb",
+   "case_id": "BigCodeBench/507",
+   "idx": 375,
+   "repeat": 0
+  },
+  {
+   "t": 127.84,
+   "bench": "bcp",
+   "case_id": "413",
+   "idx": 376,
+   "repeat": 0
+  },
+  {
+   "t": 128.183,
+   "bench": "hotpotqa",
+   "case_id": "5a89432b554299669944a519",
+   "idx": 377,
+   "repeat": 1
+  },
+  {
+   "t": 129.073,
+   "bench": "bcp",
+   "case_id": "1152",
+   "idx": 378,
+   "repeat": 0
+  },
+  {
+   "t": 129.14,
+   "bench": "hotpotqa",
+   "case_id": "5a8a09ff5542992d82986e6b",
+   "idx": 379,
+   "repeat": 1
+  },
+  {
+   "t": 129.414,
+   "bench": "hotpotqa",
+   "case_id": "5ac3ad7f5542995ef918c1de",
+   "idx": 380,
+   "repeat": 0
+  },
+  {
+   "t": 130.139,
+   "bench": "humaneval_pro",
+   "case_id": "76",
+   "idx": 381,
+   "repeat": 0
+  },
+  {
+   "t": 130.305,
+   "bench": "foqa",
+   "case_id": "542983d2cb1630e0",
+   "idx": 382,
+   "repeat": 0
+  },
+  {
+   "t": 130.729,
+   "bench": "tp",
+   "case_id": "156",
+   "idx": 383,
+   "repeat": 0
+  },
+  {
+   "t": 131.154,
+   "bench": "tp",
+   "case_id": "101",
+   "idx": 384,
+   "repeat": 0
+  },
+  {
+   "t": 131.392,
+   "bench": "tp",
+   "case_id": "141",
+   "idx": 385,
+   "repeat": 0
+  },
+  {
+   "t": 132.104,
+   "bench": "tp",
+   "case_id": "36",
+   "idx": 386,
+   "repeat": 0
+  },
+  {
+   "t": 132.226,
+   "bench": "bcb",
+   "case_id": "BigCodeBench/632",
+   "idx": 387,
+   "repeat": 1
+  },
+  {
+   "t": 132.661,
+   "bench": "bcp",
+   "case_id": "711",
+   "idx": 388,
+   "repeat": 0
+  },
+  {
+   "t": 132.974,
+   "bench": "bcb",
+   "case_id": "BigCodeBench/481",
+   "idx": 389,
+   "repeat": 0
+  },
+  {
+   "t": 133.53,
+   "bench": "bcp",
+   "case_id": "1058",
+   "idx": 390,
+   "repeat": 0
+  },
+  {
+   "t": 133.567,
+   "bench": "bcb",
+   "case_id": "BigCodeBench/868",
+   "idx": 391,
+   "repeat": 0
+  },
+  {
+   "t": 133.714,
+   "bench": "tp",
+   "case_id": "125",
+   "idx": 392,
+   "repeat": 0
+  },
+  {
+   "t": 133.755,
+   "bench": "hotpotqa",
+   "case_id": "5ae625935542995703ce8b2a",
+   "idx": 393,
+   "repeat": 1
+  },
+  {
+   "t": 133.782,
+   "bench": "bcp",
+   "case_id": "30",
+   "idx": 394,
+   "repeat": 1
+  },
+  {
+   "t": 133.89,
+   "bench": "tp",
+   "case_id": "156",
+   "idx": 395,
+   "repeat": 1
+  },
+  {
+   "t": 133.899,
+   "bench": "foqa",
+   "case_id": "093a5d97538b5db3",
+   "idx": 396,
+   "repeat": 0
+  },
+  {
+   "t": 134.129,
+   "bench": "hotpotqa",
+   "case_id": "5ac3a47f554299391541386d",
+   "idx": 397,
+   "repeat": 0
+  },
+  {
+   "t": 134.587,
+   "bench": "tp",
+   "case_id": "34",
+   "idx": 398,
+   "repeat": 0
+  },
+  {
+   "t": 134.939,
+   "bench": "humaneval_pro",
+   "case_id": "58",
+   "idx": 399,
+   "repeat": 0
+  },
+  {
+   "t": 135.563,
+   "bench": "humaneval_pro",
+   "case_id": "69",
+   "idx": 400,
+   "repeat": 0
+  },
+  {
+   "t": 135.776,
+   "bench": "foqa",
+   "case_id": "729601e3ddbac94a",
+   "idx": 401,
+   "repeat": 0
+  },
+  {
+   "t": 135.924,
+   "bench": "tp",
+   "case_id": "179",
+   "idx": 402,
+   "repeat": 0
+  },
+  {
+   "t": 137.382,
+   "bench": "humaneval_pro",
+   "case_id": "76",
+   "idx": 403,
+   "repeat": 1
+  },
+  {
+   "t": 137.782,
+   "bench": "humaneval_pro",
+   "case_id": "46",
+   "idx": 404,
+   "repeat": 1
+  },
+  {
+   "t": 137.848,
+   "bench": "humaneval_pro",
+   "case_id": "118",
+   "idx": 405,
+   "repeat": 0
+  },
+  {
+   "t": 138.133,
+   "bench": "tp",
+   "case_id": "50",
+   "idx": 406,
+   "repeat": 0
+  },
+  {
+   "t": 139.014,
+   "bench": "foqa",
+   "case_id": "7af8d2c46234eac4",
+   "idx": 407,
+   "repeat": 0
+  },
+  {
+   "t": 139.133,
+   "bench": "hotpotqa",
+   "case_id": "5a8bc29a5542995d1e6f1446",
+   "idx": 408,
+   "repeat": 0
+  },
+  {
+   "t": 139.527,
+   "bench": "humaneval_pro",
+   "case_id": "93",
+   "idx": 409,
+   "repeat": 0
+  },
+  {
+   "t": 139.657,
+   "bench": "bcb",
+   "case_id": "BigCodeBench/42",
+   "idx": 410,
+   "repeat": 1
+  },
+  {
+   "t": 140.034,
+   "bench": "humaneval_pro",
+   "case_id": "86",
+   "idx": 411,
+   "repeat": 1
+  },
+  {
+   "t": 140.083,
+   "bench": "bcb",
+   "case_id": "BigCodeBench/270",
+   "idx": 412,
+   "repeat": 0
+  },
+  {
+   "t": 140.278,
+   "bench": "bcp",
+   "case_id": "1254",
+   "idx": 413,
+   "repeat": 0
+  },
+  {
+   "t": 140.639,
+   "bench": "hotpotqa",
+   "case_id": "5ab2d28b55429916697740ee",
+   "idx": 414,
+   "repeat": 0
+  },
+  {
+   "t": 140.657,
+   "bench": "tp",
+   "case_id": "165",
+   "idx": 415,
+   "repeat": 0
+  },
+  {
+   "t": 140.821,
+   "bench": "bcp",
+   "case_id": "711",
+   "idx": 416,
+   "repeat": 1
+  },
+  {
+   "t": 140.845,
+   "bench": "tp",
+   "case_id": "96",
+   "idx": 417,
+   "repeat": 1
+  },
+  {
+   "t": 141.598,
+   "bench": "hotpotqa",
+   "case_id": "5a739323554299623ed4abff",
+   "idx": 418,
+   "repeat": 0
+  },
+  {
+   "t": 141.646,
+   "bench": "hotpotqa",
+   "case_id": "5abc030e554299642a094bdc",
+   "idx": 419,
+   "repeat": 0
+  },
+  {
+   "t": 142.405,
+   "bench": "humaneval_pro",
+   "case_id": "104",
+   "idx": 420,
+   "repeat": 0
+  },
+  {
+   "t": 142.911,
+   "bench": "bcp",
+   "case_id": "887",
+   "idx": 421,
+   "repeat": 0
+  },
+  {
+   "t": 143.264,
+   "bench": "foqa",
+   "case_id": "bb5b7ff52cf4567b",
+   "idx": 422,
+   "repeat": 1
+  },
+  {
+   "t": 143.536,
+   "bench": "bcb",
+   "case_id": "BigCodeBench/351",
+   "idx": 423,
+   "repeat": 0
+  },
+  {
+   "t": 144.243,
+   "bench": "humaneval_pro",
+   "case_id": "137",
+   "idx": 424,
+   "repeat": 1
+  },
+  {
+   "t": 144.661,
+   "bench": "bcp",
+   "case_id": "1071",
+   "idx": 425,
+   "repeat": 0
+  },
+  {
+   "t": 144.982,
+   "bench": "foqa",
+   "case_id": "6533545d9f5eb7b6",
+   "idx": 426,
+   "repeat": 0
+  },
+  {
+   "t": 145.307,
+   "bench": "bcp",
+   "case_id": "116",
+   "idx": 427,
+   "repeat": 1
+  },
+  {
+   "t": 145.359,
+   "bench": "hotpotqa",
+   "case_id": "5ae684fe5542991bbc97610e",
+   "idx": 428,
+   "repeat": 0
+  },
+  {
+   "t": 146.253,
+   "bench": "humaneval_pro",
+   "case_id": "6",
+   "idx": 429,
+   "repeat": 0
+  },
+  {
+   "t": 146.753,
+   "bench": "hotpotqa",
+   "case_id": "5a7337715542991f9a20c690",
+   "idx": 430,
+   "repeat": 1
+  },
+  {
+   "t": 146.762,
+   "bench": "foqa",
+   "case_id": "965bcc6c98740a4d",
+   "idx": 431,
+   "repeat": 0
+  },
+  {
+   "t": 146.916,
+   "bench": "hotpotqa",
+   "case_id": "5ac31bbd554299741d48a1f9",
+   "idx": 432,
+   "repeat": 1
+  },
+  {
+   "t": 147.191,
+   "bench": "hotpotqa",
+   "case_id": "5a7b88165542997c3ec971fe",
+   "idx": 433,
+   "repeat": 0
+  },
+  {
+   "t": 147.452,
+   "bench": "bcp",
+   "case_id": "562",
+   "idx": 434,
+   "repeat": 1
+  },
+  {
+   "t": 147.497,
+   "bench": "hotpotqa",
+   "case_id": "5abc030e554299642a094bdc",
+   "idx": 435,
+   "repeat": 1
+  },
+  {
+   "t": 147.865,
+   "bench": "tp",
+   "case_id": "170",
+   "idx": 436,
+   "repeat": 1
+  },
+  {
+   "t": 148.065,
+   "bench": "bcp",
+   "case_id": "56",
+   "idx": 437,
+   "repeat": 0
+  },
+  {
+   "t": 148.388,
+   "bench": "bcb",
+   "case_id": "BigCodeBench/434",
+   "idx": 438,
+   "repeat": 0
+  },
+  {
+   "t": 148.726,
+   "bench": "foqa",
+   "case_id": "3cf6c1c1972eda92",
+   "idx": 439,
+   "repeat": 0
+  },
+  {
+   "t": 149.097,
+   "bench": "bcb",
+   "case_id": "BigCodeBench/1115",
+   "idx": 440,
+   "repeat": 1
+  },
+  {
+   "t": 149.128,
+   "bench": "bcb",
+   "case_id": "BigCodeBench/45",
+   "idx": 441,
+   "repeat": 1
+  },
+  {
+   "t": 149.391,
+   "bench": "humaneval_pro",
+   "case_id": "127",
+   "idx": 442,
+   "repeat": 1
+  },
+  {
+   "t": 149.507,
+   "bench": "tp",
+   "case_id": "96",
+   "idx": 443,
+   "repeat": 0
+  },
+  {
+   "t": 149.842,
+   "bench": "hotpotqa",
+   "case_id": "5a7cb2ed5542990527d55505",
+   "idx": 444,
+   "repeat": 0
+  },
+  {
+   "t": 150.042,
+   "bench": "hotpotqa",
+   "case_id": "5adf6aca5542993344016c8d",
+   "idx": 445,
+   "repeat": 0
+  },
+  {
+   "t": 150.502,
+   "bench": "foqa",
+   "case_id": "10d1eb8605bd9b69",
+   "idx": 446,
+   "repeat": 0
+  },
+  {
+   "t": 150.732,
+   "bench": "hotpotqa",
+   "case_id": "5a75c02f5542992db94736b4",
+   "idx": 447,
+   "repeat": 0
+  },
+  {
+   "t": 150.871,
+   "bench": "bcp",
+   "case_id": "642",
+   "idx": 448,
+   "repeat": 0
+  },
+  {
+   "t": 150.955,
+   "bench": "bcb",
+   "case_id": "BigCodeBench/876",
+   "idx": 449,
+   "repeat": 1
+  },
+  {
+   "t": 151.923,
+   "bench": "hotpotqa",
+   "case_id": "5ab6e865554299710c8d1fad",
+   "idx": 450,
+   "repeat": 1
+  },
+  {
+   "t": 152.331,
+   "bench": "bcp",
+   "case_id": "1253",
+   "idx": 451,
+   "repeat": 1
+  },
+  {
+   "t": 152.587,
+   "bench": "humaneval_pro",
+   "case_id": "94",
+   "idx": 452,
+   "repeat": 0
+  },
+  {
+   "t": 152.84,
+   "bench": "bcp",
+   "case_id": "30",
+   "idx": 453,
+   "repeat": 0
+  },
+  {
+   "t": 152.969,
+   "bench": "humaneval_pro",
+   "case_id": "57",
+   "idx": 454,
+   "repeat": 0
+  },
+  {
+   "t": 153.061,
+   "bench": "bcp",
+   "case_id": "255",
+   "idx": 455,
+   "repeat": 1
+  },
+  {
+   "t": 153.596,
+   "bench": "bcp",
+   "case_id": "82",
+   "idx": 456,
+   "repeat": 0
+  },
+  {
+   "t": 153.858,
+   "bench": "foqa",
+   "case_id": "673d82368b23a8f4",
+   "idx": 457,
+   "repeat": 0
+  },
+  {
+   "t": 154.579,
+   "bench": "hotpotqa",
+   "case_id": "5a7914e155429974737f7973",
+   "idx": 458,
+   "repeat": 1
+  },
+  {
+   "t": 154.993,
+   "bench": "bcb",
+   "case_id": "BigCodeBench/494",
+   "idx": 459,
+   "repeat": 1
+  },
+  {
+   "t": 155.231,
+   "bench": "tp",
+   "case_id": "149",
+   "idx": 460,
+   "repeat": 0
+  },
+  {
+   "t": 155.232,
+   "bench": "foqa",
+   "case_id": "0d90e4035372e84d",
+   "idx": 461,
+   "repeat": 1
+  },
+  {
+   "t": 155.463,
+   "bench": "tp",
+   "case_id": "100",
+   "idx": 462,
+   "repeat": 0
+  },
+  {
+   "t": 155.692,
+   "bench": "humaneval_pro",
+   "case_id": "37",
+   "idx": 463,
+   "repeat": 0
+  },
+  {
+   "t": 156.428,
+   "bench": "bcp",
+   "case_id": "184",
+   "idx": 464,
+   "repeat": 1
+  },
+  {
+   "t": 157.742,
+   "bench": "bcp",
+   "case_id": "512",
+   "idx": 465,
+   "repeat": 1
+  },
+  {
+   "t": 158.151,
+   "bench": "foqa",
+   "case_id": "065b97c2df131209",
+   "idx": 466,
+   "repeat": 0
+  },
+  {
+   "t": 158.253,
+   "bench": "foqa",
+   "case_id": "0d90e4035372e84d",
+   "idx": 467,
+   "repeat": 0
+  },
+  {
+   "t": 158.258,
+   "bench": "bcb",
+   "case_id": "BigCodeBench/211",
+   "idx": 468,
+   "repeat": 0
+  },
+  {
+   "t": 158.259,
+   "bench": "bcb",
+   "case_id": "BigCodeBench/533",
+   "idx": 469,
+   "repeat": 0
+  },
+  {
+   "t": 158.548,
+   "bench": "bcp",
+   "case_id": "909",
+   "idx": 470,
+   "repeat": 0
+  },
+  {
+   "t": 158.594,
+   "bench": "hotpotqa",
+   "case_id": "5a7b22f8554299042af8f6ff",
+   "idx": 471,
+   "repeat": 0
+  },
+  {
+   "t": 158.647,
+   "bench": "bcb",
+   "case_id": "BigCodeBench/281",
+   "idx": 472,
+   "repeat": 1
+  },
+  {
+   "t": 159.109,
+   "bench": "bcp",
+   "case_id": "26",
+   "idx": 473,
+   "repeat": 0
+  },
+  {
+   "t": 159.136,
+   "bench": "bcb",
+   "case_id": "BigCodeBench/298",
+   "idx": 474,
+   "repeat": 1
+  },
+  {
+   "t": 159.236,
+   "bench": "bcb",
+   "case_id": "BigCodeBench/905",
+   "idx": 475,
+   "repeat": 0
+  },
+  {
+   "t": 159.625,
+   "bench": "hotpotqa",
+   "case_id": "5ae49f2c5542995ad6573dc1",
+   "idx": 476,
+   "repeat": 0
+  },
+  {
+   "t": 160.051,
+   "bench": "hotpotqa",
+   "case_id": "91",
+   "idx": 477,
+   "repeat": 1
+  },
+  {
+   "t": 160.499,
+   "bench": "foqa",
+   "case_id": "31ec74ff936a0f36",
+   "idx": 478,
+   "repeat": 0
+  },
+  {
+   "t": 160.896,
+   "bench": "hotpotqa",
+   "case_id": "5addc2b75542997dc7907017",
+   "idx": 479,
+   "repeat": 0
+  },
+  {
+   "t": 161.224,
+   "bench": "hotpotqa",
+   "case_id": "5abd420f55429933744ab75c",
+   "idx": 480,
+   "repeat": 1
+  },
+  {
+   "t": 161.369,
+   "bench": "hotpotqa",
+   "case_id": "5a8331f15542993344745fe8",
+   "idx": 481,
+   "repeat": 0
+  },
+  {
+   "t": 161.565,
+   "bench": "hotpotqa",
+   "case_id": "5ae608715542992663a4f244",
+   "idx": 482,
+   "repeat": 0
+  },
+  {
+   "t": 162.125,
+   "bench": "foqa",
+   "case_id": "065b97c2df131209",
+   "idx": 483,
+   "repeat": 1
+  },
+  {
+   "t": 162.201,
+   "bench": "humaneval_pro",
+   "case_id": "47",
+   "idx": 484,
+   "repeat": 0
+  },
+  {
+   "t": 162.339,
+   "bench": "tp",
+   "case_id": "72",
+   "idx": 485,
+   "repeat": 0
+  },
+  {
+   "t": 162.568,
+   "bench": "humaneval_pro",
+   "case_id": "4",
+   "idx": 486,
+   "repeat": 0
+  },
+  {
+   "t": 162.841,
+   "bench": "tp",
+   "case_id": "128",
+   "idx": 487,
+   "repeat": 1
+  },
+  {
+   "t": 163.039,
+   "bench": "humaneval_pro",
+   "case_id": "125",
+   "idx": 488,
+   "repeat": 0
+  },
+  {
+   "t": 163.155,
+   "bench": "tp",
+   "case_id": "43",
+   "idx": 489,
+   "repeat": 0
+  },
+  {
+   "t": 163.356,
+   "bench": "bcp",
+   "case_id": "1060",
+   "idx": 490,
+   "repeat": 0
+  },
+  {
+   "t": 164.079,
+   "bench": "foqa",
+   "case_id": "5e660d80b1608a8a",
+   "idx": 491,
+   "repeat": 1
+  },
+  {
+   "t": 164.16,
+   "bench": "bcb",
+   "case_id": "BigCodeBench/720",
+   "idx": 492,
+   "repeat": 1
+  },
+  {
+   "t": 164.166,
+   "bench": "foqa",
+   "case_id": "07381c55a61df50a",
+   "idx": 493,
+   "repeat": 0
+  },
+  {
+   "t": 164.287,
+   "bench": "foqa",
+   "case_id": "3925d5c953644a2f",
+   "idx": 494,
+   "repeat": 0
+  },
+  {
+   "t": 164.888,
+   "bench": "humaneval_pro",
+   "case_id": "14",
+   "idx": 495,
+   "repeat": 0
+  },
+  {
+   "t": 165.464,
+   "bench": "bcp",
+   "case_id": "106",
+   "idx": 496,
+   "repeat": 0
+  },
+  {
+   "t": 165.788,
+   "bench": "humaneval_pro",
+   "case_id": "126",
+   "idx": 497,
+   "repeat": 1
+  },
+  {
+   "t": 165.834,
+   "bench": "hotpotqa",
+   "case_id": "5a88dcf9554299206df2b383",
+   "idx": 498,
+   "repeat": 0
+  },
+  {
+   "t": 166.054,
+   "bench": "hotpotqa",
+   "case_id": "91",
+   "idx": 499,
+   "repeat": 0
+  },
+  {
+   "t": 166.238,
+   "bench": "tp",
+   "case_id": "103",
+   "idx": 500,
+   "repeat": 1
+  },
+  {
+   "t": 166.295,
+   "bench": "bcp",
+   "case_id": "581",
+   "idx": 501,
+   "repeat": 1
+  },
+  {
+   "t": 166.422,
+   "bench": "tp",
+   "case_id": "60",
+   "idx": 502,
+   "repeat": 1
+  },
+  {
+   "t": 166.733,
+   "bench": "foqa",
+   "case_id": "3bd8400a1174f1a0",
+   "idx": 503,
+   "repeat": 0
+  },
+  {
+   "t": 167.443,
+   "bench": "tp",
+   "case_id": "18",
+   "idx": 504,
+   "repeat": 1
+  },
+  {
+   "t": 167.486,
+   "bench": "tp",
+   "case_id": "22",
+   "idx": 505,
+   "repeat": 0
+  },
+  {
+   "t": 167.555,
+   "bench": "foqa",
+   "case_id": "ccf5ad3c45eabe40",
+   "idx": 506,
+   "repeat": 0
+  },
+  {
+   "t": 167.598,
+   "bench": "hotpotqa",
+   "case_id": "5a7a27b35542996a35c1710b",
+   "idx": 507,
+   "repeat": 0
+  },
+  {
+   "t": 168.224,
+   "bench": "hotpotqa",
+   "case_id": "5a70f39c5542994082a3e429",
+   "idx": 508,
+   "repeat": 1
+  },
+  {
+   "t": 168.857,
+   "bench": "hotpotqa",
+   "case_id": "5a8789115542994846c1cd9a",
+   "idx": 509,
+   "repeat": 0
+  },
+  {
+   "t": 168.991,
+   "bench": "bcp",
+   "case_id": "242",
+   "idx": 510,
+   "repeat": 1
+  },
+  {
+   "t": 169.496,
+   "bench": "bcp",
+   "case_id": "335",
+   "idx": 511,
+   "repeat": 0
+  },
+  {
+   "t": 169.688,
+   "bench": "tp",
+   "case_id": "171",
+   "idx": 512,
+   "repeat": 1
+  },
+  {
+   "t": 170.075,
+   "bench": "hotpotqa",
+   "case_id": "5a7d3f895542995f4f402248",
+   "idx": 513,
+   "repeat": 0
+  },
+  {
+   "t": 170.205,
+   "bench": "humaneval_pro",
+   "case_id": "27",
+   "idx": 514,
+   "repeat": 1
+  },
+  {
+   "t": 170.81,
+   "bench": "hotpotqa",
+   "case_id": "5ac458f8554299204fd21f2a",
+   "idx": 515,
+   "repeat": 0
+  },
+  {
+   "t": 171.166,
+   "bench": "tp",
+   "case_id": "113",
+   "idx": 516,
+   "repeat": 0
+  },
+  {
+   "t": 171.205,
+   "bench": "foqa",
+   "case_id": "9b47e929c4b982f4",
+   "idx": 517,
+   "repeat": 0
+  },
+  {
+   "t": 171.947,
+   "bench": "humaneval_pro",
+   "case_id": "140",
+   "idx": 518,
+   "repeat": 1
+  },
+  {
+   "t": 172.772,
+   "bench": "tp",
+   "case_id": "27",
+   "idx": 519,
+   "repeat": 0
+  },
+  {
+   "t": 172.931,
+   "bench": "hotpotqa",
+   "case_id": "5a7a01b15542996c55b2dcd1",
+   "idx": 520,
+   "repeat": 1
+  },
+  {
+   "t": 173.607,
+   "bench": "bcp",
+   "case_id": "393",
+   "idx": 521,
+   "repeat": 0
+  },
+  {
+   "t": 173.71,
+   "bench": "bcp",
+   "case_id": "483",
+   "idx": 522,
+   "repeat": 1
+  },
+  {
+   "t": 173.915,
+   "bench": "hotpotqa",
+   "case_id": "5ac5101455429924173fb592",
+   "idx": 523,
+   "repeat": 0
+  },
+  {
+   "t": 173.919,
+   "bench": "hotpotqa",
+   "case_id": "5add2eab5542992ae4cec4da",
+   "idx": 524,
+   "repeat": 0
+  },
+  {
+   "t": 174.169,
+   "bench": "bcb",
+   "case_id": "BigCodeBench/361",
+   "idx": 525,
+   "repeat": 1
+  },
+  {
+   "t": 175.393,
+   "bench": "hotpotqa",
+   "case_id": "5ae625935542995703ce8b2a",
+   "idx": 526,
+   "repeat": 0
+  },
+  {
+   "t": 175.635,
+   "bench": "tp",
+   "case_id": "163",
+   "idx": 527,
+   "repeat": 0
+  },
+  {
+   "t": 175.723,
+   "bench": "hotpotqa",
+   "case_id": "5adbfffb5542994650320c39",
+   "idx": 528,
+   "repeat": 0
+  },
+  {
+   "t": 176.419,
+   "bench": "humaneval_pro",
+   "case_id": "94",
+   "idx": 529,
+   "repeat": 1
+  },
+  {
+   "t": 176.525,
+   "bench": "bcb",
+   "case_id": "BigCodeBench/482",
+   "idx": 530,
+   "repeat": 0
+  },
+  {
+   "t": 176.635,
+   "bench": "humaneval_pro",
+   "case_id": "5",
+   "idx": 531,
+   "repeat": 0
+  },
+  {
+   "t": 176.956,
+   "bench": "foqa",
+   "case_id": "fdc1b389c63ca222",
+   "idx": 532,
+   "repeat": 1
+  },
+  {
+   "t": 177.107,
+   "bench": "bcb",
+   "case_id": "BigCodeBench/600",
+   "idx": 533,
+   "repeat": 0
+  },
+  {
+   "t": 177.295,
+   "bench": "bcp",
+   "case_id": "1248",
+   "idx": 534,
+   "repeat": 1
+  },
+  {
+   "t": 178.011,
+   "bench": "tp",
+   "case_id": "99",
+   "idx": 535,
+   "repeat": 0
+  },
+  {
+   "t": 178.708,
+   "bench": "hotpotqa",
+   "case_id": "5a736e0155429901807db04f",
+   "idx": 536,
+   "repeat": 0
+  },
+  {
+   "t": 179.02,
+   "bench": "bcp",
+   "case_id": "873",
+   "idx": 537,
+   "repeat": 0
+  },
+  {
+   "t": 179.086,
+   "bench": "bcp",
+   "case_id": "1126",
+   "idx": 538,
+   "repeat": 1
+  },
+  {
+   "t": 179.321,
+   "bench": "hotpotqa",
+   "case_id": "5a7633ad5542992db9473741",
+   "idx": 539,
+   "repeat": 0
+  },
+  {
+   "t": 179.653,
+   "bench": "bcp",
+   "case_id": "695",
+   "idx": 540,
+   "repeat": 0
+  },
+  {
+   "t": 179.849,
+   "bench": "foqa",
+   "case_id": "1fb9003757829127",
+   "idx": 541,
+   "repeat": 1
+  },
+  {
+   "t": 180.29,
+   "bench": "bcp",
+   "case_id": "760",
+   "idx": 542,
+   "repeat": 1
+  },
+  {
+   "t": 181.07,
+   "bench": "foqa",
+   "case_id": "bcf7502e3c4716b8",
+   "idx": 543,
+   "repeat": 1
+  },
+  {
+   "t": 181.386,
+   "bench": "bcp",
+   "case_id": "907",
+   "idx": 544,
+   "repeat": 1
+  },
+  {
+   "t": 182.216,
+   "bench": "foqa",
+   "case_id": "d65057f597c21114",
+   "idx": 545,
+   "repeat": 0
+  },
+  {
+   "t": 183.108,
+   "bench": "bcp",
+   "case_id": "572",
+   "idx": 546,
+   "repeat": 0
+  },
+  {
+   "t": 183.727,
+   "bench": "foqa",
+   "case_id": "c4ef7e904e06a670",
+   "idx": 547,
+   "repeat": 0
+  },
+  {
+   "t": 183.729,
+   "bench": "tp",
+   "case_id": "32",
+   "idx": 548,
+   "repeat": 0
+  },
+  {
+   "t": 183.842,
+   "bench": "humaneval_pro",
+   "case_id": "4",
+   "idx": 549,
+   "repeat": 1
+  },
+  {
+   "t": 184.012,
+   "bench": "bcb",
+   "case_id": "BigCodeBench/194",
+   "idx": 550,
+   "repeat": 0
+  },
+  {
+   "t": 184.237,
+   "bench": "bcp",
+   "case_id": "572",
+   "idx": 551,
+   "repeat": 1
+  },
+  {
+   "t": 184.3,
+   "bench": "bcp",
+   "case_id": "184",
+   "idx": 552,
+   "repeat": 0
+  },
+  {
+   "t": 184.303,
+   "bench": "humaneval_pro",
+   "case_id": "68",
+   "idx": 553,
+   "repeat": 0
+  },
+  {
+   "t": 184.459,
+   "bench": "bcp",
+   "case_id": "636",
+   "idx": 554,
+   "repeat": 1
+  },
+  {
+   "t": 184.592,
+   "bench": "humaneval_pro",
+   "case_id": "140",
+   "idx": 555,
+   "repeat": 0
+  },
+  {
+   "t": 184.673,
+   "bench": "tp",
+   "case_id": "49",
+   "idx": 556,
+   "repeat": 0
+  },
+  {
+   "t": 184.915,
+   "bench": "humaneval_pro",
+   "case_id": "44",
+   "idx": 557,
+   "repeat": 0
+  },
+  {
+   "t": 185.031,
+   "bench": "foqa",
+   "case_id": "07381c55a61df50a",
+   "idx": 558,
+   "repeat": 1
+  },
+  {
+   "t": 185.134,
+   "bench": "hotpotqa",
+   "case_id": "50",
+   "idx": 559,
+   "repeat": 1
+  },
+  {
+   "t": 185.783,
+   "bench": "bcb",
+   "case_id": "BigCodeBench/796",
+   "idx": 560,
+   "repeat": 0
+  },
+  {
+   "t": 186.041,
+   "bench": "hotpotqa",
+   "case_id": "5a8bb7f95542996e8ac889ff",
+   "idx": 561,
+   "repeat": 1
+  },
+  {
+   "t": 186.195,
+   "bench": "humaneval_pro",
+   "case_id": "143",
+   "idx": 562,
+   "repeat": 1
+  },
+  {
+   "t": 186.346,
+   "bench": "bcb",
+   "case_id": "BigCodeBench/507",
+   "idx": 563,
+   "repeat": 1
+  },
+  {
+   "t": 187.482,
+   "bench": "foqa",
+   "case_id": "9c174172a4865318",
+   "idx": 564,
+   "repeat": 1
+  },
+  {
+   "t": 187.945,
+   "bench": "bcp",
+   "case_id": "804",
+   "idx": 565,
+   "repeat": 0
+  },
+  {
+   "t": 188.118,
+   "bench": "humaneval_pro",
+   "case_id": "113",
+   "idx": 566,
+   "repeat": 0
+  },
+  {
+   "t": 189.121,
+   "bench": "humaneval_pro",
+   "case_id": "123",
+   "idx": 567,
+   "repeat": 1
+  },
+  {
+   "t": 189.523,
+   "bench": "tp",
+   "case_id": "55",
+   "idx": 568,
+   "repeat": 0
+  },
+  {
+   "t": 189.742,
+   "bench": "bcb",
+   "case_id": "BigCodeBench/279",
+   "idx": 569,
+   "repeat": 0
+  },
+  {
+   "t": 189.774,
+   "bench": "bcb",
+   "case_id": "BigCodeBench/69",
+   "idx": 570,
+   "repeat": 0
+  },
+  {
+   "t": 189.889,
+   "bench": "bcb",
+   "case_id": "BigCodeBench/609",
+   "idx": 571,
+   "repeat": 1
+  },
+  {
+   "t": 190.585,
+   "bench": "hotpotqa",
+   "case_id": "5ab91b6c55429934fafe6e5f",
+   "idx": 572,
+   "repeat": 1
+  },
+  {
+   "t": 190.737,
+   "bench": "tp",
+   "case_id": "63",
+   "idx": 573,
+   "repeat": 0
+  },
+  {
+   "t": 191.11,
+   "bench": "bcb",
+   "case_id": "BigCodeBench/482",
+   "idx": 574,
+   "repeat": 1
+  },
+  {
+   "t": 191.111,
+   "bench": "tp",
+   "case_id": "61",
+   "idx": 575,
+   "repeat": 0
+  },
+  {
+   "t": 191.131,
+   "bench": "hotpotqa",
+   "case_id": "5a81ed345542995ce29dcc85",
+   "idx": 576,
+   "repeat": 0
+  },
+  {
+   "t": 191.331,
+   "bench": "humaneval_pro",
+   "case_id": "109",
+   "idx": 577,
+   "repeat": 1
+  },
+  {
+   "t": 191.96,
+   "bench": "bcp",
+   "case_id": "854",
+   "idx": 578,
+   "repeat": 1
+  },
+  {
+   "t": 192.963,
+   "bench": "tp",
+   "case_id": "43",
+   "idx": 579,
+   "repeat": 1
+  },
+  {
+   "t": 193.084,
+   "bench": "bcb",
+   "case_id": "BigCodeBench/1073",
+   "idx": 580,
+   "repeat": 0
+  },
+  {
+   "t": 193.293,
+   "bench": "hotpotqa",
+   "case_id": "5aba94e355429901930fa845",
+   "idx": 581,
+   "repeat": 0
+  },
+  {
+   "t": 193.574,
+   "bench": "foqa",
+   "case_id": "258f06111ca64e70",
+   "idx": 582,
+   "repeat": 0
+  },
+  {
+   "t": 194.036,
+   "bench": "humaneval_pro",
+   "case_id": "117",
+   "idx": 583,
+   "repeat": 1
+  },
+  {
+   "t": 195.065,
+   "bench": "bcp",
+   "case_id": "787",
+   "idx": 584,
+   "repeat": 0
+  },
+  {
+   "t": 195.905,
+   "bench": "humaneval_pro",
+   "case_id": "35",
+   "idx": 585,
+   "repeat": 0
+  },
+  {
+   "t": 196.256,
+   "bench": "bcp",
+   "case_id": "36",
+   "idx": 586,
+   "repeat": 1
+  },
+  {
+   "t": 196.425,
+   "bench": "foqa",
+   "case_id": "9c174172a4865318",
+   "idx": 587,
+   "repeat": 0
+  },
+  {
+   "t": 196.915,
+   "bench": "tp",
+   "case_id": "86",
+   "idx": 588,
+   "repeat": 1
+  },
+  {
+   "t": 197.713,
+   "bench": "tp",
+   "case_id": "61",
+   "idx": 589,
+   "repeat": 1
+  },
+  {
+   "t": 197.984,
+   "bench": "bcb",
+   "case_id": "BigCodeBench/21",
+   "idx": 590,
+   "repeat": 0
+  },
+  {
+   "t": 198.353,
+   "bench": "tp",
+   "case_id": "145",
+   "idx": 591,
+   "repeat": 0
+  },
+  {
+   "t": 198.852,
+   "bench": "bcp",
+   "case_id": "1218",
+   "idx": 592,
+   "repeat": 0
+  },
+  {
+   "t": 199.362,
+   "bench": "humaneval_pro",
+   "case_id": "67",
+   "idx": 593,
+   "repeat": 0
+  },
+  {
+   "t": 199.441,
+   "bench": "foqa",
+   "case_id": "0d8d39017fbbd9b9",
+   "idx": 594,
+   "repeat": 1
+  },
+  {
+   "t": 199.51,
+   "bench": "bcp",
+   "case_id": "425",
+   "idx": 595,
+   "repeat": 0
+  },
+  {
+   "t": 199.723,
+   "bench": "bcb",
+   "case_id": "BigCodeBench/731",
+   "idx": 596,
+   "repeat": 0
+  },
+  {
+   "t": 200.154,
+   "bench": "humaneval_pro",
+   "case_id": "23",
+   "idx": 597,
+   "repeat": 0
+  },
+  {
+   "t": 200.268,
+   "bench": "foqa",
+   "case_id": "71f9599c4a3f383e",
+   "idx": 598,
+   "repeat": 1
+  },
+  {
+   "t": 200.322,
+   "bench": "tp",
+   "case_id": "134",
+   "idx": 599,
+   "repeat": 0
+  },
+  {
+   "t": 200.383,
+   "bench": "foqa",
+   "case_id": "1917958c16bb6324",
+   "idx": 600,
+   "repeat": 1
+  },
+  {
+   "t": 200.565,
+   "bench": "bcp",
+   "case_id": "1093",
+   "idx": 601,
+   "repeat": 0
+  },
+  {
+   "t": 200.625,
+   "bench": "hotpotqa",
+   "case_id": "5a90a9a45542990a9849367e",
+   "idx": 602,
+   "repeat": 0
+  },
+  {
+   "t": 201.233,
+   "bench": "bcb",
+   "case_id": "BigCodeBench/722",
+   "idx": 603,
+   "repeat": 0
+  },
+  {
+   "t": 201.404,
+   "bench": "foqa",
+   "case_id": "258f06111ca64e70",
+   "idx": 604,
+   "repeat": 1
+  },
+  {
+   "t": 201.425,
+   "bench": "bcp",
+   "case_id": "490",
+   "idx": 605,
+   "repeat": 0
+  },
+  {
+   "t": 201.52,
+   "bench": "foqa",
+   "case_id": "440957e02d1c61da",
+   "idx": 606,
+   "repeat": 0
+  },
+  {
+   "t": 201.8,
+   "bench": "humaneval_pro",
+   "case_id": "102",
+   "idx": 607,
+   "repeat": 0
+  },
+  {
+   "t": 201.807,
+   "bench": "bcp",
+   "case_id": "628",
+   "idx": 608,
+   "repeat": 0
+  },
+  {
+   "t": 202.093,
+   "bench": "foqa",
+   "case_id": "06d8809127b9e72d",
+   "idx": 609,
+   "repeat": 1
+  },
+  {
+   "t": 202.441,
+   "bench": "bcb",
+   "case_id": "BigCodeBench/551",
+   "idx": 610,
+   "repeat": 0
+  },
+  {
+   "t": 202.962,
+   "bench": "humaneval_pro",
+   "case_id": "141",
+   "idx": 611,
+   "repeat": 0
+  },
+  {
+   "t": 203.243,
+   "bench": "bcb",
+   "case_id": "BigCodeBench/626",
+   "idx": 612,
+   "repeat": 0
+  },
+  {
+   "t": 203.469,
+   "bench": "foqa",
+   "case_id": "f384f0d0b3af54e4",
+   "idx": 613,
+   "repeat": 0
+  },
+  {
+   "t": 204.025,
+   "bench": "bcp",
+   "case_id": "876",
+   "idx": 614,
+   "repeat": 0
+  },
+  {
+   "t": 204.654,
+   "bench": "hotpotqa",
+   "case_id": "5a80541d5542996402f6a4d2",
+   "idx": 615,
+   "repeat": 0
+  },
+  {
+   "t": 204.994,
+   "bench": "foqa",
+   "case_id": "67eb3965cdd4f93f",
+   "idx": 616,
+   "repeat": 1
+  },
+  {
+   "t": 205.098,
+   "bench": "tp",
+   "case_id": "6",
+   "idx": 617,
+   "repeat": 0
+  },
+  {
+   "t": 205.646,
+   "bench": "humaneval_pro",
+   "case_id": "36",
+   "idx": 618,
+   "repeat": 0
+  },
+  {
+   "t": 205.871,
+   "bench": "humaneval_pro",
+   "case_id": "39",
+   "idx": 619,
+   "repeat": 0
+  },
+  {
+   "t": 205.906,
+   "bench": "foqa",
+   "case_id": "c0f42143f3dd3be1",
+   "idx": 620,
+   "repeat": 0
+  },
+  {
+   "t": 205.987,
+   "bench": "hotpotqa",
+   "case_id": "5a7ae2f2554299042af8f6aa",
+   "idx": 621,
+   "repeat": 0
+  },
+  {
+   "t": 206.043,
+   "bench": "humaneval_pro",
+   "case_id": "81",
+   "idx": 622,
+   "repeat": 0
+  },
+  {
+   "t": 206.372,
+   "bench": "hotpotqa",
+   "case_id": "5ac3ad7f5542995ef918c1de",
+   "idx": 623,
+   "repeat": 1
+  },
+  {
+   "t": 206.525,
+   "bench": "hotpotqa",
+   "case_id": "5a7790ed5542992a6e59defb",
+   "idx": 624,
+   "repeat": 0
+  },
+  {
+   "t": 206.615,
+   "bench": "bcb",
+   "case_id": "BigCodeBench/650",
+   "idx": 625,
+   "repeat": 1
+  },
+  {
+   "t": 206.628,
+   "bench": "tp",
+   "case_id": "166",
+   "idx": 626,
+   "repeat": 1
+  },
+  {
+   "t": 206.74,
+   "bench": "bcb",
+   "case_id": "BigCodeBench/902",
+   "idx": 627,
+   "repeat": 1
+  },
+  {
+   "t": 206.808,
+   "bench": "hotpotqa",
+   "case_id": "5ab3dbd8554299233954ffd6",
+   "idx": 628,
+   "repeat": 1
+  },
+  {
+   "t": 206.91,
+   "bench": "bcp",
+   "case_id": "713",
+   "idx": 629,
+   "repeat": 0
+  },
+  {
+   "t": 207.249,
+   "bench": "foqa",
+   "case_id": "a0dba38be648f0ef",
+   "idx": 630,
+   "repeat": 0
+  },
+  {
+   "t": 207.591,
+   "bench": "hotpotqa",
+   "case_id": "5aba549f554299232ef4a290",
+   "idx": 631,
+   "repeat": 0
+  },
+  {
+   "t": 207.684,
+   "bench": "hotpotqa",
+   "case_id": "5ac17c865542994ab5c67d6a",
+   "idx": 632,
+   "repeat": 0
+  },
+  {
+   "t": 207.71,
+   "bench": "humaneval_pro",
+   "case_id": "89",
+   "idx": 633,
+   "repeat": 1
+  },
+  {
+   "t": 208.084,
+   "bench": "bcb",
+   "case_id": "BigCodeBench/555",
+   "idx": 634,
+   "repeat": 0
+  },
+  {
+   "t": 208.167,
+   "bench": "foqa",
+   "case_id": "b7ae075feb08c948",
+   "idx": 635,
+   "repeat": 1
+  },
+  {
+   "t": 208.262,
+   "bench": "foqa",
+   "case_id": "bb5b7ff52cf4567b",
+   "idx": 636,
+   "repeat": 0
+  },
+  {
+   "t": 208.666,
+   "bench": "foqa",
+   "case_id": "7c6edfe35e844a5d",
+   "idx": 637,
+   "repeat": 0
+  },
+  {
+   "t": 208.721,
+   "bench": "foqa",
+   "case_id": "6c76196b5b7f6646",
+   "idx": 638,
+   "repeat": 0
+  },
+  {
+   "t": 209.169,
+   "bench": "hotpotqa",
+   "case_id": "5a78d9c455429970f5fffda7",
+   "idx": 639,
+   "repeat": 1
+  },
+  {
+   "t": 209.547,
+   "bench": "humaneval_pro",
+   "case_id": "83",
+   "idx": 640,
+   "repeat": 1
+  },
+  {
+   "t": 209.61,
+   "bench": "bcb",
+   "case_id": "BigCodeBench/179",
+   "idx": 641,
+   "repeat": 0
+  },
+  {
+   "t": 209.711,
+   "bench": "hotpotqa",
+   "case_id": "5abd0077554299700f9d7954",
+   "idx": 642,
+   "repeat": 0
+  },
+  {
+   "t": 210.113,
+   "bench": "tp",
+   "case_id": "23",
+   "idx": 643,
+   "repeat": 1
+  },
+  {
+   "t": 210.258,
+   "bench": "bcb",
+   "case_id": "BigCodeBench/1013",
+   "idx": 644,
+   "repeat": 0
+  },
+  {
+   "t": 210.684,
+   "bench": "humaneval_pro",
+   "case_id": "80",
+   "idx": 645,
+   "repeat": 0
+  },
+  {
+   "t": 210.721,
+   "bench": "foqa",
+   "case_id": "a46a16ef82d421f7",
+   "idx": 646,
+   "repeat": 0
+  },
+  {
+   "t": 211.08,
+   "bench": "tp",
+   "case_id": "116",
+   "idx": 647,
+   "repeat": 1
+  },
+  {
+   "t": 211.393,
+   "bench": "tp",
+   "case_id": "119",
+   "idx": 648,
+   "repeat": 1
+  },
+  {
+   "t": 211.749,
+   "bench": "hotpotqa",
+   "case_id": "5a76d15e55429966f1a36bfa",
+   "idx": 649,
+   "repeat": 0
+  },
+  {
+   "t": 211.851,
+   "bench": "bcb",
+   "case_id": "BigCodeBench/632",
+   "idx": 650,
+   "repeat": 0
+  },
+  {
+   "t": 211.891,
+   "bench": "humaneval_pro",
+   "case_id": "38",
+   "idx": 651,
+   "repeat": 0
+  },
+  {
+   "t": 211.948,
+   "bench": "hotpotqa",
+   "case_id": "5a7cff5755429907fabef09d",
+   "idx": 652,
+   "repeat": 1
+  },
+  {
+   "t": 212.239,
+   "bench": "tp",
+   "case_id": "9",
+   "idx": 653,
+   "repeat": 0
+  },
+  {
+   "t": 212.823,
+   "bench": "tp",
+   "case_id": "98",
+   "idx": 654,
+   "repeat": 1
+  },
+  {
+   "t": 213.303,
+   "bench": "bcb",
+   "case_id": "BigCodeBench/1033",
+   "idx": 655,
+   "repeat": 0
+  },
+  {
+   "t": 213.305,
+   "bench": "tp",
+   "case_id": "11",
+   "idx": 656,
+   "repeat": 0
+  },
+  {
+   "t": 213.39,
+   "bench": "humaneval_pro",
+   "case_id": "84",
+   "idx": 657,
+   "repeat": 0
+  },
+  {
+   "t": 213.728,
+   "bench": "hotpotqa",
+   "case_id": "5a7312675542994cef4bc43d",
+   "idx": 658,
+   "repeat": 0
+  },
+  {
+   "t": 213.772,
+   "bench": "humaneval_pro",
+   "case_id": "103",
+   "idx": 659,
+   "repeat": 0
+  },
+  {
+   "t": 214.187,
+   "bench": "bcb",
+   "case_id": "BigCodeBench/720",
+   "idx": 660,
+   "repeat": 0
+  },
+  {
+   "t": 214.531,
+   "bench": "bcp",
+   "case_id": "282",
+   "idx": 661,
+   "repeat": 0
+  },
+  {
+   "t": 215.116,
+   "bench": "bcp",
+   "case_id": "425",
+   "idx": 662,
+   "repeat": 1
+  },
+  {
+   "t": 215.733,
+   "bench": "tp",
+   "case_id": "51",
+   "idx": 663,
+   "repeat": 0
+  },
+  {
+   "t": 215.756,
+   "bench": "bcp",
+   "case_id": "549",
+   "idx": 664,
+   "repeat": 0
+  },
+  {
+   "t": 215.81,
+   "bench": "bcp",
+   "case_id": "275",
+   "idx": 665,
+   "repeat": 0
+  },
+  {
+   "t": 216.017,
+   "bench": "bcb",
+   "case_id": "BigCodeBench/705",
+   "idx": 666,
+   "repeat": 1
+  },
+  {
+   "t": 216.337,
+   "bench": "tp",
+   "case_id": "142",
+   "idx": 667,
+   "repeat": 0
+  },
+  {
+   "t": 216.452,
+   "bench": "humaneval_pro",
+   "case_id": "5",
+   "idx": 668,
+   "repeat": 1
+  },
+  {
+   "t": 216.615,
+   "bench": "bcp",
+   "case_id": "833",
+   "idx": 669,
+   "repeat": 0
+  },
+  {
+   "t": 216.666,
+   "bench": "bcb",
+   "case_id": "BigCodeBench/879",
+   "idx": 670,
+   "repeat": 0
+  },
+  {
+   "t": 217.747,
+   "bench": "foqa",
+   "case_id": "67eb3965cdd4f93f",
+   "idx": 671,
+   "repeat": 0
+  },
+  {
+   "t": 218.202,
+   "bench": "tp",
+   "case_id": "80",
+   "idx": 672,
+   "repeat": 1
+  },
+  {
+   "t": 218.383,
+   "bench": "tp",
+   "case_id": "166",
+   "idx": 673,
+   "repeat": 0
+  },
+  {
+   "t": 218.532,
+   "bench": "hotpotqa",
+   "case_id": "5ab3dbd8554299233954ffd6",
+   "idx": 674,
+   "repeat": 0
+  },
+  {
+   "t": 218.63,
+   "bench": "bcb",
+   "case_id": "BigCodeBench/1082",
+   "idx": 675,
+   "repeat": 0
+  },
+  {
+   "t": 218.927,
+   "bench": "bcb",
+   "case_id": "BigCodeBench/1013",
+   "idx": 676,
+   "repeat": 1
+  },
+  {
+   "t": 218.953,
+   "bench": "foqa",
+   "case_id": "53baafef8ee1d7ff",
+   "idx": 677,
+   "repeat": 0
+  },
+  {
+   "t": 218.962,
+   "bench": "hotpotqa",
+   "case_id": "5a7ae2f2554299042af8f6aa",
+   "idx": 678,
+   "repeat": 1
+  },
+  {
+   "t": 219.945,
+   "bench": "humaneval_pro",
+   "case_id": "22",
+   "idx": 679,
+   "repeat": 1
+  },
+  {
+   "t": 220.273,
+   "bench": "bcb",
+   "case_id": "BigCodeBench/42",
+   "idx": 680,
+   "repeat": 0
+  },
+  {
+   "t": 220.367,
+   "bench": "bcb",
+   "case_id": "BigCodeBench/71",
+   "idx": 681,
+   "repeat": 0
+  },
+  {
+   "t": 220.753,
+   "bench": "bcb",
+   "case_id": "BigCodeBench/824",
+   "idx": 682,
+   "repeat": 0
+  },
+  {
+   "t": 220.883,
+   "bench": "hotpotqa",
+   "case_id": "5adcf2b55542992c1e3a24cd",
+   "idx": 683,
+   "repeat": 1
+  },
+  {
+   "t": 221.335,
+   "bench": "bcb",
+   "case_id": "BigCodeBench/409",
+   "idx": 684,
+   "repeat": 1
+  },
+  {
+   "t": 221.467,
+   "bench": "tp",
+   "case_id": "89",
+   "idx": 685,
+   "repeat": 1
+  },
+  {
+   "t": 221.795,
+   "bench": "bcp",
+   "case_id": "242",
+   "idx": 686,
+   "repeat": 0
+  },
+  {
+   "t": 221.812,
+   "bench": "tp",
+   "case_id": "131",
+   "idx": 687,
+   "repeat": 1
+  },
+  {
+   "t": 222.466,
+   "bench": "humaneval_pro",
+   "case_id": "62",
+   "idx": 688,
+   "repeat": 1
+  },
+  {
+   "t": 223.502,
+   "bench": "bcb",
+   "case_id": "BigCodeBench/902",
+   "idx": 689,
+   "repeat": 0
+  },
+  {
+   "t": 223.975,
+   "bench": "humaneval_pro",
+   "case_id": "72",
+   "idx": 690,
+   "repeat": 0
+  },
+  {
+   "t": 224.379,
+   "bench": "bcp",
+   "case_id": "715",
+   "idx": 691,
+   "repeat": 1
+  },
+  {
+   "t": 224.951,
+   "bench": "tp",
+   "case_id": "71",
+   "idx": 692,
+   "repeat": 0
+  },
+  {
+   "t": 225.358,
+   "bench": "tp",
+   "case_id": "59",
+   "idx": 693,
+   "repeat": 0
+  },
+  {
+   "t": 225.559,
+   "bench": "foqa",
+   "case_id": "7d96e121dc56676d",
+   "idx": 694,
+   "repeat": 1
+  },
+  {
+   "t": 226.129,
+   "bench": "tp",
+   "case_id": "125",
+   "idx": 695,
+   "repeat": 1
+  },
+  {
+   "t": 226.219,
+   "bench": "tp",
+   "case_id": "15",
+   "idx": 696,
+   "repeat": 0
+  },
+  {
+   "t": 226.416,
+   "bench": "tp",
+   "case_id": "45",
+   "idx": 697,
+   "repeat": 0
+  },
+  {
+   "t": 226.87,
+   "bench": "bcp",
+   "case_id": "1240",
+   "idx": 698,
+   "repeat": 0
+  },
+  {
+   "t": 227.057,
+   "bench": "humaneval_pro",
+   "case_id": "2",
+   "idx": 699,
+   "repeat": 0
+  },
+  {
+   "t": 227.504,
+   "bench": "bcp",
+   "case_id": "414",
+   "idx": 700,
+   "repeat": 0
+  },
+  {
+   "t": 227.611,
+   "bench": "bcp",
+   "case_id": "1213",
+   "idx": 701,
+   "repeat": 0
+  },
+  {
+   "t": 227.679,
+   "bench": "bcp",
+   "case_id": "720",
+   "idx": 702,
+   "repeat": 0
+  },
+  {
+   "t": 227.821,
+   "bench": "tp",
+   "case_id": "87",
+   "idx": 703,
+   "repeat": 0
+  },
+  {
+   "t": 228.114,
+   "bench": "humaneval_pro",
+   "case_id": "48",
+   "idx": 704,
+   "repeat": 0
+  },
+  {
+   "t": 228.309,
+   "bench": "foqa",
+   "case_id": "90d445f356ef0d2d",
+   "idx": 705,
+   "repeat": 0
+  },
+  {
+   "t": 229.627,
+   "bench": "tp",
+   "case_id": "50",
+   "idx": 706,
+   "repeat": 1
+  },
+  {
+   "t": 230.122,
+   "bench": "foqa",
+   "case_id": "a7fe86980b21b34f",
+   "idx": 707,
+   "repeat": 0
+  },
+  {
+   "t": 230.422,
+   "bench": "tp",
+   "case_id": "13",
+   "idx": 708,
+   "repeat": 1
+  },
+  {
+   "t": 230.758,
+   "bench": "tp",
+   "case_id": "48",
+   "idx": 709,
+   "repeat": 1
+  },
+  {
+   "t": 230.807,
+   "bench": "humaneval_pro",
+   "case_id": "112",
+   "idx": 710,
+   "repeat": 0
+  },
+  {
+   "t": 231.183,
+   "bench": "foqa",
+   "case_id": "d648ac0aeada9c7f",
+   "idx": 711,
+   "repeat": 0
+  },
+  {
+   "t": 231.325,
+   "bench": "bcb",
+   "case_id": "BigCodeBench/953",
+   "idx": 712,
+   "repeat": 0
+  },
+  {
+   "t": 231.608,
+   "bench": "tp",
+   "case_id": "42",
+   "idx": 713,
+   "repeat": 0
+  },
+  {
+   "t": 231.708,
+   "bench": "tp",
+   "case_id": "70",
+   "idx": 714,
+   "repeat": 0
+  },
+  {
+   "t": 231.839,
+   "bench": "bcb",
+   "case_id": "BigCodeBench/217",
+   "idx": 715,
+   "repeat": 0
+  },
+  {
+   "t": 232.124,
+   "bench": "bcb",
+   "case_id": "BigCodeBench/946",
+   "idx": 716,
+   "repeat": 0
+  },
+  {
+   "t": 232.268,
+   "bench": "tp",
+   "case_id": "93",
+   "idx": 717,
+   "repeat": 0
+  },
+  {
+   "t": 232.493,
+   "bench": "hotpotqa",
+   "case_id": "5ae7e8f55542994a481bbe06",
+   "idx": 718,
+   "repeat": 0
+  },
+  {
+   "t": 232.828,
+   "bench": "humaneval_pro",
+   "case_id": "96",
+   "idx": 719,
+   "repeat": 0
+  },
+  {
+   "t": 233.44,
+   "bench": "foqa",
+   "case_id": "2120afba8009bad3",
+   "idx": 720,
+   "repeat": 0
+  },
+  {
+   "t": 233.593,
+   "bench": "tp",
+   "case_id": "136",
+   "idx": 721,
+   "repeat": 0
+  },
+  {
+   "t": 234.17,
+   "bench": "foqa",
+   "case_id": "2c472f015b5e38fd",
+   "idx": 722,
+   "repeat": 0
+  },
+  {
+   "t": 234.209,
+   "bench": "foqa",
+   "case_id": "66d8b25fb1cc7141",
+   "idx": 723,
+   "repeat": 0
+  },
+  {
+   "t": 234.648,
+   "bench": "hotpotqa",
+   "case_id": "5ae7e8f55542994a481bbe06",
+   "idx": 724,
+   "repeat": 1
+  },
+  {
+   "t": 234.951,
+   "bench": "humaneval_pro",
+   "case_id": "111",
+   "idx": 725,
+   "repeat": 1
+  },
+  {
+   "t": 235.767,
+   "bench": "tp",
+   "case_id": "161",
+   "idx": 726,
+   "repeat": 1
+  },
+  {
+   "t": 235.86,
+   "bench": "bcp",
+   "case_id": "69",
+   "idx": 727,
+   "repeat": 0
+  },
+  {
+   "t": 236.226,
+   "bench": "humaneval_pro",
+   "case_id": "129",
+   "idx": 728,
+   "repeat": 1
+  },
+  {
+   "t": 236.398,
+   "bench": "hotpotqa",
+   "case_id": "5abb729b5542993f40c73af4",
+   "idx": 729,
+   "repeat": 0
+  },
+  {
+   "t": 236.816,
+   "bench": "bcp",
+   "case_id": "951",
+   "idx": 730,
+   "repeat": 1
+  },
+  {
+   "t": 237.396,
+   "bench": "hotpotqa",
+   "case_id": "5a78d9c455429970f5fffda7",
+   "idx": 731,
+   "repeat": 0
+  },
+  {
+   "t": 237.466,
+   "bench": "bcb",
+   "case_id": "BigCodeBench/626",
+   "idx": 732,
+   "repeat": 1
+  },
+  {
+   "t": 238.278,
+   "bench": "foqa",
+   "case_id": "486e7defa1fa1ca0",
+   "idx": 733,
+   "repeat": 0
+  },
+  {
+   "t": 238.508,
+   "bench": "tp",
+   "case_id": "57",
+   "idx": 734,
+   "repeat": 0
+  },
+  {
+   "t": 239.048,
+   "bench": "tp",
+   "case_id": "150",
+   "idx": 735,
+   "repeat": 0
+  },
+  {
+   "t": 239.087,
+   "bench": "hotpotqa",
+   "case_id": "5a75404a55429916b01642be",
+   "idx": 736,
+   "repeat": 0
+  },
+  {
+   "t": 239.609,
+   "bench": "hotpotqa",
+   "case_id": "48",
+   "idx": 737,
+   "repeat": 0
+  },
+  {
+   "t": 239.674,
+   "bench": "bcb",
+   "case_id": "BigCodeBench/680",
+   "idx": 738,
+   "repeat": 0
+  },
+  {
+   "t": 239.905,
+   "bench": "humaneval_pro",
+   "case_id": "122",
+   "idx": 739,
+   "repeat": 0
+  },
+  {
+   "t": 240.211,
+   "bench": "tp",
+   "case_id": "37",
+   "idx": 740,
+   "repeat": 1
+  },
+  {
+   "t": 241.323,
+   "bench": "bcb",
+   "case_id": "BigCodeBench/1082",
+   "idx": 741,
+   "repeat": 1
+  },
+  {
+   "t": 243.047,
+   "bench": "humaneval_pro",
+   "case_id": "129",
+   "idx": 742,
+   "repeat": 0
+  },
+  {
+   "t": 243.454,
+   "bench": "tp",
+   "case_id": "143",
+   "idx": 743,
+   "repeat": 0
+  },
+  {
+   "t": 243.467,
+   "bench": "bcp",
+   "case_id": "231",
+   "idx": 744,
+   "repeat": 0
+  },
+  {
+   "t": 243.625,
+   "bench": "humaneval_pro",
+   "case_id": "120",
+   "idx": 745,
+   "repeat": 0
+  },
+  {
+   "t": 243.833,
+   "bench": "humaneval_pro",
+   "case_id": "116",
+   "idx": 746,
+   "repeat": 0
+  },
+  {
+   "t": 244.071,
+   "bench": "tp",
+   "case_id": "28",
+   "idx": 747,
+   "repeat": 0
+  },
+  {
+   "t": 244.438,
+   "bench": "humaneval_pro",
+   "case_id": "126",
+   "idx": 748,
+   "repeat": 0
+  },
+  {
+   "t": 244.703,
+   "bench": "tp",
+   "case_id": "28",
+   "idx": 749,
+   "repeat": 1
+  },
+  {
+   "t": 244.884,
+   "bench": "bcb",
+   "case_id": "BigCodeBench/304",
+   "idx": 750,
+   "repeat": 0
+  },
+  {
+   "t": 244.956,
+   "bench": "foqa",
+   "case_id": "2209fedf425b575d",
+   "idx": 751,
+   "repeat": 1
+  },
+  {
+   "t": 245.208,
+   "bench": "bcp",
+   "case_id": "772",
+   "idx": 752,
+   "repeat": 0
+  },
+  {
+   "t": 245.674,
+   "bench": "bcp",
+   "case_id": "948",
+   "idx": 753,
+   "repeat": 0
+  },
+  {
+   "t": 245.721,
+   "bench": "bcb",
+   "case_id": "BigCodeBench/958",
+   "idx": 754,
+   "repeat": 1
+  },
+  {
+   "t": 245.797,
+   "bench": "foqa",
+   "case_id": "588652099ffb39c9",
+   "idx": 755,
+   "repeat": 1
+  },
+  {
+   "t": 246.033,
+   "bench": "bcb",
+   "case_id": "BigCodeBench/33",
+   "idx": 756,
+   "repeat": 1
+  },
+  {
+   "t": 246.707,
+   "bench": "tp",
+   "case_id": "26",
+   "idx": 757,
+   "repeat": 0
+  },
+  {
+   "t": 248.148,
+   "bench": "hotpotqa",
+   "case_id": "5abd420f55429933744ab75c",
+   "idx": 758,
+   "repeat": 0
+  },
+  {
+   "t": 248.606,
+   "bench": "foqa",
+   "case_id": "05f748584fe70a6b",
+   "idx": 759,
+   "repeat": 1
+  },
+  {
+   "t": 248.803,
+   "bench": "humaneval_pro",
+   "case_id": "83",
+   "idx": 760,
+   "repeat": 0
+  },
+  {
+   "t": 249.099,
+   "bench": "humaneval_pro",
+   "case_id": "28",
+   "idx": 761,
+   "repeat": 0
+  },
+  {
+   "t": 249.203,
+   "bench": "hotpotqa",
+   "case_id": "5a83d7535542993344746093",
+   "idx": 762,
+   "repeat": 0
+  },
+  {
+   "t": 249.684,
+   "bench": "bcp",
+   "case_id": "1148",
+   "idx": 763,
+   "repeat": 1
+  },
+  {
+   "t": 249.755,
+   "bench": "foqa",
+   "case_id": "a0145adeb52b3061",
+   "idx": 764,
+   "repeat": 0
+  },
+  {
+   "t": 250.07,
+   "bench": "humaneval_pro",
+   "case_id": "136",
+   "idx": 765,
+   "repeat": 1
+  },
+  {
+   "t": 250.269,
+   "bench": "foqa",
+   "case_id": "b7ae075feb08c948",
+   "idx": 766,
+   "repeat": 0
+  },
+  {
+   "t": 251.097,
+   "bench": "foqa",
+   "case_id": "832e7529292aa805",
+   "idx": 767,
+   "repeat": 0
+  },
+  {
+   "t": 251.121,
+   "bench": "tp",
+   "case_id": "135",
+   "idx": 768,
+   "repeat": 0
+  },
+  {
+   "t": 251.267,
+   "bench": "bcp",
+   "case_id": "1026",
+   "idx": 769,
+   "repeat": 0
+  },
+  {
+   "t": 252.536,
+   "bench": "tp",
+   "case_id": "64",
+   "idx": 770,
+   "repeat": 0
+  },
+  {
+   "t": 252.654,
+   "bench": "humaneval_pro",
+   "case_id": "77",
+   "idx": 771,
+   "repeat": 1
+  },
+  {
+   "t": 252.845,
+   "bench": "humaneval_pro",
+   "case_id": "142",
+   "idx": 772,
+   "repeat": 0
+  },
+  {
+   "t": 253.167,
+   "bench": "humaneval_pro",
+   "case_id": "0",
+   "idx": 773,
+   "repeat": 0
+  },
+  {
+   "t": 253.616,
+   "bench": "humaneval_pro",
+   "case_id": "59",
+   "idx": 774,
+   "repeat": 1
+  },
+  {
+   "t": 253.718,
+   "bench": "hotpotqa",
+   "case_id": "5abd0077554299700f9d7954",
+   "idx": 775,
+   "repeat": 1
+  },
+  {
+   "t": 253.789,
+   "bench": "bcp",
+   "case_id": "1248",
+   "idx": 776,
+   "repeat": 0
+  },
+  {
+   "t": 253.794,
+   "bench": "foqa",
+   "case_id": "a7fe86980b21b34f",
+   "idx": 777,
+   "repeat": 1
+  },
+  {
+   "t": 254.361,
+   "bench": "tp",
+   "case_id": "51",
+   "idx": 778,
+   "repeat": 1
+  },
+  {
+   "t": 254.866,
+   "bench": "tp",
+   "case_id": "82",
+   "idx": 779,
+   "repeat": 1
+  },
+  {
+   "t": 255.919,
+   "bench": "tp",
+   "case_id": "113",
+   "idx": 780,
+   "repeat": 1
+  },
+  {
+   "t": 256.578,
+   "bench": "tp",
+   "case_id": "89",
+   "idx": 781,
+   "repeat": 0
+  },
+  {
+   "t": 257.151,
+   "bench": "bcb",
+   "case_id": "BigCodeBench/224",
+   "idx": 782,
+   "repeat": 0
+  },
+  {
+   "t": 257.515,
+   "bench": "foqa",
+   "case_id": "8dd202edb48d9e6d",
+   "idx": 783,
+   "repeat": 1
+  },
+  {
+   "t": 257.819,
+   "bench": "bcp",
+   "case_id": "428",
+   "idx": 784,
+   "repeat": 0
+  },
+  {
+   "t": 257.869,
+   "bench": "hotpotqa",
+   "case_id": "5a86edcc55429960ec39b6da",
+   "idx": 785,
+   "repeat": 0
+  },
+  {
+   "t": 257.928,
+   "bench": "bcp",
+   "case_id": "771",
+   "idx": 786,
+   "repeat": 0
+  },
+  {
+   "t": 258.813,
+   "bench": "hotpotqa",
+   "case_id": "5ae69fa755429908198fa66c",
+   "idx": 787,
+   "repeat": 0
+  },
+  {
+   "t": 259.054,
+   "bench": "tp",
+   "case_id": "129",
+   "idx": 788,
+   "repeat": 0
+  },
+  {
+   "t": 259.13,
+   "bench": "bcp",
+   "case_id": "1073",
+   "idx": 789,
+   "repeat": 0
+  },
+  {
+   "t": 259.71,
+   "bench": "bcb",
+   "case_id": "BigCodeBench/298",
+   "idx": 790,
+   "repeat": 0
+  },
+  {
+   "t": 259.797,
+   "bench": "bcp",
+   "case_id": "761",
+   "idx": 791,
+   "repeat": 0
+  },
+  {
+   "t": 259.92,
+   "bench": "tp",
+   "case_id": "119",
+   "idx": 792,
+   "repeat": 0
+  },
+  {
+   "t": 260.416,
+   "bench": "hotpotqa",
+   "case_id": "5a7e08b55542997cc2c474fe",
+   "idx": 793,
+   "repeat": 0
+  },
+  {
+   "t": 260.459,
+   "bench": "bcb",
+   "case_id": "BigCodeBench/168",
+   "idx": 794,
+   "repeat": 1
+  },
+  {
+   "t": 260.99,
+   "bench": "humaneval_pro",
+   "case_id": "33",
+   "idx": 795,
+   "repeat": 0
+  },
+  {
+   "t": 261.055,
+   "bench": "foqa",
+   "case_id": "50fa232e3f44887a",
+   "idx": 796,
+   "repeat": 0
+  },
+  {
+   "t": 261.206,
+   "bench": "bcp",
+   "case_id": "436",
+   "idx": 797,
+   "repeat": 1
+  },
+  {
+   "t": 261.707,
+   "bench": "foqa",
+   "case_id": "1fb9003757829127",
+   "idx": 798,
+   "repeat": 0
+  },
+  {
+   "t": 261.725,
+   "bench": "bcb",
+   "case_id": "BigCodeBench/1059",
+   "idx": 799,
+   "repeat": 0
+  },
+  {
+   "t": 262.169,
+   "bench": "humaneval_pro",
+   "case_id": "114",
+   "idx": 800,
+   "repeat": 1
+  },
+  {
+   "t": 263.169,
+   "bench": "tp",
+   "case_id": "47",
+   "idx": 801,
+   "repeat": 0
+  },
+  {
+   "t": 263.846,
+   "bench": "bcb",
+   "case_id": "BigCodeBench/473",
+   "idx": 802,
+   "repeat": 1
+  },
+  {
+   "t": 263.88,
+   "bench": "bcp",
+   "case_id": "255",
+   "idx": 803,
+   "repeat": 0
+  },
+  {
+   "t": 265.139,
+   "bench": "tp",
+   "case_id": "104",
+   "idx": 804,
+   "repeat": 1
+  },
+  {
+   "t": 265.241,
+   "bench": "bcb",
+   "case_id": "BigCodeBench/428",
+   "idx": 805,
+   "repeat": 0
+  },
+  {
+   "t": 265.576,
+   "bench": "humaneval_pro",
+   "case_id": "6",
+   "idx": 806,
+   "repeat": 1
+  },
+  {
+   "t": 265.654,
+   "bench": "humaneval_pro",
+   "case_id": "124",
+   "idx": 807,
+   "repeat": 1
+  },
+  {
+   "t": 265.673,
+   "bench": "foqa",
+   "case_id": "4ca77c9fca665fdd",
+   "idx": 808,
+   "repeat": 0
+  },
+  {
+   "t": 265.811,
+   "bench": "tp",
+   "case_id": "18",
+   "idx": 809,
+   "repeat": 0
+  },
+  {
+   "t": 266.919,
+   "bench": "foqa",
+   "case_id": "a0145adeb52b3061",
+   "idx": 810,
+   "repeat": 1
+  },
+  {
+   "t": 267.41,
+   "bench": "bcp",
+   "case_id": "719",
+   "idx": 811,
+   "repeat": 0
+  },
+  {
+   "t": 267.441,
+   "bench": "bcb",
+   "case_id": "BigCodeBench/313",
+   "idx": 812,
+   "repeat": 0
+  },
+  {
+   "t": 267.873,
+   "bench": "humaneval_pro",
+   "case_id": "1",
+   "idx": 813,
+   "repeat": 0
+  },
+  {
+   "t": 267.979,
+   "bench": "foqa",
+   "case_id": "a150e91a45b9f971",
+   "idx": 814,
+   "repeat": 0
+  },
+  {
+   "t": 268.936,
+   "bench": "bcb",
+   "case_id": "BigCodeBench/645",
+   "idx": 815,
+   "repeat": 0
+  },
+  {
+   "t": 269.087,
+   "bench": "bcb",
+   "case_id": "BigCodeBench/367",
+   "idx": 816,
+   "repeat": 0
+  },
+  {
+   "t": 269.154,
+   "bench": "bcp",
+   "case_id": "1192",
+   "idx": 817,
+   "repeat": 0
+  },
+  {
+   "t": 269.575,
+   "bench": "bcb",
+   "case_id": "BigCodeBench/1073",
+   "idx": 818,
+   "repeat": 1
+  },
+  {
+   "t": 270.208,
+   "bench": "humaneval_pro",
+   "case_id": "87",
+   "idx": 819,
+   "repeat": 0
+  },
+  {
+   "t": 270.502,
+   "bench": "hotpotqa",
+   "case_id": "5ab692b5554299710c8d1ed6",
+   "idx": 820,
+   "repeat": 0
+  },
+  {
+   "t": 271.014,
+   "bench": "humaneval_pro",
+   "case_id": "133",
+   "idx": 821,
+   "repeat": 1
+  },
+  {
+   "t": 271.151,
+   "bench": "tp",
+   "case_id": "69",
+   "idx": 822,
+   "repeat": 0
+  },
+  {
+   "t": 271.866,
+   "bench": "hotpotqa",
+   "case_id": "5ae3f33e5542991a06ce9a3d",
+   "idx": 823,
+   "repeat": 0
+  },
+  {
+   "t": 272.445,
+   "bench": "hotpotqa",
+   "case_id": "5ae5c72a554299546bf82f57",
+   "idx": 824,
+   "repeat": 1
+  },
+  {
+   "t": 272.811,
+   "bench": "bcp",
+   "case_id": "105",
+   "idx": 825,
+   "repeat": 0
+  },
+  {
+   "t": 273.418,
+   "bench": "humaneval_pro",
+   "case_id": "64",
+   "idx": 826,
+   "repeat": 0
+  },
+  {
+   "t": 273.635,
+   "bench": "tp",
+   "case_id": "116",
+   "idx": 827,
+   "repeat": 0
+  },
+  {
+   "t": 273.748,
+   "bench": "hotpotqa",
+   "case_id": "5ae791cf55429952e35ea978",
+   "idx": 828,
+   "repeat": 1
+  },
+  {
+   "t": 273.966,
+   "bench": "humaneval_pro",
+   "case_id": "52",
+   "idx": 829,
+   "repeat": 0
+  },
+  {
+   "t": 274.99,
+   "bench": "tp",
+   "case_id": "140",
+   "idx": 830,
+   "repeat": 0
+  },
+  {
+   "t": 275.189,
+   "bench": "bcb",
+   "case_id": "BigCodeBench/690",
+   "idx": 831,
+   "repeat": 0
+  },
+  {
+   "t": 275.446,
+   "bench": "bcb",
+   "case_id": "BigCodeBench/1002",
+   "idx": 832,
+   "repeat": 0
+  },
+  {
+   "t": 275.818,
+   "bench": "foqa",
+   "case_id": "c4c57d0e2a79f7fc",
+   "idx": 833,
+   "repeat": 0
+  },
+  {
+   "t": 275.84,
+   "bench": "hotpotqa",
+   "case_id": "5add39ca5542992ae4cec4fb",
+   "idx": 834,
+   "repeat": 0
+  },
+  {
+   "t": 276.032,
+   "bench": "bcb",
+   "case_id": "BigCodeBench/650",
+   "idx": 835,
+   "repeat": 0
+  },
+  {
+   "t": 276.619,
+   "bench": "hotpotqa",
+   "case_id": "5a7914e155429974737f7973",
+   "idx": 836,
+   "repeat": 0
+  },
+  {
+   "t": 277.086,
+   "bench": "bcp",
+   "case_id": "83",
+   "idx": 837,
+   "repeat": 0
+  },
+  {
+   "t": 277.15,
+   "bench": "hotpotqa",
+   "case_id": "5a8986fd55429938390d4046",
+   "idx": 838,
+   "repeat": 0
+  },
+  {
+   "t": 277.505,
+   "bench": "foqa",
+   "case_id": "f2d45721574984ef",
+   "idx": 839,
+   "repeat": 0
+  },
+  {
+   "t": 277.721,
+   "bench": "tp",
+   "case_id": "44",
+   "idx": 840,
+   "repeat": 0
+  },
+  {
+   "t": 277.894,
+   "bench": "hotpotqa",
+   "case_id": "5ae5c72a554299546bf82f57",
+   "idx": 841,
+   "repeat": 0
+  },
+  {
+   "t": 278.273,
+   "bench": "tp",
+   "case_id": "114",
+   "idx": 842,
+   "repeat": 1
+  },
+  {
+   "t": 278.904,
+   "bench": "foqa",
+   "case_id": "542983d2cb1630e0",
+   "idx": 843,
+   "repeat": 1
+  },
+  {
+   "t": 278.983,
+   "bench": "hotpotqa",
+   "case_id": "5ae14def55429901ffe4ae4a",
+   "idx": 844,
+   "repeat": 0
+  },
+  {
+   "t": 279.356,
+   "bench": "tp",
+   "case_id": "106",
+   "idx": 845,
+   "repeat": 0
+  },
+  {
+   "t": 279.407,
+   "bench": "humaneval_pro",
+   "case_id": "103",
+   "idx": 846,
+   "repeat": 1
+  },
+  {
+   "t": 279.607,
+   "bench": "tp",
+   "case_id": "83",
+   "idx": 847,
+   "repeat": 0
+  },
+  {
+   "t": 279.838,
+   "bench": "bcp",
+   "case_id": "664",
+   "idx": 848,
+   "repeat": 0
+  },
+  {
+   "t": 280.071,
+   "bench": "tp",
+   "case_id": "159",
+   "idx": 849,
+   "repeat": 0
+  },
+  {
+   "t": 280.336,
+   "bench": "humaneval_pro",
+   "case_id": "53",
+   "idx": 850,
+   "repeat": 0
+  },
+  {
+   "t": 280.645,
+   "bench": "bcb",
+   "case_id": "BigCodeBench/123",
+   "idx": 851,
+   "repeat": 0
+  },
+  {
+   "t": 281.172,
+   "bench": "foqa",
+   "case_id": "fdc1b389c63ca222",
+   "idx": 852,
+   "repeat": 0
+  },
+  {
+   "t": 281.835,
+   "bench": "humaneval_pro",
+   "case_id": "81",
+   "idx": 853,
+   "repeat": 1
+  },
+  {
+   "t": 281.994,
+   "bench": "bcb",
+   "case_id": "BigCodeBench/92",
+   "idx": 854,
+   "repeat": 0
+  },
+  {
+   "t": 282.182,
+   "bench": "bcb",
+   "case_id": "BigCodeBench/481",
+   "idx": 855,
+   "repeat": 1
+  },
+  {
+   "t": 282.413,
+   "bench": "foqa",
+   "case_id": "9543466daff141b6",
+   "idx": 856,
+   "repeat": 0
+  },
+  {
+   "t": 282.478,
+   "bench": "tp",
+   "case_id": "63",
+   "idx": 857,
+   "repeat": 1
+  },
+  {
+   "t": 282.816,
+   "bench": "bcb",
+   "case_id": "BigCodeBench/45",
+   "idx": 858,
+   "repeat": 0
+  },
+  {
+   "t": 283.038,
+   "bench": "foqa",
+   "case_id": "a4fce4467c556229",
+   "idx": 859,
+   "repeat": 1
+  },
+  {
+   "t": 283.506,
+   "bench": "foqa",
+   "case_id": "673d82368b23a8f4",
+   "idx": 860,
+   "repeat": 1
+  },
+  {
+   "t": 284.937,
+   "bench": "bcp",
+   "case_id": "393",
+   "idx": 861,
+   "repeat": 1
+  },
+  {
+   "t": 285.235,
+   "bench": "bcp",
+   "case_id": "512",
+   "idx": 862,
+   "repeat": 0
+  },
+  {
+   "t": 285.461,
+   "bench": "bcb",
+   "case_id": "BigCodeBench/776",
+   "idx": 863,
+   "repeat": 1
+  },
+  {
+   "t": 285.686,
+   "bench": "tp",
+   "case_id": "98",
+   "idx": 864,
+   "repeat": 0
+  },
+  {
+   "t": 285.754,
+   "bench": "humaneval_pro",
+   "case_id": "3",
+   "idx": 865,
+   "repeat": 0
+  },
+  {
+   "t": 285.764,
+   "bench": "bcb",
+   "case_id": "BigCodeBench/762",
+   "idx": 866,
+   "repeat": 1
+  },
+  {
+   "t": 285.793,
+   "bench": "bcp",
+   "case_id": "1117",
+   "idx": 867,
+   "repeat": 0
+  },
+  {
+   "t": 285.994,
+   "bench": "foqa",
+   "case_id": "e0f33fcd235a75e8",
+   "idx": 868,
+   "repeat": 0
+  },
+  {
+   "t": 286.37,
+   "bench": "hotpotqa",
+   "case_id": "5ab91b6c55429934fafe6e5f",
+   "idx": 869,
+   "repeat": 0
+  },
+  {
+   "t": 287.163,
+   "bench": "foqa",
+   "case_id": "f71b3ba07d3af7d6",
+   "idx": 870,
+   "repeat": 0
+  },
+  {
+   "t": 287.575,
+   "bench": "hotpotqa",
+   "case_id": "5a70f39c5542994082a3e429",
+   "idx": 871,
+   "repeat": 0
+  },
+  {
+   "t": 287.889,
+   "bench": "foqa",
+   "case_id": "a6545687ea8228bc",
+   "idx": 872,
+   "repeat": 1
+  },
+  {
+   "t": 288.209,
+   "bench": "bcp",
+   "case_id": "987",
+   "idx": 873,
+   "repeat": 0
+  },
+  {
+   "t": 289.201,
+   "bench": "hotpotqa",
+   "case_id": "5ae35c945542992e3233c3bd",
+   "idx": 874,
+   "repeat": 0
+  },
+  {
+   "t": 289.384,
+   "bench": "tp",
+   "case_id": "135",
+   "idx": 875,
+   "repeat": 1
+  },
+  {
+   "t": 290.215,
+   "bench": "foqa",
+   "case_id": "9fbd3a09aab4c8a1",
+   "idx": 876,
+   "repeat": 1
+  },
+  {
+   "t": 290.415,
+   "bench": "bcp",
+   "case_id": "674",
+   "idx": 877,
+   "repeat": 1
+  },
+  {
+   "t": 291.261,
+   "bench": "foqa",
+   "case_id": "05f748584fe70a6b",
+   "idx": 878,
+   "repeat": 0
+  },
+  {
+   "t": 291.275,
+   "bench": "bcp",
+   "case_id": "1246",
+   "idx": 879,
+   "repeat": 0
+  },
+  {
+   "t": 292.326,
+   "bench": "humaneval_pro",
+   "case_id": "67",
+   "idx": 880,
+   "repeat": 1
+  },
+  {
+   "t": 292.342,
+   "bench": "bcb",
+   "case_id": "BigCodeBench/225",
+   "idx": 881,
+   "repeat": 1
+  },
+  {
+   "t": 292.433,
+   "bench": "humaneval_pro",
+   "case_id": "123",
+   "idx": 882,
+   "repeat": 0
+  },
+  {
+   "t": 293.943,
+   "bench": "hotpotqa",
+   "case_id": "5ae791cf55429952e35ea978",
+   "idx": 883,
+   "repeat": 0
+  },
+  {
+   "t": 294.095,
+   "bench": "tp",
+   "case_id": "150",
+   "idx": 884,
+   "repeat": 1
+  },
+  {
+   "t": 294.922,
+   "bench": "hotpotqa",
+   "case_id": "5a81ed345542995ce29dcc85",
+   "idx": 885,
+   "repeat": 1
+  },
+  {
+   "t": 295.069,
+   "bench": "bcp",
+   "case_id": "335",
+   "idx": 886,
+   "repeat": 1
+  },
+  {
+   "t": 295.865,
+   "bench": "humaneval_pro",
+   "case_id": "117",
+   "idx": 887,
+   "repeat": 0
+  },
+  {
+   "t": 296.541,
+   "bench": "hotpotqa",
+   "case_id": "5add23e45542992ae4cec4a1",
+   "idx": 888,
+   "repeat": 0
+  },
+  {
+   "t": 296.803,
+   "bench": "bcp",
+   "case_id": "468",
+   "idx": 889,
+   "repeat": 0
+  },
+  {
+   "t": 296.985,
+   "bench": "bcb",
+   "case_id": "BigCodeBench/355",
+   "idx": 890,
+   "repeat": 0
+  },
+  {
+   "t": 297.135,
+   "bench": "tp",
+   "case_id": "10",
+   "idx": 891,
+   "repeat": 0
+  },
+  {
+   "t": 297.894,
+   "bench": "bcb",
+   "case_id": "BigCodeBench/609",
+   "idx": 892,
+   "repeat": 0
+  },
+  {
+   "t": 297.919,
+   "bench": "humaneval_pro",
+   "case_id": "26",
+   "idx": 893,
+   "repeat": 1
+  },
+  {
+   "t": 298.112,
+   "bench": "foqa",
+   "case_id": "a46a16ef82d421f7",
+   "idx": 894,
+   "repeat": 1
+  },
+  {
+   "t": 298.315,
+   "bench": "tp",
+   "case_id": "136",
+   "idx": 895,
+   "repeat": 1
+  },
+  {
+   "t": 299.485,
+   "bench": "foqa",
+   "case_id": "093a5d97538b5db3",
+   "idx": 896,
+   "repeat": 1
+  },
+  {
+   "t": 299.665,
+   "bench": "foqa",
+   "case_id": "1917958c16bb6324",
+   "idx": 897,
+   "repeat": 0
+  },
+  {
+   "t": 299.757,
+   "bench": "foqa",
+   "case_id": "2b19d0853e149804",
+   "idx": 898,
+   "repeat": 1
+  },
+  {
+   "t": 299.969,
+   "bench": "tp",
+   "case_id": "74",
+   "idx": 899,
+   "repeat": 0
+  }
+ ]
+}

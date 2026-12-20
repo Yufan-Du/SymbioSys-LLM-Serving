@@ -1,0 +1,23 @@
+{
+ "_doc": "Format of one background-load calibration result (serving/load/calibrate_background.sh writes $SYMBIOSYS_WORK/background/calib/CALIB_<scenario>.json). The 'chosen' values are those used in the paper's serving stack (8x B200): L-medium = L 32 in flight (gateway lat_ratio 2.195), L-heavy = L 64 (3.182), S-busy = S 48 (2.499), M-busy = M 64 (2.416); background prompts ~600 synthetic words, max_tokens 1024, ignore_eos. 'levels' below is an illustrative ramp, not a measurement; re-calibrate on new hardware.",
+ "scenario": "L-medium",
+ "pool": "L",
+ "target_lat_ratio": 2.0,
+ "measured_at": "<UTC timestamp>",
+ "levels": [
+  {"conc": 16, "lat_ratio_mean": null, "lat_ratio_n": 15, "probe_ratio": null, "gw_inflight": 16, "running": 16, "waiting": 0},
+  {"conc": 24, "lat_ratio_mean": null, "lat_ratio_n": 15, "probe_ratio": null, "gw_inflight": 24, "running": 24, "waiting": 0},
+  {"conc": 32, "lat_ratio_mean": 2.195, "lat_ratio_n": 15, "probe_ratio": null, "gw_inflight": 32, "running": 32, "waiting": 0}
+ ],
+ "chosen_conc": 32,
+ "chosen_lat_ratio": 2.195,
+ "generator": {"prompt_words": 600, "max_tokens": 1024},
+ "idle_s_per_tok_gateway": 0.005,
+ "idle_probe_s_per_tok": null,
+ "paper_scenarios": {
+  "L-medium": {"pool": "L", "conc": 32, "lat_ratio": 2.195, "target": 2.0},
+  "L-heavy":  {"pool": "L", "conc": 64, "lat_ratio": 3.182, "target": 3.0},
+  "S-busy":   {"pool": "S", "conc": 48, "lat_ratio": 2.499, "target": 2.0},
+  "M-busy":   {"pool": "M", "conc": 64, "lat_ratio": 2.416, "target": 2.0}
+ }
+}

@@ -1,0 +1,38 @@
+{
+ "template": {
+  "flow_notes": "",
+  "plan": {
+   "prompt": "",
+   "default": false
+  },
+  "generate": {
+   "prompt": "Write a Python solution graded by hidden unit tests. Output ONE self-contained script in one ```python block with exactly the given imports, constants and signature (same names and defaults), plus any imports you need. No tests, prints or input().\n\nFirst write, at the top of the function body, a short comment checklist from the WHOLE task text (the output section is often incomplete): RETURNS (what, order), RAISES (exception, condition), FORMATS. Then implement exactly that checklist.\n\nDetails the hidden tests check:\n\nKeep the code simple and conventional; add no behaviour, sorting or checks the text does not ask for.",
+   "default": 1
+  },
+  "ensemble": {
+   "enabled": false
+  },
+  "review": {
+   "prompt": "",
+   "default": false
+  },
+  "test": {
+   "enabled": false,
+   "default": 0
+  },
+  "fail_resample": {
+   "enabled": false,
+   "default": false
+  }
+ },
+ "experience": "3. If the task builds a plot, a web application endpoint or a timed loop, then still use a single generation with no extra steps. Their outcomes depended on how the specification was read, and extra calls never changed them.\n7. If the task's public example shows an outcome that contradicts its own notes (for example an expected False, or a status code that disagrees with the notes), then keep test_loops=0. Repairing against such examples would push the code away from the hidden tests.",
+ "experience_for_composer": "3. If the task builds a plot, a web application endpoint or a timed loop, then still use a single generation with no extra steps. Their outcomes depended on how the specification was read, and extra calls never changed them.\n7. If the task's public example shows an outcome that contradicts its own notes (for example an expected False, or a status code that disagrees with the notes), then keep test_loops=0. Repairing against such examples would push the code away from the hidden tests.",
+ "experience_tagged": "3. If the task builds a plot, a web application endpoint or a timed loop, then still use a single generation with no extra steps. Their outcomes depended on how the specification was read, and extra calls never changed them. [support: T06, T11, T12, T01]\n7. If the task's public example shows an outcome that contradicts its own notes (for example an expected False, or a status code that disagrees with the notes), then keep test_loops=0. Repairing against such examples would push the code away from the hidden tests. [support: T03, T15]",
+ "parent": "r19",
+ "tag": "r20",
+ "sanitised": {
+  "by": "sanitise_state.py",
+  "n_removed": 19,
+  "source_md5": "6dfeba5e8ee6e60cd4594c2b40ca8abf"
+ }
+}

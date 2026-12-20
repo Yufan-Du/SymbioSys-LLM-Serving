@@ -1,0 +1,682 @@
+{
+ "rows": [
+  {
+   "bench": "bcb",
+   "step": "generate",
+   "tier": "M",
+   "idle_ab": "+1/20 (flips 1, len 0)",
+   "L_heavy": "n 197 kept 170 lost 27 gain 0 (solo 197, length-hits 0) net/20 -2.7",
+   "S_busy": "\u2014",
+   "flag": " DIFF(L-heavy: -2.7 vs idle +1)"
+  },
+  {
+   "bench": "bcb",
+   "step": "generate",
+   "tier": "S",
+   "idle_ab": "+0/20 (flips 0, len 0)",
+   "L_heavy": "n 20 kept 17 lost 3 gain 0 (solo 20, length-hits 0) net/20 -3.0",
+   "S_busy": "\u2014",
+   "flag": " DIFF(L-heavy: -3.0 vs idle +0)"
+  },
+  {
+   "bench": "bcp",
+   "step": "answer",
+   "tier": "M",
+   "idle_ab": "+0/20 (flips 2, len 0)",
+   "L_heavy": "n 2 kept 2 lost 0 gain 0 (solo 1, length-hits 0) net/20 +0.0",
+   "S_busy": "\u2014",
+   "flag": "stable"
+  },
+  {
+   "bench": "bcp",
+   "step": "answer",
+   "tier": "S",
+   "idle_ab": "+0/20 (flips 2, len 4)",
+   "L_heavy": "n 20 kept 20 lost 0 gain 1 (solo 20, length-hits 4) net/20 +1.0",
+   "S_busy": "\u2014",
+   "flag": "stable"
+  },
+  {
+   "bench": "bcp",
+   "step": "gather",
+   "tier": "M",
+   "idle_ab": "-2/20 (flips 4, len 0)",
+   "L_heavy": "n 6 kept 6 lost 0 gain 0 (solo 5, length-hits 0) net/20 +0.0",
+   "S_busy": "\u2014",
+   "flag": "stable"
+  },
+  {
+   "bench": "bcp",
+   "step": "gather",
+   "tier": "S",
+   "idle_ab": "-2/20 (flips 2, len 0)",
+   "L_heavy": "\u2014",
+   "S_busy": "\u2014",
+   "flag": "one condition only"
+  },
+  {
+   "bench": "foqa",
+   "step": "answer",
+   "tier": "M",
+   "idle_ab": "-6/20 (flips 6, len 0)",
+   "L_heavy": "n 14 kept 9 lost 5 gain 1 (solo 6, length-hits 0) net/20 -5.7",
+   "S_busy": "\u2014",
+   "flag": "stable"
+  },
+  {
+   "bench": "foqa",
+   "step": "answer",
+   "tier": "S",
+   "idle_ab": "-4/20 (flips 6, len 0)",
+   "L_heavy": "n 5 kept 4 lost 1 gain 0 (solo 1, length-hits 0) net/20 -4.0",
+   "S_busy": "\u2014",
+   "flag": "stable"
+  },
+  {
+   "bench": "foqa",
+   "step": "decompose",
+   "tier": "M",
+   "idle_ab": "\u2014",
+   "L_heavy": "n 8 kept 8 lost 0 gain 1 (solo 3, length-hits 0) net/20 +2.5",
+   "S_busy": "\u2014",
+   "flag": "one condition only"
+  },
+  {
+   "bench": "foqa",
+   "step": "decompose",
+   "tier": "S",
+   "idle_ab": "\u2014",
+   "L_heavy": "n 1 kept 0 lost 1 gain 0 (solo 0, length-hits 0) net/20 -20.0",
+   "S_busy": "\u2014",
+   "flag": "one condition only"
+  },
+  {
+   "bench": "foqa",
+   "step": "gather",
+   "tier": "M",
+   "idle_ab": "-1/20 (flips 1, len 0)",
+   "L_heavy": "n 8 kept 5 lost 3 gain 1 (solo 1, length-hits 0) net/20 -5.0",
+   "S_busy": "\u2014",
+   "flag": " DIFF(L-heavy: -5.0 vs idle -1)"
+  },
+  {
+   "bench": "foqa",
+   "step": "gather",
+   "tier": "S",
+   "idle_ab": "-1/20 (flips 3, len 1)",
+   "L_heavy": "n 23 kept 17 lost 6 gain 0 (solo 19, length-hits 3) net/20 -5.2",
+   "S_busy": "\u2014",
+   "flag": " DIFF(L-heavy: -5.2 vs idle -1)"
+  },
+  {
+   "bench": "foqa",
+   "step": "review",
+   "tier": "M",
+   "idle_ab": "\u2014",
+   "L_heavy": "n 1 kept 1 lost 0 gain 0 (solo 0, length-hits 0) net/20 +0.0",
+   "S_busy": "n 1 kept 1 lost 0 gain 1 net/20 +20.0",
+   "flag": "one condition only"
+  },
+  {
+   "bench": "foqa",
+   "step": "review",
+   "tier": "S",
+   "idle_ab": "\u2014",
+   "L_heavy": "n 2 kept 2 lost 0 gain 0 (solo 2, length-hits 0) net/20 +0.0",
+   "S_busy": "\u2014",
+   "flag": "one condition only"
+  },
+  {
+   "bench": "hotpotqa",
+   "step": "answer",
+   "tier": "M",
+   "idle_ab": "+0/20 (flips 0, len 0)",
+   "L_heavy": "n 163 kept 153 lost 10 gain 0 (solo 0, length-hits 0) net/20 -1.2",
+   "S_busy": "n 2 kept 2 lost 0 gain 0 net/20 +0.0",
+   "flag": "stable"
+  },
+  {
+   "bench": "hotpotqa",
+   "step": "answer",
+   "tier": "S",
+   "idle_ab": "+0/20 (flips 0, len 0)",
+   "L_heavy": "n 52 kept 50 lost 2 gain 3 (solo 0, length-hits 0) net/20 +0.4",
+   "S_busy": "\u2014",
+   "flag": "stable"
+  },
+  {
+   "bench": "hotpotqa",
+   "step": "decompose",
+   "tier": "M",
+   "idle_ab": "+0/20 (flips 2, len 0)",
+   "L_heavy": "n 183 kept 171 lost 12 gain 1 (solo 0, length-hits 0) net/20 -1.2",
+   "S_busy": "n 2 kept 2 lost 0 gain 0 net/20 +0.0",
+   "flag": "stable"
+  },
+  {
+   "bench": "hotpotqa",
+   "step": "decompose",
+   "tier": "S",
+   "idle_ab": "-2/20 (flips 2, len 0)",
+   "L_heavy": "n 32 kept 32 lost 0 gain 2 (solo 0, length-hits 0) net/20 +1.2",
+   "S_busy": "\u2014",
+   "flag": " DIFF(L-heavy: +1.2 vs idle -2)"
+  },
+  {
+   "bench": "humaneval_pro",
+   "step": "generate",
+   "tier": "M",
+   "idle_ab": "-1/20 (flips 1, len 0)",
+   "L_heavy": "n 175 kept 159 lost 16 gain 1 (solo 151, length-hits 0) net/20 -1.7",
+   "S_busy": "\u2014",
+   "flag": "stable"
+  },
+  {
+   "bench": "humaneval_pro",
+   "step": "generate",
+   "tier": "S",
+   "idle_ab": "+0/20 (flips 0, len 0)",
+   "L_heavy": "n 23 kept 20 lost 3 gain 0 (solo 19, length-hits 0) net/20 -2.6",
+   "S_busy": "\u2014",
+   "flag": " DIFF(L-heavy: -2.6 vs idle +0)"
+  },
+  {
+   "bench": "humaneval_pro",
+   "step": "test",
+   "tier": "M",
+   "idle_ab": "-1/20 (flips 1, len 0)",
+   "L_heavy": "n 24 kept 16 lost 8 gain 1 (solo 0, length-hits 0) net/20 -5.8",
+   "S_busy": "\u2014",
+   "flag": " DIFF(L-heavy: -5.8 vs idle -1)"
+  },
+  {
+   "bench": "humaneval_pro",
+   "step": "test",
+   "tier": "S",
+   "idle_ab": "+0/20 (flips 0, len 0)",
+   "L_heavy": "n 4 kept 2 lost 2 gain 0 (solo 0, length-hits 0) net/20 -10.0",
+   "S_busy": "\u2014",
+   "flag": " DIFF(L-heavy: -10.0 vs idle +0)"
+  },
+  {
+   "bench": "tp",
+   "step": "digest",
+   "tier": "M",
+   "idle_ab": "+1/20 (flips 7, len 0)",
+   "L_heavy": "n 17 kept 12 lost 5 gain 3 (solo 0, length-hits 0) net/20 -2.4",
+   "S_busy": "\u2014",
+   "flag": " DIFF(L-heavy: -2.4 vs idle +1)"
+  },
+  {
+   "bench": "tp",
+   "step": "digest",
+   "tier": "S",
+   "idle_ab": "-1/20 (flips 3, len 0)",
+   "L_heavy": "n 93 kept 40 lost 53 gain 7 (solo 59, length-hits 33) net/20 -9.9",
+   "S_busy": "\u2014",
+   "flag": " DIFF(L-heavy: -9.9 vs idle -1)"
+  },
+  {
+   "bench": "tp",
+   "step": "gather",
+   "tier": "M",
+   "idle_ab": "-3/20 (flips 7, len 0)",
+   "L_heavy": "n 30 kept 13 lost 17 gain 3 (solo 0, length-hits 0) net/20 -9.3",
+   "S_busy": "\u2014",
+   "flag": " DIFF(L-heavy: -9.3 vs idle -3)"
+  },
+  {
+   "bench": "tp",
+   "step": "gather",
+   "tier": "S",
+   "idle_ab": "-5/20 (flips 11, len 0)",
+   "L_heavy": "n 1 kept 0 lost 1 gain 0 (solo 0, length-hits 0) net/20 -20.0",
+   "S_busy": "\u2014",
+   "flag": " DIFF(L-heavy: -20.0 vs idle -5)"
+  },
+  {
+   "bench": "tp",
+   "step": "plan",
+   "tier": "M",
+   "idle_ab": "+1/20 (flips 3, len 0)",
+   "L_heavy": "n 37 kept 27 lost 10 gain 7 (solo 0, length-hits 0) net/20 -1.6",
+   "S_busy": "\u2014",
+   "flag": " DIFF(L-heavy: -1.6 vs idle +1)"
+  },
+  {
+   "bench": "tp",
+   "step": "plan",
+   "tier": "S",
+   "idle_ab": "+0/20 (flips 4, len 0)",
+   "L_heavy": "n 1 kept 0 lost 1 gain 0 (solo 0, length-hits 0) net/20 -20.0",
+   "S_busy": "\u2014",
+   "flag": " DIFF(L-heavy: -20.0 vs idle +0)"
+  },
+  {
+   "bench": "tp",
+   "step": "review",
+   "tier": "M",
+   "idle_ab": "+0/20 (flips 4, len 0)",
+   "L_heavy": "n 15 kept 10 lost 5 gain 3 (solo 0, length-hits 0) net/20 -2.7",
+   "S_busy": "\u2014",
+   "flag": " DIFF(L-heavy: -2.7 vs idle +0)"
+  },
+  {
+   "bench": "tp",
+   "step": "review",
+   "tier": "S",
+   "idle_ab": "-10/20 (flips 10, len 0)",
+   "L_heavy": "\u2014",
+   "S_busy": "\u2014",
+   "flag": "one condition only"
+  }
+ ],
+ "tab": {
+  "bcb|generate|M|L-heavy": {
+   "n": 197,
+   "kept": 170,
+   "lost": 27,
+   "gain": 0,
+   "solo": 197,
+   "runaway": 0
+  },
+  "hotpotqa|answer|M|L-heavy": {
+   "n": 163,
+   "kept": 153,
+   "lost": 10,
+   "gain": 0,
+   "solo": 0,
+   "runaway": 0
+  },
+  "hotpotqa|decompose|M|L-heavy": {
+   "n": 183,
+   "kept": 171,
+   "lost": 12,
+   "gain": 1,
+   "solo": 0,
+   "runaway": 0
+  },
+  "hotpotqa|answer|S|L-heavy": {
+   "n": 52,
+   "kept": 50,
+   "lost": 2,
+   "gain": 3,
+   "solo": 0,
+   "runaway": 0
+  },
+  "hotpotqa|decompose|S|L-heavy": {
+   "n": 32,
+   "kept": 32,
+   "lost": 0,
+   "gain": 2,
+   "solo": 0,
+   "runaway": 0
+  },
+  "humaneval_pro|generate|M|L-heavy": {
+   "n": 175,
+   "kept": 159,
+   "lost": 16,
+   "gain": 1,
+   "solo": 151,
+   "runaway": 0
+  },
+  "humaneval_pro|test|M|L-heavy": {
+   "n": 24,
+   "kept": 16,
+   "lost": 8,
+   "gain": 1,
+   "solo": 0,
+   "runaway": 0
+  },
+  "tp|digest|S|L-heavy": {
+   "n": 93,
+   "kept": 40,
+   "lost": 53,
+   "gain": 7,
+   "solo": 59,
+   "runaway": 33
+  },
+  "tp|gather|M|L-heavy": {
+   "n": 30,
+   "kept": 13,
+   "lost": 17,
+   "gain": 3,
+   "solo": 0,
+   "runaway": 0
+  },
+  "bcp|gather|M|L-heavy": {
+   "n": 6,
+   "kept": 6,
+   "lost": 0,
+   "gain": 0,
+   "solo": 5,
+   "runaway": 0
+  },
+  "foqa|decompose|M|L-heavy": {
+   "n": 8,
+   "kept": 8,
+   "lost": 0,
+   "gain": 1,
+   "solo": 3,
+   "runaway": 0
+  },
+  "foqa|gather|M|L-heavy": {
+   "n": 8,
+   "kept": 5,
+   "lost": 3,
+   "gain": 1,
+   "solo": 1,
+   "runaway": 0
+  },
+  "bcp|answer|S|L-heavy": {
+   "n": 20,
+   "kept": 20,
+   "lost": 0,
+   "gain": 1,
+   "solo": 20,
+   "runaway": 4
+  },
+  "tp|plan|M|L-heavy": {
+   "n": 37,
+   "kept": 27,
+   "lost": 10,
+   "gain": 7,
+   "solo": 0,
+   "runaway": 0
+  },
+  "bcb|generate|S|L-heavy": {
+   "n": 20,
+   "kept": 17,
+   "lost": 3,
+   "gain": 0,
+   "solo": 20,
+   "runaway": 0
+  },
+  "foqa|gather|S|L-heavy": {
+   "n": 23,
+   "kept": 17,
+   "lost": 6,
+   "gain": 0,
+   "solo": 19,
+   "runaway": 3
+  },
+  "humaneval_pro|generate|S|L-heavy": {
+   "n": 23,
+   "kept": 20,
+   "lost": 3,
+   "gain": 0,
+   "solo": 19,
+   "runaway": 0
+  },
+  "humaneval_pro|test|S|L-heavy": {
+   "n": 4,
+   "kept": 2,
+   "lost": 2,
+   "gain": 0,
+   "solo": 0,
+   "runaway": 0
+  },
+  "bcp|answer|M|L-heavy": {
+   "n": 2,
+   "kept": 2,
+   "lost": 0,
+   "gain": 0,
+   "solo": 1,
+   "runaway": 0
+  },
+  "tp|digest|M|L-heavy": {
+   "n": 17,
+   "kept": 12,
+   "lost": 5,
+   "gain": 3,
+   "solo": 0,
+   "runaway": 0
+  },
+  "tp|review|M|L-heavy": {
+   "n": 15,
+   "kept": 10,
+   "lost": 5,
+   "gain": 3,
+   "solo": 0,
+   "runaway": 0
+  },
+  "tp|gather|S|L-heavy": {
+   "n": 1,
+   "kept": 0,
+   "lost": 1,
+   "gain": 0,
+   "solo": 0,
+   "runaway": 0
+  },
+  "tp|plan|S|L-heavy": {
+   "n": 1,
+   "kept": 0,
+   "lost": 1,
+   "gain": 0,
+   "solo": 0,
+   "runaway": 0
+  },
+  "foqa|answer|M|L-heavy": {
+   "n": 14,
+   "kept": 9,
+   "lost": 5,
+   "gain": 1,
+   "solo": 6,
+   "runaway": 0
+  },
+  "foqa|answer|S|L-heavy": {
+   "n": 5,
+   "kept": 4,
+   "lost": 1,
+   "gain": 0,
+   "solo": 1,
+   "runaway": 0
+  },
+  "foqa|decompose|S|L-heavy": {
+   "n": 1,
+   "kept": 0,
+   "lost": 1,
+   "gain": 0,
+   "solo": 0,
+   "runaway": 0
+  },
+  "foqa|review|M|L-heavy": {
+   "n": 1,
+   "kept": 1,
+   "lost": 0,
+   "gain": 0,
+   "solo": 0,
+   "runaway": 0
+  },
+  "foqa|review|S|L-heavy": {
+   "n": 2,
+   "kept": 2,
+   "lost": 0,
+   "gain": 0,
+   "solo": 2,
+   "runaway": 0
+  },
+  "foqa|review|M|S-busy": {
+   "n": 1,
+   "kept": 1,
+   "lost": 0,
+   "gain": 1,
+   "solo": 1,
+   "runaway": 0
+  },
+  "hotpotqa|answer|M|S-busy": {
+   "n": 2,
+   "kept": 2,
+   "lost": 0,
+   "gain": 0,
+   "solo": 0,
+   "runaway": 0
+  },
+  "hotpotqa|decompose|M|S-busy": {
+   "n": 2,
+   "kept": 2,
+   "lost": 0,
+   "gain": 0,
+   "solo": 0,
+   "runaway": 0
+  }
+ },
+ "ab": {
+  "bcp|gather|S": {
+   "d_pass": -2,
+   "flips": 2,
+   "len": 0,
+   "base": 8
+  },
+  "bcp|gather|M": {
+   "d_pass": -2,
+   "flips": 4,
+   "len": 0,
+   "base": 8
+  },
+  "bcp|answer|S": {
+   "d_pass": 0,
+   "flips": 2,
+   "len": 4,
+   "base": 8
+  },
+  "bcp|answer|M": {
+   "d_pass": 0,
+   "flips": 2,
+   "len": 0,
+   "base": 8
+  },
+  "tp|gather|S": {
+   "d_pass": -5,
+   "flips": 11,
+   "len": 0,
+   "base": 12
+  },
+  "tp|gather|M": {
+   "d_pass": -3,
+   "flips": 7,
+   "len": 0,
+   "base": 12
+  },
+  "tp|digest|S": {
+   "d_pass": -1,
+   "flips": 3,
+   "len": 0,
+   "base": 12
+  },
+  "tp|digest|M": {
+   "d_pass": 1,
+   "flips": 7,
+   "len": 0,
+   "base": 12
+  },
+  "tp|plan|S": {
+   "d_pass": 0,
+   "flips": 4,
+   "len": 0,
+   "base": 12
+  },
+  "tp|plan|M": {
+   "d_pass": 1,
+   "flips": 3,
+   "len": 0,
+   "base": 12
+  },
+  "tp|review|S": {
+   "d_pass": -10,
+   "flips": 10,
+   "len": 0,
+   "base": 12
+  },
+  "tp|review|M": {
+   "d_pass": 0,
+   "flips": 4,
+   "len": 0,
+   "base": 12
+  },
+  "bcb|generate|S": {
+   "d_pass": 0,
+   "flips": 0,
+   "len": 0,
+   "base": 11
+  },
+  "bcb|generate|M": {
+   "d_pass": 1,
+   "flips": 1,
+   "len": 0,
+   "base": 11
+  },
+  "foqa|gather|S": {
+   "d_pass": -1,
+   "flips": 3,
+   "len": 1,
+   "base": 8
+  },
+  "foqa|gather|M": {
+   "d_pass": -1,
+   "flips": 1,
+   "len": 0,
+   "base": 8
+  },
+  "foqa|answer|S": {
+   "d_pass": -4,
+   "flips": 6,
+   "len": 0,
+   "base": 8
+  },
+  "foqa|answer|M": {
+   "d_pass": -6,
+   "flips": 6,
+   "len": 0,
+   "base": 8
+  },
+  "hotpotqa|decompose|S": {
+   "d_pass": -2,
+   "flips": 2,
+   "len": 0,
+   "base": 17
+  },
+  "hotpotqa|decompose|M": {
+   "d_pass": 0,
+   "flips": 2,
+   "len": 0,
+   "base": 17
+  },
+  "hotpotqa|answer|S": {
+   "d_pass": 0,
+   "flips": 0,
+   "len": 0,
+   "base": 17
+  },
+  "hotpotqa|answer|M": {
+   "d_pass": 0,
+   "flips": 0,
+   "len": 0,
+   "base": 17
+  },
+  "humaneval_pro|generate|S": {
+   "d_pass": 0,
+   "flips": 0,
+   "len": 0,
+   "base": 17
+  },
+  "humaneval_pro|generate|M": {
+   "d_pass": -1,
+   "flips": 1,
+   "len": 0,
+   "base": 17
+  },
+  "humaneval_pro|test|S": {
+   "d_pass": 0,
+   "flips": 0,
+   "len": 0,
+   "base": 17
+  },
+  "humaneval_pro|test|M": {
+   "d_pass": -1,
+   "flips": 1,
+   "len": 0,
+   "base": 17
+  }
+ }
+}

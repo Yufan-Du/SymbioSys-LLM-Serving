@@ -1,0 +1,127 @@
+diff -ruN -x __pycache__ a/scripts/async_llm.py b/scripts/async_llm.py
+--- a/scripts/async_llm.py
++++ b/scripts/async_llm.py
+@@ -3,6 +3,7 @@
+ # @Author  : Zhaoyang
+ # @Desc    : 
+ 
++import os
+ from openai import AsyncOpenAI
+ from scripts.formatter import BaseFormatter, FormatError
+ 
+@@ -10,6 +11,34 @@
+ from pathlib import Path
+ from typing import Dict, Optional, Any
+ 
++CALL_LOG = []
++import os as _rt_os, sys as _rt_sys; _rt_sys.path.insert(0, _rt_os.path.join(_rt_os.environ.get("SYMBIOSYS_ROOT", "."), "harness", "common")); import uniform_client as _UC  # uniform client rule
++
++def _raw_http_kwargs():
++    """logging only: if AFLOW_CALLS_JSONL is set, append one JSON line per HTTP request/response
++    (exact request body + exact server response JSON + wall time) via httpx event hooks on openai's default client."""
++    path = os.environ.get("AFLOW_CALLS_JSONL")
++    if not path:
++        return {"http_client": _UC.async_http_client()}
++    import json, time, openai
++    t0s = {}
++    async def on_request(req):
++        t0s[id(req)] = (time.time(), time.perf_counter())
++    async def on_response(resp):
++        await resp.aread()  # body is cached on the Response; openai then parses the same bytes
++        ts, tp = t0s.pop(id(resp.request), (None, None))
++        try: req_body = json.loads(resp.request.content)
++        except Exception: req_body = resp.request.content.decode("utf-8", "replace")
++        try: resp_body = json.loads(resp.content)
++        except Exception: resp_body = resp.content.decode("utf-8", "replace")
++        rec = {"t_start": ts, "wall_s": None if tp is None else round(time.perf_counter() - tp, 4),
++               "method": resp.request.method, "url": str(resp.request.url), "status_code": resp.status_code,
++               "retry_count": resp.request.headers.get("x-stainless-retry-count"),
++               "request": req_body, "response": resp_body}
++        with open(path, "a", encoding="utf-8") as f:
++            f.write(json.dumps(rec, ensure_ascii=False) + "\n")
++    return {"http_client": _UC.async_http_client(event_hooks={"request": [on_request], "response": [on_response]})}  # was openai.DefaultAsyncHttpxClient
++
+ class LLMConfig:
+     def __init__(self, config: dict):
+         self.model = config.get("model", "gpt-4o-mini")
+@@ -177,8 +206,9 @@
+         
+         # At this point, config should be an LLMConfig instance
+         self.config = config
+-        self.aclient = AsyncOpenAI(api_key=self.config.key, base_url=self.config.base_url)
+-        self.sys_msg = system_msg
++        self.aclient = AsyncOpenAI(api_key=self.config.key, base_url=self.config.base_url, timeout=_UC.TIMEOUT_S, max_retries=_UC.MAX_RETRIES, **_raw_http_kwargs())  # was openai default 600 s / 2 retries  # raw HTTP log (logging only)
++        # evaluation scenario sentence as system prompt of every AFlow LLM call (structure is fixed code)
++        self.sys_msg = system_msg if system_msg is not None else (os.environ.get("AFLOW_SCENARIO_PROMPT") or None)
+         self.usage_tracker = TokenUsageTracker()
+         
+     async def __call__(self, prompt):
+@@ -191,12 +221,20 @@
+ 
+         message.append({"role": "user", "content": prompt})
+ 
++        import os, time  # transport: explicit max_tokens for reasoning backends + per-call log
++        _t0 = time.time()
+         response = await self.aclient.chat.completions.create(
+             model=self.config.model,
+             messages=message,
+             temperature=self.config.temperature,
+             top_p = self.config.top_p,
++            max_tokens=max(256, min(int(os.environ.get("AFLOW_MAX_TOKENS", "32768")),
++                                    int(os.environ.get("AFLOW_CTX", "131072")) - sum(len(m["content"]) for m in message) // 2 - 256)),  # clamp to context (chars/2 >= tokens)
+         )
++        CALL_LOG.append({"model": response.model, "t": round(time.time() - _t0, 3),
++                         "in": response.usage.prompt_tokens, "out": response.usage.completion_tokens,
++                         "finish": response.choices[0].finish_reason, "sys_msg": self.sys_msg is not None,
++                         "fallback": bool(getattr(response, "model_extra", None) and response.model_extra.get("shim_fallback"))})
+ 
+         # Extract token usage from response
+         input_tokens = response.usage.prompt_tokens
+diff -ruN -x __pycache__ a/scripts/par_fanout.py b/scripts/par_fanout.py
+--- a/scripts/par_fanout.py
++++ b/scripts/par_fanout.py
+@@ -0,0 +1,23 @@
++"""PAR_FANOUT: execution-order helper for independent operator calls in the frozen released workflows.
++PAR_FANOUT unset/0 (default): the thunks are awaited one after another, exactly as the released graph's for-loop does
++(an exception in call i aborts before call i+1 starts).
++PAR_FANOUT=1: all thunks are started at once (asyncio.gather); every call runs to completion; results are returned in the
++original list order; if any call raised, the exception of the LOWEST index is re-raised (the one the serial loop would
++have hit first), so the graph-level retry (5 attempts) is triggered exactly as before. Same prompts, same number of
++calls on the success path. On a failing path the serial loop stops early, the parallel path has already issued all."""
++import asyncio, os
++
++def enabled():
++    return os.environ.get("PAR_FANOUT", "0") == "1"
++
++async def fanout(thunks):
++    if not enabled():
++        out = []
++        for th in thunks:
++            out.append(await th())
++        return out
++    res = await asyncio.gather(*[th() for th in thunks], return_exceptions=True)
++    for r in res:
++        if isinstance(r, BaseException):
++            raise r
++    return list(res)
+diff -ruN -x __pycache__ a/scripts/utils/code.py b/scripts/utils/code.py
+--- a/scripts/utils/code.py
++++ b/scripts/utils/code.py
+@@ -54,10 +54,16 @@
+ 
+     # 统一文件读取逻辑
+     key = "question_id" if dataset_value == CodeDataset.LIVE_CODE_BENCH.value else "entry_point"
++    import os  # Pro adaptation: look up the Pro item's public tests by its id (entry_point names repeat in *-Pro)
++    _pro_id = os.environ.get("AFLOW_PRO_ID")
++    if os.environ.get("AFLOW_PUBLIC_TESTS_JSON") is not None:  # bcb: tests parsed from the prompt at run time
++        return json.loads(os.environ["AFLOW_PUBLIC_TESTS_JSON"]) or ""
++    if os.environ.get("AFLOW_PUBLIC_TESTS") == "none":  # ablation: AFlow's own no-public-test convention ("")
++        return ""
+     with open(file_path, "r") as file:
+         for line in file:
+             data = json.loads(line)
+-            if data.get(key) == entry_point:
++            if (_pro_id is not None and data.get("pro_id") == int(_pro_id)) or (_pro_id is None and data.get(key) == entry_point):
+                 return data.get("test")
+ 
+     return None

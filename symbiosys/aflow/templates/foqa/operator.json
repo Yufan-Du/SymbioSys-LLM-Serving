@@ -1,0 +1,18 @@
+{
+    "Custom": {
+        "description": "Generates anything based on customized input and instruction.",
+        "interface": "custom(input: str, instruction: str) -> dict with key 'response' of type str"
+    },
+    "ScEnsemble": {
+        "description": "Uses self-consistency to select the solution that appears most frequently in the solution list, improve the selection to enhance the choice of the best solution.",
+        "interface": "sc_ensemble(solutions: List[str]) -> dict with key 'response' of type str"
+    },
+    "AnswerGenerate": {
+        "description": "Generate step by step based on the input. The step by step thought process is in the field of 'thought', and the final answer is in the field of 'answer'.",
+        "interface": "answer_generate(input: str) -> dict with key 'thought' of type str, 'answer' of type str"
+    },
+    "WikiSearch": {
+        "description": "Searches an offline English Wikipedia (September 2023) with a query (an article title works best) and returns the content of the best-matching article (long articles are reduced to the passages most relevant to the question), followed by the other matching article titles. No LLM call; several searches can run at the same time (e.g. with asyncio.gather).",
+        "interface": "wiki_search(query: str) -> dict with key 'response' of type str"
+    }
+}

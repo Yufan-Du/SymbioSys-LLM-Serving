@@ -1,0 +1,22 @@
+{
+    "Custom": {
+        "description": "Generates anything based on customized input and instruction.",
+        "interface": "custom(input: str, instruction: str) -> dict with key 'response' of type str"
+    },
+    "ScEnsemble": {
+        "description": "Uses self-consistency to select the solution that appears most frequently in the solution list, improve the selection to enhance the choice of the best solution.",
+        "interface": "sc_ensemble(solutions: List[str]) -> dict with key 'response' of type str"
+    },
+    "AnswerGenerate": {
+        "description": "Generate step by step based on the input. The step by step thought process is in the field of 'thought', and the final answer is in the field of 'answer'.",
+        "interface": "answer_generate(input: str) -> dict with key 'thought' of type str, 'answer' of type str"
+    },
+    "BCPSearch": {
+        "description": "Searches the BrowseComp-Plus document corpus (no LLM call) and returns the top 5 results as a JSON list with docid, score and a snippet (the first ~512 tokens of the document). Several searches can run at the same time (e.g. with asyncio.gather).",
+        "interface": "bcp_search(query: str) -> dict with key 'response' of type str"
+    },
+    "BCPGetDocument": {
+        "description": "Returns the full text of a corpus document by its docid (no LLM call), as JSON with docid and text.",
+        "interface": "bcp_get_document(docid: str) -> dict with key 'response' of type str"
+    }
+}

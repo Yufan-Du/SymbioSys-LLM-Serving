@@ -1,0 +1,153 @@
+{
+  "_doc": "Gateway + autoscaler configuration used in the paper. Per model pool (S/M/L): one gateway port routing to the awake replicas (base replica always awake; one elastic replica in vLLM sleep mode). Autoscaler (HPA-style, identical for every system): scale up when the mean gateway in-flight per awake replica over demand_window_s >= up.gw_floor_per_replica AND the median gateway seconds per output token over lat_window_s >= up.lat_ratio x idle_s_per_tok, held for hold_s, with up_cooldown_s after the pool's last scale event; scale down when the mean in-flight per awake replica <= down.gw_per_replica for down_hold_s, after min_awake_s. Elastic replicas that share GPUs exclude each other; the higher-scoring pool (mean in-flight x max(1, lat_ratio)) wins, eviction needs the occupant's min_awake_s, evict_cooldown_s and a score ratio >= evict_score_ratio. idle_s_per_tok = measured idle per-token latency of each pool through the gateway (re-measure on new hardware). legacy_up is only evaluated for a diagnostic log line. log_dir: empty = $SYMBIOSYS_WORK/logs/gateway.",
+  "host": "127.0.0.1",
+  "control_port": 8370,
+  "log_dir": "",
+  "sample_s": 1.0,
+  "hold_timeout_s": 900,
+  "models": {
+    "S": {
+      "gateway_port": 8321,
+      "replicas": [
+        {
+          "name": "S_base",
+          "url": "http://127.0.0.1:8101"
+        },
+        {
+          "name": "S_el",
+          "url": "http://127.0.0.1:8361",
+          "elastic": true,
+          "gpus": [
+            6
+          ],
+          "need_free_mib": 158000
+        }
+      ]
+    },
+    "M": {
+      "gateway_port": 8322,
+      "replicas": [
+        {
+          "name": "M_base",
+          "url": "http://127.0.0.1:8102"
+        },
+        {
+          "name": "M_el",
+          "url": "http://127.0.0.1:8362",
+          "elastic": true,
+          "gpus": [
+            7
+          ],
+          "need_free_mib": 158000
+        }
+      ]
+    },
+    "L": {
+      "gateway_port": 8323,
+      "replicas": [
+        {
+          "name": "L_base",
+          "url": "http://127.0.0.1:8103"
+        },
+        {
+          "name": "L_el",
+          "url": "http://127.0.0.1:8363",
+          "elastic": true,
+          "gpus": [
+            6,
+            7
+          ],
+          "need_free_mib": 148000
+        }
+      ]
+    }
+  },
+  "autoscaler": {
+    "enabled": true,
+    "poll_s": 0.5,
+    "itl_window_s": 10,
+    "evict_policy": "score_v3",
+    "drain_log_every_s": 60,
+    "default": {
+      "hold_s": 30,
+      "cooldown_s": 60,
+      "min_awake_s": 180,
+      "itl_min_tokens": 200,
+      "lat_window_s": 60,
+      "lat_min_samples": 3,
+      "lat_min_tokens": 64,
+      "up_if_no_latency_sample": false,
+      "up_cooldown_s": 60,
+      "down_hold_s": 60,
+      "demand_window_s": 60
+    },
+    "models": {
+      "S": {
+        "idle_itl_s": 0.0031,
+        "idle_tok_s_per_req": 240,
+        "legacy_up": {
+          "load_per_replica": 24,
+          "waiting": 4,
+          "itl_ratio": 3.0
+        },
+        "idle_s_per_tok": 0.0042,
+        "up": {
+          "gw_floor_per_replica": 4,
+          "lat_ratio": 3.0,
+          "gw_per_replica": 24
+        },
+        "down": {
+          "gw_per_replica": 1.0
+        }
+      },
+      "M": {
+        "idle_itl_s": null,
+        "idle_tok_s_per_req": 227,
+        "legacy_up": {
+          "load_per_replica": 12,
+          "waiting": 2,
+          "itl_ratio": 3.0
+        },
+        "idle_s_per_tok": 0.0044,
+        "up": {
+          "gw_floor_per_replica": 3,
+          "lat_ratio": 3.0,
+          "gw_per_replica": 12
+        },
+        "down": {
+          "gw_per_replica": 1.0
+        }
+      },
+      "L": {
+        "idle_itl_s": 0.0105,
+        "idle_tok_s_per_req": 190,
+        "legacy_up": {
+          "load_per_replica": 20,
+          "waiting": 1,
+          "itl_ratio": 3.0
+        },
+        "idle_s_per_tok": 0.005,
+        "up": {
+          "gw_floor_per_replica": 4,
+          "lat_ratio": 3.0,
+          "gw_per_replica": 20
+        },
+        "down": {
+          "gw_per_replica": 1.0
+        }
+      }
+    },
+    "blocked_retry_s": 15,
+    "bg_log_every_s": 30,
+    "evict_cooldown_s": 120,
+    "evict_score_ratio": 2.0
+  },
+  "proactive": {
+    "enabled": false,
+    "lambda": 1.0,
+    "default_horizon_s": 60,
+    "horizon_pad_s": 10,
+    "min_horizon_s": 5,
+    "max_horizon_s": 600
+  }
+}

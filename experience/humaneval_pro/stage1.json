@@ -1,0 +1,38 @@
+{
+ "template": {
+  "flow_notes": "",
+  "plan": {
+   "prompt": "",
+   "default": false
+  },
+  "generate": {
+   "prompt": "You are given two Python problems. The first is a helper; the second must be solved by calling the helper.\nRules:\n1. Output ONE complete Python code block with all imports, the FIRST function fully implemented (keep any given body unchanged), and the SECOND function with exactly the given name and parameters (infer parameters from the description if not shown).\n6. Otherwise take the most direct, literal reading; add no filtering, sorting or validation that is not asked for. Rules 3-5 take precedence over this rule.\n7. Docstring examples are authoritative: if an example conflicts with the prose, reproduce the example. Mentally run every example.",
+   "default": 1
+  },
+  "ensemble": {
+   "enabled": false
+  },
+  "review": {
+   "prompt": "",
+   "default": false
+  },
+  "test": {
+   "enabled": true,
+   "default": 2
+  },
+  "fail_resample": {
+   "enabled": false,
+   "default": false
+  }
+ },
+ "experience": "1. If the second function simply applies the helper to each item or sublist (mapping, collecting, counting, summing or concatenating the results in order), then use n_samples=1, plan=false, review=false and the default test_loops=2; enable nothing else.\n5. If the second function has no docstring examples of its own, then do not add review, plan or extra samples to compensate. Keep the single generate call with the default test_loops, because extra calls did not fix any such task.",
+ "experience_for_composer": "1. If the second function simply applies the helper to each item or sublist (mapping, collecting, counting, summing or concatenating the results in order), then use n_samples=1, plan=false, review=false and the default test_loops=2; enable nothing else.\n5. If the second function has no docstring examples of its own, then do not add review, plan or extra samples to compensate. Keep the single generate call with the default test_loops, because extra calls did not fix any such task.",
+ "experience_tagged": "1. If the second function simply applies the helper to each item or sublist (mapping, collecting, counting, summing or concatenating the results in order), then use n_samples=1, plan=false, review=false and the default test_loops=2; enable nothing else. [support: T02, T03, T04, T06, T07, T08, T10, T11, T12, T13, T14, T15, T16, T17, T19, T20]\n5. If the second function has no docstring examples of its own, then do not add review, plan or extra samples to compensate. Keep the single generate call with the default test_loops, because extra calls did not fix any such task. [support: T01, T02, T14]",
+ "parent": "r16",
+ "tag": "r19",
+ "sanitised": {
+  "by": "sanitise_state.py",
+  "n_removed": 23,
+  "source_md5": "32c81cd2f1850c918f9f130741e336f3"
+ }
+}

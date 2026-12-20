@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "symbiosys"
+version = "0.1.0"
+description = "SymbioSys: co-adapting agentic workflows and LLM serving capacity"
+readme = "README.md"
+license = {text = "Apache-2.0"}
+requires-python = ">=3.10"
+dependencies = [
+    "numpy>=1.24",
+]
+
+[project.optional-dependencies]
+# teacher proxy (Anthropic SDK)
+api = ["anthropic>=1.0"]
+# CPU-only tests
+test = ["pytest>=7"]
+
+[tool.setuptools]
+packages = ["symbiosys"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
