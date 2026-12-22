@@ -4,7 +4,7 @@
 
 ### Co-Adapting Agentic Workflows and LLM Serving Capacity
 
-[![arXiv](https://img.shields.io/badge/arXiv-TBD-b31b1b.svg)](#citation)
+[![arXiv](https://img.shields.io/badge/arXiv-2612.32668-b31b1b.svg)](https://arxiv.org/abs/2612.32668)
 [![License](https://img.shields.io/badge/License-Apache_2.0-blue.svg)](LICENSE)
 
 **The official repository for SymbioSys.**
@@ -157,7 +157,7 @@ If you find SymbioSys useful, please cite:
   title   = {SymbioSys: Co-Adapting Agentic Workflows and LLM Serving Capacity},
   author  = {Du, Yufan and Du, Yuhang and Wang, Chengxuan and Wan, Zishen and Yu, Shan and
              Ren, Xuanfei and He, Zifan and Ding, Zijian and Tine, Blaise and Cong, Jason},
-  journal = {arXiv preprint arXiv:XXXX.XXXXX},
+  journal = {arXiv preprint arXiv:2612.32668},
   year    = {2026}
 }
 ```
